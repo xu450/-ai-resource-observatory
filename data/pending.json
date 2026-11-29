@@ -8,7 +8,9 @@
       "country": "中国",
       "province": "湖北省",
       "first_seen_at": "2026-11-29T22:49:48+08:00",
-      "related_record_ids": [],
+      "related_record_ids": [
+        "hubei-token-2026-28"
+      ],
       "versions": [
         {
           "title": "湖北省数据局印发《关于促进词元经济发展的若干措施》 - 武汉市数据局",

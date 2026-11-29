@@ -570,5 +570,62 @@
     "currency": null,
     "support_details": null,
     "quota_details": null
+  },
+  {
+    "record_id": "oxford-genai-access",
+    "policy_id": "oxford-genai-access",
+    "title": "University of Oxford 学生生成式人工智能访问",
+    "institution": "University of Oxford",
+    "institution_type": "高校",
+    "category": "world-university",
+    "country": "英国",
+    "province": null,
+    "city": "牛津",
+    "level": "校级",
+    "document_type": "服务说明",
+    "document_number": null,
+    "publication_date": null,
+    "effective_date": null,
+    "expiry_date": null,
+    "instrument_type": [
+      "模型访问"
+    ],
+    "target_group": [
+      "学生"
+    ],
+    "support_method": "通过学校单点登录提供模型工具",
+    "subsidy_ratio": null,
+    "subsidy_cap": null,
+    "budget": null,
+    "budget_period": null,
+    "budget_type": null,
+    "token_quota": null,
+    "quota_period": null,
+    "available_models": [
+      "ChatGPT Edu",
+      "Google Gemini",
+      "Gemini Notebook",
+      "Microsoft Copilot Chat"
+    ],
+    "funding_source": null,
+    "application_method": "以完整学校SSO账号登录，学习结束后账号权限终止",
+    "policy_status": null,
+    "summary": "牛津大学为在校学生提供学校账号访问多种生成式AI工具。各服务的能力和适用条款因供应商而异。",
+    "evidence_excerpt": "While your account is provided by the University",
+    "source_url": "https://www.ox.ac.uk/students/life/it/genai-tools/your-university-genai-access",
+    "source_type": "官方原文",
+    "verification_status": "已核验",
+    "first_seen_at": "2026-11-29",
+    "last_checked_at": "2026-11-29",
+    "related_record_ids": null,
+    "supersedes": null,
+    "seed_ids": null,
+    "subsidy_ratio_pct": null,
+    "subsidy_cap_amount": null,
+    "budget_amount": null,
+    "token_quota_amount": null,
+    "currency": null,
+    "support_details": null,
+    "quota_details": null
   }
 ]
