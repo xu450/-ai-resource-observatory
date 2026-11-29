@@ -11,7 +11,7 @@ city,城市,string,按来源的政策覆盖区或高校所在地编码
 level,层级,string,国家级／省级／市级／区级／校级／跨机构等
 document_type,文件类型,string,政策原文／申报通知／服务说明等
 document_number,文号,string,使用官方文号
-publication_date,发布日期,date,仅收录有原文依据的发布日期
+publication_date,发布日期,date,明确到日的资料发布日期，粗粒度日期见资料时间
 effective_date,生效日期,date,原文明确日期
 expiry_date,失效日期,date,原文明确日期或可确定的截止日期
 instrument_type,政策工具,array,多工具记录保留各工具
@@ -30,9 +30,9 @@ application_method,申领与使用方式,string,包括账户认证与资格
 policy_status,实施状态,string,按证据填写；空值表示未判断
 summary,独立摘要,string,独立撰写的机制说明
 evidence_excerpt,原文依据,string,简短原文定位证据
-source_url,官方来源,url,原文公开地址
-source_type,来源类型,string,正式数据库使用官方原文
-verification_status,核验状态,string,已核验或历史政策
+source_url,资料来源,url,主要公开资料链接
+source_type,来源类型,string,来源类型与核验状态分别标注
+verification_status,核验状态,string,已有资料导入／已核验／历史政策
 first_seen_at,首次发现日期,date,平台首次收录或发现日期
 last_checked_at,最后核验日期,date,实质内容最近核对日期
 related_record_ids,关联记录,array,引用同政策组记录
@@ -45,3 +45,6 @@ token_quota_amount,Token额度数值,number,单一且明示的Token额度
 currency,货币代码,string,ISO 4217
 support_details,分工具资金明细,array,逐项标注工具／比例／金额／币种／周期／资金类型
 quota_details,其他额度明细,array,逐项标注数值／单位／周期和适用对象
+source_date_note,资料所列时间,string,保留月份年份区间及更新说明
+validity_note,资料所列有效期限,string,保留多批次及相对期限
+reference_urls,补充来源链接,array,公开补充链接，关联条款可待核

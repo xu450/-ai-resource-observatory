@@ -21,6 +21,7 @@
 !/data/practices.json
 !/data/pending.json
 !/data/dictionary.csv
+!/data/coverage.json
 /sources/*
 !/sources/sources.json
 !/sources/keywords.json

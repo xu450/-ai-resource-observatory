@@ -54,7 +54,7 @@ jobs:
       - name: 联网抓取和记录结果
         id: crawl
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl)
-        run: python scripts/crawl.py
+        run: python scripts/crawl.py --allow-unavailable
       - name: 保存抓取报告
         if: always() && steps.crawl.outcome != 'skipped'
         uses: actions/upload-artifact@v4

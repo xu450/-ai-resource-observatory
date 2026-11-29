@@ -1,0 +1,62 @@
+[
+  {
+    "seed_id": "seed-016",
+    "province": "河北省",
+    "city": "唐山",
+    "level": "市级"
+  },
+  {
+    "seed_id": "seed-018",
+    "province": "山西省",
+    "city": "太原",
+    "level": "市级"
+  },
+  {
+    "seed_id": "seed-021",
+    "province": "内蒙古自治区",
+    "city": "乌兰察布",
+    "level": "市级"
+  },
+  {
+    "seed_id": "seed-025",
+    "province": "吉林省",
+    "city": "省本级",
+    "level": "省级"
+  },
+  {
+    "seed_id": "seed-030",
+    "province": "河南省",
+    "city": "洛阳",
+    "level": "市级"
+  },
+  {
+    "seed_id": "seed-038",
+    "province": "湖南省",
+    "city": "株洲",
+    "level": "市级"
+  },
+  {
+    "seed_id": "seed-040",
+    "province": "广东省",
+    "city": "东莞",
+    "level": "市级"
+  },
+  {
+    "seed_id": "seed-042",
+    "province": "广西壮族自治区",
+    "city": "南宁",
+    "level": "市级"
+  },
+  {
+    "seed_id": "seed-045",
+    "province": "海南省",
+    "city": "海口",
+    "level": "市级"
+  },
+  {
+    "seed_id": "seed-047",
+    "province": "江西省",
+    "city": "南昌",
+    "level": "市级"
+  }
+]

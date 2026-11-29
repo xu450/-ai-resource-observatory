@@ -315,7 +315,9 @@ def crawl(source_ids=None, max_articles=5, probe=False, fetcher=None):
         result = read(DATA / "pending.json")
         formal = {}
         for row in records():
-            formal.setdefault(normalize_url(row["source_url"]), []).append(row["record_id"])
+            for link in [row["source_url"], *(row["reference_urls"] or [])]:
+                if link:
+                    formal.setdefault(normalize_url(link), []).append(row["record_id"])
         config = read(ROOT / "sources" / "sources.json")
         rules = read(ROOT / "sources" / "keywords.json")
         selected = [item for item in config if item.get("enabled", True) and
@@ -351,6 +353,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", action="append", dest="sources")
     parser.add_argument("--max-articles", type=int, default=5)
+    parser.add_argument("--allow-unavailable", action="store_true", help="所有来源不可用时允许发布历史数据和故障报告")
     parser.add_argument("--probe", action="store_true", help="只验证访问与解析，不写入待核验数据库")
     parser.add_argument("--report", type=Path, default=LOCAL / "crawl-report.json")
     args = parser.parse_args()
@@ -362,7 +365,8 @@ def main():
         report = {"status": "validation_failed", "finished_at": now(), "error": str(exc), "sources": []}
     write(args.report, report)
     print(report["status"], report.get("new_candidates", 0), report.get("changed_versions", 0))
-    raise SystemExit(2 if report["status"] in {"all_failed", "validation_failed"} else 0)
+    failed = report["status"] == "validation_failed" or (report["status"] == "all_failed" and not args.allow_unavailable)
+    raise SystemExit(2 if failed else 0)
 
 
 if __name__ == "__main__":

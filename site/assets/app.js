@@ -30,7 +30,7 @@ const descriptions = {
 };
 
 function status(row) {
-  if (row.verification_status === "历史政策" || (row.expiry_date && row.expiry_date < today())) return "历史政策";
+  if (row.verification_status === "已核验" && row.expiry_date && row.expiry_date < today()) return "历史政策";
   return row.verification_status;
 }
 
@@ -63,13 +63,13 @@ function overview() {
   const from = new Date(Date.now() - 6 * 86400000);
   const last = db.report;
   const coverage = uniq(rows.map(row => row.country)).length;
-  const todayCount = rows.filter(row => row.first_seen_at === today()).length;
-  const seven = rows.filter(row => row.first_seen_at >= bjt.format(from) && row.first_seen_at <= today()).length;
+  const todayCount = rows.filter(row => row.publication_date === today()).length;
+  const seven = rows.filter(row => row.publication_date && row.publication_date >= bjt.format(from) && row.publication_date <= today()).length;
   const metrics = [
-    ["已核验政策与实践", rows.length, `${allGroups(rows)} 个独立政策或实践`],
+    ["政策与实践记录", rows.length, `${rows.filter(row=>row.last_checked_at).length} 份本站核验 · ${allGroups(rows)} 组`],
     ["国内政府政策", allGroups(governments), `${governments.length} 份关联文件`],
     ["国内外高校", uniq(universities.map(row => row.institution)).length, "按高校去重"],
-    ["国家及地区", coverage, `今日新增 ${todayCount} · 近 7 日 ${seven}`]
+    ["国家及地区", coverage, `今日发布 ${todayCount} · 近 7 日发布 ${seven}`]
   ];
   const additions = [...rows].sort((a,b) => compare(b.first_seen_at,a.first_seen_at) || compare(b.publication_date ?? "",a.publication_date ?? "")).slice(0,6);
   return `<section class="hero"><div><div class="eyebrow">政策数据库与公共资源观察</div>
@@ -79,13 +79,13 @@ function overview() {
     <div class="hero-aside"><span class="meta">数据库最近更新（北京时间）</span><strong>${safe(formatTime(db.last_database_update))}</strong><small>最近抓取 · ${safe(last ? statuses[last.status] ?? last.status : "暂无记录")}</small><br><a class="meta" href="#updates">查看运行与来源</a></div></section>
     <div class="metrics">${metrics.map(([title,value,caption]) => `<section class="metric"><span>${safe(title)}</span><strong>${value}</strong><small>${safe(caption)}</small></section>`).join("")}</div>
     <div class="grid">${bars("政策工具分布", "按政策组去重，同一组可使用多种工具。", groupCounts(rows, row => row.instrument_type).slice(0,8))}
-    ${bars("发布年度趋势", "按正式记录的原文发布日期统计。", count(rows, row => row.publication_date?.slice(0,4)).sort(([a],[b])=>compare(a,b)))}</div>
+    ${bars("发布年度趋势", "按记录中明确到日的资料发布日期统计。", count(rows, row => row.publication_date?.slice(0,4)).sort(([a],[b])=>compare(a,b)))}</div>
     <section class="panel"><div class="section-head"><h2>最近收录</h2><a href="#updates">查询更新记录</a></div>${recordList(additions)}</section>`;
 }
 
 function recordList(rows) {
   return rows.length ? `<ul class="list">${rows.map(row => `<li><button class="text-button" data-record="${safe(row.record_id)}">${safe(row.title)}</button>
-    <div class="meta">${safe(db.categories[row.category])} · ${safe(row.institution)} · ${safe(row.publication_date ?? "发布日期未披露")}</div></li>`).join("")}</ul>` : '<p class="empty">暂无正式记录。</p>';
+    <div class="meta">${safe(db.categories[row.category])} · ${safe(row.institution ?? row.city ?? row.province)} · ${safe(row.publication_date ?? row.source_date_note ?? "发布日期未披露")} · ${safe(status(row))}</div></li>`).join("")}</ul>` : '<p class="empty">暂无正式记录。</p>';
 }
 
 function selectField(name, label, options) {
@@ -106,6 +106,7 @@ function topic(category) {
     ${selectField("target","支持对象",options(row=>row.target_group))}
     ${selectField("level","行政或机构层级",options(row=>row.level))}
     ${selectField("verified","核验状态",options(status))}
+    ${selectField("sourceType","来源类型",options(row=>row.source_type))}
     <label>发布起日<input type="date" name="from"></label><label>发布止日<input type="date" name="to"></label>
    </form><div class="toolbar"><div class="actions">${groupChoice}<button class="button" type="reset" form="filters">清空筛选</button></div>
     <div class="actions" aria-label="导出筛选结果"><button class="button" data-export="csv">导出 CSV</button><button class="button" data-export="xlsx">导出 Excel</button><button class="button" data-export="json">导出 JSON</button></div></div>
@@ -120,8 +121,9 @@ function topic(category) {
       (!f.get("level") || f.get("level") === row.level) &&
       (!f.get("institution") || f.get("institution") === row.institution) &&
       (!f.get("instrument") || row.instrument_type.includes(f.get("instrument"))) &&
-      (!f.get("target") || row.target_group.includes(f.get("target"))) &&
+      (!f.get("target") || row.target_group?.includes(f.get("target"))) &&
       (!f.get("verified") || status(row) === f.get("verified")) &&
+      (!f.get("sourceType") || row.source_type === f.get("sourceType")) &&
       (!f.get("from") || (row.publication_date && row.publication_date >= f.get("from"))) &&
       (!f.get("to") || (row.publication_date && row.publication_date <= f.get("to"))) &&
       (!words.length || words.every(word => JSON.stringify(row).toLowerCase().includes(word))));
@@ -158,24 +160,25 @@ function renderTables(rows, grouped, geography, government) {
    ${th("publication_date","发布日期")}<th scope="col">核验状态</th><th scope="col">来源</th></tr></thead>
    <tbody>${rows.filter(row => !region || geography(row)===region).map(row=>`<tr>
     <td class="titletd"><button class="text-button" data-record="${safe(row.record_id)}">${safe(row.title)}</button><br><small>${safe(row.document_type)}</small></td>
-    <td>${safe(row.institution)}</td><td class="geotd">${safe(uniq([row.country==="中国"?null:row.country,row.province,row.city]).join(" · ") || row.country)}<br><small>${safe(row.level)}</small></td>
-    <td>${tags(row.instrument_type)}</td><td class="rightstd">${(government ? [row.subsidy_ratio,row.subsidy_cap,row.budget] : [row.token_quota,row.quota_period,pretty(row.available_models)]).filter(value=>value && value!=="—").map(value=>safe(value)).join("<br>") || "—"}</td><td>${safe(pretty(row.target_group))}</td>
-    <td>${safe(pretty(row.publication_date))}</td><td>${tag(status(row),status(row)==="已核验"?"verified":"")}</td><td>${source(row.source_url,"原文")}</td></tr>`).join("")}</tbody>
+    <td>${safe(pretty(row.institution))}</td><td class="geotd">${safe(uniq([row.country==="中国"?null:row.country,row.province,row.city]).join(" · ") || row.country)}<br><small>${safe(row.level)}</small></td>
+    <td>${tags(row.instrument_type)}</td><td class="rightstd">${(government ? [row.subsidy_ratio,row.subsidy_cap,row.budget,row.application_method,row.validity_note ?? row.expiry_date] : [row.token_quota,row.quota_period,pretty(row.available_models)]).filter(value=>value && value!=="—").map(value=>safe(value)).join("<br>") || "—"}</td><td>${safe(pretty(row.target_group))}</td>
+    <td>${safe(pretty(row.publication_date ?? row.source_date_note))}</td><td>${tag(status(row),status(row)==="已核验"?"verified":"")}</td><td>${row.source_url ? source(row.source_url,row.source_type) : safe(row.source_type)}</td></tr>`).join("")}</tbody>
    </table></div></section>`).join("");
 }
 
 function openRecord(key) {
   const row = db.records.find(record => record.record_id === key);
   if (!row) return;
-  const hide = new Set(["title","summary","source_url","evidence_excerpt","related_record_ids","supersedes","seed_ids","verification_status"]);
+  const hide = new Set(["title","summary","source_url","evidence_excerpt","related_record_ids","supersedes","verification_status","reference_urls"]);
   const fields = db.dictionary.filter(item=>!hide.has(item.field) && row[item.field] != null);
   const relation = uniq(db.records.filter(record=>record.policy_id===row.policy_id && record.record_id!==key).map(record=>record.record_id));
   const displayValue = value => Array.isArray(value) && typeof value[0] === "object"
     ? `<ul>${value.map(item=>`<li>${safe(Object.entries(item).map(([label,v])=>`${({instrument:"工具",ratio_pct:"比例（%）",basis:"基数",budget_amount:"计划金额",cap_amount:"单主体上限",currency:"币种",budget_type:"类型",period:"周期",unit:"单位",amount:"额度",target:"对象"})[label] ?? label} ${v}`).join(" · "))}</li>`).join("")}</ul>`
     : safe(pretty(value));
   dialog.querySelector("#detail-body").innerHTML = `<h2 id="detail-title">${safe(row.title)}</h2>
-    <p class="meta">${safe(row.institution)} · ${tag(status(row),"verified")} · ${source(row.source_url)}</p><p>${safe(row.summary)}</p>
-    <h3>原文依据</h3><blockquote>${safe(row.evidence_excerpt)}</blockquote>
+    <p class="meta">${safe(row.institution ?? row.city ?? row.province)} · ${tag(status(row),row.last_checked_at ? "verified" : "pending")} · ${row.source_url ? source(row.source_url,row.source_type) : safe(row.source_type)}</p><p>${safe(row.summary)}</p>
+    ${row.evidence_excerpt ? `<h3>原文依据</h3><blockquote>${safe(row.evidence_excerpt)}</blockquote>` : ""}
+    ${row.reference_urls?.length ? `<p>汇编附链接，关联条款待核 · ${row.reference_urls.map(link=>source(link,"查看链接")).join(" · ")}</p>` : ""}
     <dl class="details">${fields.map(field=>`<dt>${safe(field.label)}</dt><dd>${displayValue(row[field.field])}</dd>`).join("")}</dl>
     <h3>同一政策的文件与版本</h3>${recordList(relation.map(other=>db.records.find(item=>item.record_id===other)))}
     ${row.supersedes ? `<p>替代记录 · ${safe(row.supersedes.join("、"))}</p>` : ""}`;
@@ -230,7 +233,8 @@ function updates() {
     <dt>最近成功抓取</dt><dd>${safe(formatTime(successful ? last.finished_at : last?.last_success_at))}</dd>
     <dt>计划时间</dt><dd>每天 08:15（北京时间），以 GitHub 实际触发为准</dd>
     <dt>此次增量</dt><dd>${last && "new_candidates" in last ? `${last.new_candidates} 个新链接，${last.changed_versions} 个新版本` : "暂无记录"}</dd></dl></section></div>
-    <section class="panel"><h2>近期正式记录</h2>${recordList(dated(db.records).slice(0,10))}</section>
+    <section class="panel"><h2>近期发布的政策与实践</h2>${recordList(dated(db.records.filter(row=>row.publication_date)).slice(0,10))}</section>
+    <section class="panel full"><h2>历史资料补录</h2>${recordList(dated(db.records.filter(row=>row.verification_status==="已有资料导入")).slice(0,5))}<p><a href="#cn-government">查看全部导入资料</a></p></section>
     <section class="panel full"><h2>监测线索与版本</h2>
     <p class="meta">待核验 ${candidates.filter(item=>candidateStatus(item).includes("待核验")).length} 条。自动发现和原文版本监测独立于正式统计。</p>
     ${candidates.length ? `<ul class="list">${candidates.map(item=>{
@@ -257,7 +261,8 @@ function downloads() {
   return `<header class="intro"><h1>数据下载</h1><p>当前数据库包含 ${db.records.length} 份政策与实践记录。</p></header>
    <div class="grid">${formats.map(([ext,label,caption])=>`<section class="panel"><h2>${label}</h2><p>${caption}</p><p><a class="button" href="./downloads/records.${ext}" download>下载 ${label}</a></p></section>`).join("")}
    <section class="panel"><h2>数据字典</h2><p>字段定义、类型与统计口径。</p><p><a class="button" href="./downloads/dictionary.csv" download>下载数据字典</a></p></section></div>
-   <section class="panel"><h2>使用筛选结果</h2><p>各专题可按地区、机构、政策工具和期间筛选并导出。引用单条记录时，可附记录编号、官方原文链接与核验日期。</p></section>`;
+   <section class="panel"><h2>地区覆盖记录</h2><p>原汇编中单独保存的 ${db.coverage.length} 条检索覆盖记录。</p><p><a class="button" href="./downloads/coverage.json" download>下载覆盖记录 JSON</a></p></section>
+   <section class="panel full"><h2>使用筛选结果</h2><p>各专题可按地区、机构、政策工具和期间筛选并导出。引用单条记录时，可附记录编号、官方原文链接与核验日期。</p></section>`;
 }
 
 function methods() {
@@ -266,8 +271,8 @@ function methods() {
     <section class="panel"><h2>收录范围</h2><p>收录国内外政府、高校和教育科研组织降低算力、模型和词元使用成本的政策与实践。一般课程发布、商业产品宣传及缺少直接资源供给内容的新闻不计入。</p></section>
     <section class="panel"><h2>如何核验</h2><p>以政府正式文件、公告和机构服务说明为依据核查政策实际提供的资源。原文未披露的字段保留为空。财务额度保留币种、周期及预算性质。已明示失效、替代的记录保留历史状态。</p><p>自动抓取只生成待核验线索和版本观察。只出现关键词、官方域名或可访问链接，尚不足以确认资料中的政策事实。</p></section>
     <section class="panel"><h2>统计口径</h2><p>文件与政策组使用独立编号。年度申报和实施通知与原政策并列保存，同组政策在政策数量中去重。工具和对象可多选，类别之和可能超过政策组数。</p>
-    <p>发布日期、首次收录日期、数据更新时间和网站构建时间分别记录。首次收录日用于计算今日和近 7 日新增。</p></section>
-    <section class="panel"><h2>原始材料审计</h2><p>第三方原始汇编有 95 行，覆盖 31 个省区市。其中 85 行是政策线索，10 行用于记录原汇编的检索覆盖。共享链接与相近条款需要逐个判定是否为同一政策。各专题展示已完成官方原文核验的条目。</p><p>原汇编综合金额缺乏一致的财政基数和可复算明细。本站保留来源中的年度预算、计划发放额度、资金性质及其他金额口径。</p></section>
+    <p>发布日期、首次收录日期、数据更新时间和网站构建时间分别记录。今日及近 7 日发布指标使用明确到日的资料发布日期。历史资料补录日期单列。</p></section>
+    <section class="panel"><h2>原始材料审计</h2><p>第三方原始汇编有 95 行，覆盖 31 个省区市。其中 85 行是政策线索，10 行用于记录原汇编的检索覆盖。全部政策线索可追溯到记录编号。专题同时展示已有资料导入和本站核验记录。导入资料的来源类型基于汇编链接，关键条款仍可复核。</p><p>原汇编综合金额缺乏一致的财政基数和可复算明细。本站保留来源中的年度预算、计划发放额度、资金性质及其他金额口径。</p></section>
     <section class="panel"><h2>监测与更新</h2><p>每个公开入口按其栏目、订阅源、站点地图或原文进行增量检查。抓取状态见最新动态。GitHub Actions 定时可能延迟，运行失败时网站保留最后一次成功发布的数据。</p>
     <p>${source("https://github.com/xu450/-ai-resource-observatory","项目仓库")} · ${source("https://github.com/xu450/-ai-resource-observatory/actions","运行历史")}</p></section></div>`;
 }

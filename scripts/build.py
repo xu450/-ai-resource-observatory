@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+from collections import defaultdict
 from pathlib import Path
 import shutil
 import tempfile
@@ -20,15 +21,18 @@ def package(output, report_path, run_url):
     dictionary = fields()
     columns = [field["field"] for field in dictionary]
     pending = list(read(DATA / "pending.json")["candidates"].values())
-    formal_by_url = {normalize_url(row["source_url"]): row for row in rows}
+    coverage_path = DATA / "coverage.json"
+    coverage = read(coverage_path) if coverage_path.exists() else []
+    formal_by_url = defaultdict(list)
+    for row in rows:
+        for link in [row["source_url"], *(row["reference_urls"] or [])]:
+            if link:
+                formal_by_url[normalize_url(link)].append(row["record_id"])
     for item in pending:
-        official = formal_by_url.get(item["source_url"])
-        if official:
-            item["related_record_ids"] = sorted(set(item["related_record_ids"] + [official["record_id"]]))
-            item["reviewed_through"] = official["last_checked_at"]
+        item["related_record_ids"] = sorted(set(item["related_record_ids"] + formal_by_url[item["source_url"]]))
     report = read(report_path) if report_path and report_path.is_file() else None
     sources = read(ROOT / "sources" / "sources.json")
-    last_update = max([row["last_checked_at"] for row in rows] +
+    last_update = max([row["last_checked_at"] or row["first_seen_at"] for row in rows] +
                       [version["observed_at"] for item in pending for version in item["versions"]], default=None)
     output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=output.parent, prefix=".observatory-") as tmp:
@@ -40,10 +44,11 @@ def package(output, report_path, run_url):
         downloads.mkdir()
         write(stage / "observatory.json", {
             "records": rows, "pending": pending, "dictionary": dictionary, "categories": CATEGORIES,
-            "sources": sources, "report": report, "run_url": run_url, "built_at": now(),
+            "sources": sources, "coverage": coverage, "report": report, "run_url": run_url, "built_at": now(),
             "last_database_update": last_update,
         })
         write(downloads / "records.json", rows)
+        write(downloads / "coverage.json", coverage)
         shutil.copyfile(DATA / "dictionary.csv", downloads / "dictionary.csv")
         with (downloads / "records.csv").open("w", encoding="utf-8-sig", newline="") as output_csv:
             writer = csv.writer(output_csv)

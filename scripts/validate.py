@@ -5,13 +5,12 @@ import math
 import re
 from urllib.parse import urlsplit
 
-from db import CATEGORIES, DATA, HISTORICAL, ROOT, VERIFIED, digest, fields, normalize_url, now, read, records
+from db import CATEGORIES, DATA, HISTORICAL, IMPORTED, ROOT, SOURCE_TYPES, VERIFIED, digest, fields, normalize_url, now, read, records
 
 REQUIRED = (
-    "record_id", "policy_id", "title", "institution", "institution_type",
+    "record_id", "policy_id", "title", "institution_type",
     "category", "country", "level", "document_type", "instrument_type",
-    "target_group", "support_method", "summary", "evidence_excerpt",
-    "source_url", "source_type", "verification_status", "first_seen_at", "last_checked_at",
+    "support_method", "summary", "source_type", "verification_status", "first_seen_at",
 )
 IDENTIFIER = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 SHA256 = re.compile(r"[a-f0-9]{64}")
@@ -27,12 +26,12 @@ def validate(official=None, pending=None):
         policies, practices = (read(DATA / name) for name in ("policies.json", "practices.json"))
         ensure(all(row["category"].endswith("-government") for row in policies), "政府文件含非政府专题记录")
         ensure(all(row["category"].endswith("-university") for row in practices), "高校文件含非高校专题记录")
-        official = policies + practices
+        official = records()
     if pending is None:
         pending = read(DATA / "pending.json")
     config = read(ROOT / "sources" / "sources.json")
     field_types = {field["field"]: field["type"] for field in fields()}
-    ids, source_urls = {}, set()
+    ids, source_urls, seeds = {}, set(), set()
     today = now()[:10]
     for row in official:
         key = row.get("record_id")
@@ -57,14 +56,28 @@ def validate(official=None, pending=None):
                f"{key} 重复或标识格式错误")
         ids[key] = row
         ensure(row["category"] in CATEGORIES, f"{key} 专题无效")
-        ensure(row["source_type"] == "官方原文" and row["verification_status"] in {VERIFIED, HISTORICAL},
-               f"{key} 缺少人工官方原文核验")
-        url = normalize_url(row["source_url"])
-        ensure(url not in source_urls, f"{key} 原文链接重复")
-        source_urls.add(url)
+        imported = row["verification_status"] == IMPORTED
+        ensure(row["source_type"] in SOURCE_TYPES, f"{key} 来源分类无效")
+        if imported:
+            ensure(row["seed_ids"] and not row["last_checked_at"],
+                   f"{key} 汇编导入需有追溯编号并保留空核验日期")
+            ensure(bool(row["source_url"]) == (row["source_type"] != "来源待补充"), f"{key} 来源链接与类型不一致")
+        else:
+            additional = ("institution", "target_group", "evidence_excerpt", "source_url", "last_checked_at")
+            ensure(all(row[name] for name in additional) and row["source_type"] == "官方原文"
+                   and row["verification_status"] in {VERIFIED, HISTORICAL}, f"{key} 缺少人工官方原文核验")
+        if row["source_url"]:
+            url = normalize_url(row["source_url"])
+            # A compilation can cite one article for several distinct jurisdictions.
+            identity = (url, row["province"], row["city"], row["title"]) if imported else url
+            ensure(identity not in source_urls, f"{key} 重复收录同一资料")
+            source_urls.add(identity)
+        for link in row["reference_urls"] or []:
+            normalize_url(link)
         ensure("未检索到" not in row["title"], f"{key} 覆盖记录混入正式数据库")
-        ensure(row["first_seen_at"] <= row["last_checked_at"] <= today, f"{key} 核验日期无效")
-        ensure(not row["publication_date"] or row["publication_date"] <= row["last_checked_at"],
+        checked = row["last_checked_at"] or today
+        ensure(row["first_seen_at"] <= checked <= today, f"{key} 核验日期无效")
+        ensure(not row["publication_date"] or row["publication_date"] <= checked,
                f"{key} 发布日期晚于核验日期")
         ensure(not (row["effective_date"] and row["expiry_date"]) or row["effective_date"] <= row["expiry_date"],
                f"{key} 效力日期颠倒")
@@ -93,7 +106,16 @@ def validate(official=None, pending=None):
                    and type(quota.get("amount")) in {int, float} and math.isfinite(quota["amount"]) and quota["amount"] >= 0,
                    f"{key} 额度分项无效")
         for seed in row["seed_ids"] or []:
-            ensure(re.fullmatch(r"seed-0(?:0[1-9]|[1-8]\d|9[0-5])", seed), f"{key} 线索编号无效")
+            ensure(re.fullmatch(r"seed-0(?:0[1-9]|[1-8]\d|9[0-5])", seed) and seed not in seeds,
+                   f"{key} 线索编号无效或已关联")
+            seeds.add(seed)
+    coverage_path = DATA / "coverage.json"
+    if coverage_path.exists():
+        coverage = read(coverage_path)
+        coverage_ids = {entry["seed_id"] for entry in coverage}
+        ensure(len(coverage) == len(coverage_ids) == 10 and not coverage_ids & seeds
+               and seeds | coverage_ids == {f"seed-{i:03}" for i in range(1, 96)},
+               "覆盖记录与政策线索映射不完整或重复")
     for key, row in ids.items():
         for other in (row["related_record_ids"] or []) + (row["supersedes"] or []):
             ensure(other != key and other in ids and ids[other]["policy_id"] == row["policy_id"],
