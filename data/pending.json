@@ -1,0 +1,81 @@
+{
+  "candidates": {
+    "a2c7957ab3f61890531077b8": {
+      "source_url": "https://whsj.wuhan.gov.cn/tzgg_93641/202611/t20261126_2885573.shtml",
+      "source_id": "wuhan-notices",
+      "category": "cn-government",
+      "institution": "武汉市数据局",
+      "country": "中国",
+      "province": "湖北省",
+      "first_seen_at": "2026-11-29T22:49:48+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "湖北省数据局印发《关于促进词元经济发展的若干措施》 - 武汉市数据局",
+          "publication_date": "2026-11-26",
+          "format": "HTML",
+          "keywords": [
+            "算力券"
+          ],
+          "excerpt": "新行动，发放“场景券”，鼓励龙头企业开放智能体应用场景。将词元消费纳入算力券补贴范围，落实OPC（One Person Company，一人公司）支持政策，为小微创业团队提供普惠词元额度。 五、创新词元服务模式",
+          "attachments": [],
+          "content_sha256": "65d1d3e20a4048a2e7d2f7fad52eeed6d7831713f44e430a34032dc6db04cee2",
+          "fingerprint": "69a31f73e209f024131e6bc306311948ebbc070b706e207f7727ec73952b77bf",
+          "observed_at": "2026-11-29T22:49:48+08:00"
+        }
+      ]
+    },
+    "e346603e34bfc39a743ab417": {
+      "source_url": "https://whsj.wuhan.gov.cn/tzgg_93641/202611/t20261116_2880553.shtml",
+      "source_id": "wuhan-notices",
+      "category": "cn-government",
+      "institution": "武汉市数据局",
+      "country": "中国",
+      "province": "湖北省",
+      "first_seen_at": "2026-11-29T22:49:50+08:00",
+      "related_record_ids": [
+        "wuhan-2026-first-call"
+      ],
+      "versions": [
+        {
+          "title": "武汉市数据局关于组织开展算力券申领工作的通知 - 武汉市数据局",
+          "publication_date": "2026-11-16",
+          "format": "HTML",
+          "keywords": [
+            "算力券"
+          ],
+          "excerpt": "： 武汉市数据局 分享到 各区数据主管部门、各有关单位： 根据《武汉市算力券管理办法》（武数据规〔2026〕2号）有关要求，现启动算力券申领工作，有关事项通知如下： 一、申领平台及时间 申领平台：武汉城市算力网",
+          "attachments": [],
+          "content_sha256": "367c7d0faf8a0d749afdfd0d2ac074f29602720b9b76fba2305493f845042fca",
+          "fingerprint": "fc314c2b455de350c6b6002249bcaa0e82f9059eb05ee5255417e863a197916e",
+          "observed_at": "2026-11-29T22:49:50+08:00"
+        }
+      ]
+    },
+    "1ce7709bf739b7ccc15af989": {
+      "source_url": "https://nic.tongji.edu.cn/fwzn/kyfw/rgznfwpt.htm",
+      "source_id": "tongji-platform",
+      "category": "cn-university",
+      "institution": "同济大学",
+      "country": "中国",
+      "province": "上海市",
+      "first_seen_at": "2026-11-29T22:49:55+08:00",
+      "related_record_ids": [
+        "tongji-ai"
+      ],
+      "versions": [
+        {
+          "title": "人工智能服务平台-同济大学信息化办公室",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [],
+          "excerpt": "首页 > 服务指南 > 科研服务 > 人工智能服务平台 服务指南 基础服务 统一身份认证服务 网络服务 邮件服务 同济云盘 校园卡服务 电子签章服务 正版软件平台 单位短信平台申请 教学服务 Canvas学习管",
+          "attachments": [],
+          "content_sha256": "8ba1e5f279019fb016c84b715681ad0c55ffb7cda12d9904b77d8af9948ecd6f",
+          "fingerprint": "a2c9e72c4599d44f513381db4ca71b2ac331bf09367bf88f670b97a5101fc66d",
+          "observed_at": "2026-11-29T22:49:55+08:00"
+        }
+      ]
+    }
+  }
+}

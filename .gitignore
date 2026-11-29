@@ -1,0 +1,46 @@
+# Allow only project files at the workspace root.
+/*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/requirements.txt
+!/.github/
+!/data/
+!/sources/
+!/scripts/
+!/site/
+!/tests/
+
+# Allow only the expected source types within project directories.
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/observatory.yml
+/data/*
+!/data/policies.json
+!/data/practices.json
+!/data/pending.json
+!/data/dictionary.csv
+/sources/*
+!/sources/sources.json
+!/sources/keywords.json
+/scripts/*
+!/scripts/*.py
+/site/*
+!/site/index.html
+!/site/assets/
+/site/assets/*
+!/site/assets/*.css
+!/site/assets/*.js
+/tests/*
+!/tests/test_pipeline.py
+!/tests/browser_qa.py
+
+# Private inputs, credentials, generated files and caches.
+*.env
+.env.*
+*.pem
+*.key
+__pycache__/
+.DS_Store
+node_modules/

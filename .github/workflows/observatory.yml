@@ -1,0 +1,99 @@
+name: 观测数据更新与 Pages 发布
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'data/**'
+      - 'scripts/**'
+      - 'sources/**'
+      - 'tests/**'
+      - 'requirements.txt'
+      - '.github/workflows/observatory.yml'
+  schedule:
+    - cron: '15 0 * * *'
+  workflow_dispatch:
+    inputs:
+      crawl:
+        description: 执行真实联网抓取
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: observatory-main
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - name: 检出当前主分支
+        uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: 配置 Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: 安装依赖
+        run: python -m pip install -r requirements.txt
+      - name: 校验与测试
+        run: |
+          python scripts/validate.py
+          python -m unittest discover -s tests -v
+      - name: 联网抓取和记录结果
+        id: crawl
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl)
+        run: python scripts/crawl.py
+      - name: 保存抓取报告
+        if: always() && steps.crawl.outcome != 'skipped'
+        uses: actions/upload-artifact@v4
+        with:
+          name: crawl-report
+          path: .local/crawl-report.json
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: 构建网站及下载文件
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python scripts/build.py --run-url "$RUN_URL"
+      - name: 持久化线索与版本
+        run: |
+          if ! git diff --quiet -- data/pending.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -- data/pending.json
+            git commit -m "更新公开政策监测线索"
+            git push origin HEAD:main
+          fi
+      - name: 配置 Pages
+        uses: actions/configure-pages@v5
+      - name: 上传 Pages 产物
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: 部署 GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4

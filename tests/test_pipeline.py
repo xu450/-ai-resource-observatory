@@ -1,0 +1,132 @@
+import copy
+from pathlib import Path
+import shutil
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+
+from openpyxl import load_workbook
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+
+import crawl
+import review
+from build import package
+from db import DATA, ROOT, normalize_url, read, records, safe_csv_cell, write
+from import_seed import import_seed
+from validate import validate
+
+
+class PublicSourceFixture:
+    listing = "https://whsj.wuhan.gov.cn/tzgg_93641/"
+    document = listing + "fixture.shtml"
+
+    def __init__(self, body="初次观察", fail=False):
+        self.body = body
+        self.fail = fail
+
+    def get(self, url, allowed_hosts):
+        if self.fail:
+            raise crawl.CrawlError("模拟网络故障")
+        if url == self.listing:
+            page = '<html><main><a href="fixture.shtml">算力券申领公告</a></main></html>'
+        elif url == self.document:
+            page = (f'<html><head><meta charset=utf-8></head><main><h1>算力券申领公告</h1><p>'
+                    f'2026年10月10日 财政支持政策。符合资格的企业可以申领算力券，'
+                    f'平台收件后按程序核验资格并提交结果。{self.body}</p></main></html>')
+        else:
+            raise AssertionError(url)
+        return url, "text/html", page.encode()
+
+
+class DataTests(unittest.TestCase):
+    def test_legacy_input_is_only_local(self):
+        seed = ROOT / "全国算力券补贴政策全景 · 95条 · 31省区市.html"
+        official = records()
+        self.assertFalse(any("未检索到" in row["title"] for row in official))
+        if seed.is_file():
+            audit = import_seed(seed)
+            self.assertEqual((audit["count"], audit["policy_leads"], audit["coverage_only"]), (95, 85, 10))
+            self.assertEqual(len(audit["province_counts"]), 31)
+            self.assertEqual(sum(len(item["mapped_records"]) for item in audit["records"]),
+                             sum(len(row["seed_ids"] or []) for row in official))
+
+    def test_reject_unverified_and_duplicated_formal_record(self):
+        data = records()
+        invalid = copy.deepcopy(data)
+        invalid[0]["source_type"] = "媒体"
+        with self.assertRaises(ValueError):
+            validate(official=invalid)
+        with self.assertRaises(ValueError):
+            validate(official=data + [data[0]])
+        invalid = copy.deepcopy(data)
+        invalid[0]["budget_type"] = None
+        if invalid[0]["budget_amount"]:
+            with self.assertRaises(ValueError):
+                validate(official=invalid)
+
+    def test_url_and_formula_cells(self):
+        self.assertEqual(normalize_url("https://WWW.EXAMPLE.ORG/?b=2&utm_source=x&a=1#anchor"),
+                         "https://www.example.org/?a=1&b=2")
+        for value in ("=2+2", "  @SUM()", "\tdata", "＝2", "\nabc"):
+            self.assertTrue(safe_csv_cell(value).startswith("'"))
+        self.assertEqual(safe_csv_cell(34), 34)
+
+    def test_public_build_matches_database(self):
+        with tempfile.TemporaryDirectory() as directory:
+            dist = Path(directory) / "dist"
+            package(dist, None, None)
+            self.assertEqual(read(dist / "downloads" / "records.json"), records())
+            self.assertEqual(read(dist / "observatory.json")["records"], records())
+            book = load_workbook(dist / "downloads" / "records.xlsx")
+            self.assertEqual(book["政策与实践"].max_row, len(records()) + 1)
+            self.assertIn("数据字典", book.sheetnames)
+            self.assertFalse(any(path.suffix == ".zip" for path in dist.rglob("*")))
+            package(dist, None, None)
+
+    def test_crawl_dedupe_faults_and_restore(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            target = root / "pending.json"
+            write(target, {"candidates": {}})
+            with patch.object(crawl, "DATA", root), patch.object(crawl, "LOCAL", root), patch("db.LOCAL", root):
+                run = lambda fixture: crawl.crawl(["wuhan-notices"], fetcher=fixture)
+                first = run(PublicSourceFixture())
+                self.assertEqual((first["status"], first["new_candidates"], first["changed_versions"]), ("ok", 1, 1))
+                saved = target.read_bytes()
+                duplicate = run(PublicSourceFixture())
+                self.assertEqual(duplicate["changed_versions"], 0)
+                self.assertEqual(target.read_bytes(), saved)
+                fault = run(PublicSourceFixture(fail=True))
+                self.assertEqual(fault["status"], "all_failed")
+                self.assertEqual(target.read_bytes(), saved)
+                revision = run(PublicSourceFixture("修订申领要求"))
+                self.assertEqual((revision["new_candidates"], revision["changed_versions"]), (0, 1))
+                item, = read(target)["candidates"].values()
+                self.assertEqual(len(item["versions"]), 2)
+                backup = next(p for p in (root / "backups").glob("pending-*.json") if p.read_bytes() == saved)
+                shutil.copyfile(backup, target)
+                self.assertEqual(target.read_bytes(), saved)
+
+    def test_manual_revision_retains_first_seen_and_backup(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for filename in ("policies.json", "practices.json"):
+                shutil.copyfile(DATA / filename, root / filename)
+            original = read(root / "policies.json")
+            policy = dict(original[0], summary=original[0]["summary"] + " 补充原文核验。")
+            path = root / "review.json"
+            write(path, policy)
+            with patch.object(review, "DATA", root), patch.object(review, "LOCAL", root), patch("db.LOCAL", root):
+                self.assertTrue(review.save_review(path))
+                self.assertEqual(read(root / "policies.json")[0], policy)
+                self.assertEqual(read(next((root / "backups").glob("policies-*.json"))), original)
+                self.assertFalse(review.save_review(path))
+                write(path, dict(policy, first_seen_at="2025-01-01"))
+                with self.assertRaises(ValueError):
+                    review.save_review(path)
+
+
+if __name__ == "__main__":
+    unittest.main()
