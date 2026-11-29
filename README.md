@@ -3,7 +3,7 @@
 AI Resource Accessibility Observatory 追踪政府与高校对公共算力、模型、Token 和其他 AI 资源的供给。使用 Python 和可版本控制的 JSON 数据库构建静态网站，部署目标是现有 GitHub Pages 仓库。网站运行和定时更新无需本地 Mac 在线。
 
 - [目标仓库](https://github.com/xu450/-ai-resource-observatory)
-- [目标网站](https://xu450.github.io/-ai-resource-observatory/)
+- [正式网站](https://xu450.github.io/-ai-resource-observatory/)
 - [云端运行历史](https://github.com/xu450/-ai-resource-observatory/actions)
 
 ## 本地预览与检查
@@ -52,7 +52,13 @@ python scripts/build.py
 
 来源可配置为 `html`、`feed`（RSS/Atom）、`sitemap` 或 `document`。增加来源前确认公开页面及所属机构，核实 `hosts`、`category`、地区和入口。带页面选择器时，配置 `selector`。先用 `--source <来源编号> --probe` 查看解析结果。来源失效可设置 `"enabled": false` 保留旧线索。RSS、站点地图和动态栏目可发现增量，范围以网站的运行报告为准。
 
-抓取程序遵守来源 robots 指示，限制频率和文件体积，不使用登录态。超时、拒绝访问、附件提取失败等异常写入报告。PDF 使用文字层，动态页面、扫描件或访问受限页面需要人工核对。全部来源失败时进程返回失败并保持有效数据。按需检查 `.local/crawl-report.json` 的原因，修订来源配置或暂缓该入口。确认新报告时可用 `--report` 保留上一份结果。
+完整运行包含三层。开放发现向免费 GDELT DOC 2.0 发送一组轮换的资源可及性检索词，检索覆盖其机器翻译新闻索引，查询不限定域名。词表支持中文、英文、德语、法语、日语、韩语、西班牙语和葡萄牙语页面识别。固定监测检查已经配置的官方栏目、订阅源或原文。历史轮查分批检查已有公开链接，记录页面指纹及额度、资金、支持对象等条款线索。
+
+索引返回的标题、链接和来源地属于待复核线索。新机构域名在有公网页面、相关正文及独立可解析的相关栏目或订阅源时可进入自动监测，其他结果保留为候选。媒体来源地与政策实施地可能不同。来源或解析失败单列。索引覆盖和各站点访问条件限制发现范围。[GDELT 接口说明](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/)
+
+如确需扩展索引，可为 `scripts/discovery.py` 的检索入口添加同一结构的可选搜索适配器。Brave Search API 可覆盖网页及新闻，官方 Search 计划列出每 1,000 次 5 美元和每月 5 美元抵扣额。每日一查询约 30 或 31 次每月，按标价约 0.15 或 0.155 美元，低于该档抵扣额。开通仍需持卡人操作，并须按服务条款确认可留存的元数据。项目当前只运行免费公开索引模式。[Brave Search 价格及额度](https://brave.com/search/api/)
+
+抓取程序遵守来源 robots 指示，限制频率和文件体积，不使用登录态。超时、拒绝访问、附件提取失败等异常写入报告。PDF 使用文字层，动态页面、扫描件或访问受限页面需要人工核对。全部来源失败时本地命令返回失败并保持有效数据。云端会保留已有数据库和最后一次成功时间，仍可刷新故障报告。按需检查 `.local/crawl-report.json` 的原因，修订来源配置或暂缓该入口。确认新报告时可用 `--report` 保留上一份结果。
 
 ## 核验、改版与恢复
 
@@ -73,6 +79,6 @@ python scripts/build.py
 
 首次公开前核对 Git 暂存清单，并由仓库所有者确认。向现有仓库的 `main` 分支推送已通过检查的文件。在仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。在 **Actions → 观测数据更新与 Pages 发布 → Run workflow** 选择 `main`，保持“执行真实联网抓取”勾选。查看抓取、数据校验、持久化、构建及部署步骤，并打开部署输出的 HTTPS 地址核对静态资源。
 
-工作流在每天北京时间 08:15（UTC 00:15）计划执行。手动运行可仅部署。正式记录由人工核验更新，云端在真实增量发生时提交待核验线索与版本，同一工作流内部署以避免依赖令牌触发第二次运行。完整捕获和部分成功的报告会保留在 Actions 产物中。失败运行可在日志定位抓取、校验、构建、推送和部署步骤。GitHub 的计划任务可能延迟，公开仓库长期不活跃时计划任务可能停用。
+工作流在每天北京时间 08:15（UTC 00:15）计划执行。手动运行可仅部署。本站核验记录由人工核对更新，云端在发现真实增量时提交监测条目、开放检索结果、来源候选及版本，同一工作流内部署以避免依赖令牌触发第二次运行。完整捕获和部分成功的报告会保留在 Actions 产物中。失败运行可在日志定位抓取、校验、构建、推送和部署步骤。GitHub 的计划任务可能延迟，公开仓库长期不活跃时计划任务可能停用。
 
 本项目使用公开来源和 GitHub Pages、Actions 的公开仓库服务，无付费搜索 API、数据库服务或单独服务器。首次手动完成与首次实际定时运行应分别核查。[GitHub Pages 工作流说明](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)

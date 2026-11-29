@@ -1,4 +1,5 @@
 import copy
+import json
 from pathlib import Path
 import shutil
 import sys
@@ -13,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import crawl
 import review
 from build import package
-from db import DATA, ROOT, normalize_url, read, records, safe_csv_cell, write
+from db import DATA, ROOT, digest, normalize_url, read, records, safe_csv_cell, write
 from import_seed import import_seed
 from validate import validate
 
@@ -108,6 +109,52 @@ class DataTests(unittest.TestCase):
                 backup = next(p for p in (root / "backups").glob("pending-*.json") if p.read_bytes() == saved)
                 shutil.copyfile(backup, target)
                 self.assertEqual(target.read_bytes(), saved)
+
+    def test_public_import_and_coverage_are_distinct(self):
+        data = records()
+        imported = [row for row in data if row["verification_status"] == "已有资料导入"]
+        coverage = read(DATA / "coverage.json")
+        self.assertTrue(imported)
+        self.assertFalse(any(row["last_checked_at"] for row in imported))
+        self.assertEqual(len(coverage), 10)
+        self.assertEqual(len({seed for row in data for seed in row["seed_ids"] or []}), 85)
+        self.assertTrue(any(row["source_url"] is None for row in imported))
+
+    def test_unlisted_official_source_can_be_added_without_duplicate_search_items(self):
+        host = "agency.gov.br"
+        link = f"https://{host}/artigo"
+        listing = f"https://{host}/noticias"
+        article = ('<html><head><meta charset="utf-8"></head><nav><a href="/noticias">News</a></nav>'
+                   '<main><h1>AI compute funding</h1><p>Public compute credits for researchers. '
+                   'Eligible applicants: universities and institutes. Funding of $100,000 for AI access.</p></main></html>')
+        responses = {
+            link: article,
+            listing: '<html><main><a href="/recursos">Public compute access</a></main></html>',
+        }
+
+        class OpenSearchFixture:
+            def get(self, url, allowed_hosts):
+                if url.startswith(crawl.GDELT):
+                    body = json.dumps({"articles": [
+                        {"url": link, "title": "AI compute funding", "sourcecountry": "Brazil"},
+                        {"url": "http://127.0.0.1/path", "title": "AI compute funding"}
+                    ]})
+                else:
+                    if allowed_hosts != {host}:
+                        raise AssertionError(allowed_hosts)
+                    body = responses[url]
+                return url, "text/html", body.encode()
+
+        state = {"candidates": {}}
+        rules = read(ROOT / "sources" / "keywords.json")
+        report = crawl.scan_global(OpenSearchFixture(), [], rules, {}, state, 1)
+        self.assertEqual((report["new"], report["activated"], len(state["source_candidates"])), (1, 1, 1))
+        observed = state["candidates"][digest(link)[:24]]
+        self.assertEqual(observed["country"], "巴西")
+        self.assertIn("资金额度", observed["versions"][0]["field_signals"])
+        self.assertEqual(crawl.scan_global(OpenSearchFixture(), [], rules, {}, state, 1)["changes"], 0)
+        validate(pending=state)
+
 
     def test_manual_revision_retains_first_seen_and_backup(self):
         with tempfile.TemporaryDirectory() as directory:

@@ -13,14 +13,15 @@ from db import CATEGORIES, DATA, LOCAL, ROOT, fields, normalize_url, now, read, 
 from validate import validate
 
 
-def package(output, report_path, run_url):
+def package(output, report_path, run_url, previous_site=None):
     validate()
     if output.exists() and (not output.is_dir() or not (output / ".observatory-build").is_file()):
         raise ValueError("输出目录已存在且不是本项目生成的构建产物")
     rows = records()
     dictionary = fields()
     columns = [field["field"] for field in dictionary]
-    pending = list(read(DATA / "pending.json")["candidates"].values())
+    monitoring = read(DATA / "pending.json")
+    pending = list(monitoring["candidates"].values())
     coverage_path = DATA / "coverage.json"
     coverage = read(coverage_path) if coverage_path.exists() else []
     formal_by_url = defaultdict(list)
@@ -31,7 +32,18 @@ def package(output, report_path, run_url):
     for item in pending:
         item["related_record_ids"] = sorted(set(item["related_record_ids"] + formal_by_url[item["source_url"]]))
     report = read(report_path) if report_path and report_path.is_file() else None
-    sources = read(ROOT / "sources" / "sources.json")
+    if previous_site and previous_site.is_file():
+        try:
+            previous_report = read(previous_site).get("report") or {}
+        except (ValueError, OSError, AttributeError):
+            previous_report = {}
+        if report is None:
+            report = previous_report or None
+        elif report["status"] in {"all_failed", "validation_failed"}:
+            report["last_success_at"] = (previous_report.get("finished_at")
+                                         if previous_report.get("status") in {"ok", "partial"}
+                                         else previous_report.get("last_success_at"))
+    sources = read(ROOT / "sources" / "sources.json") + list(monitoring.get("source_candidates", {}).values())
     last_update = max([row["last_checked_at"] or row["first_seen_at"] for row in rows] +
                       [version["observed_at"] for item in pending for version in item["versions"]], default=None)
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -44,11 +56,16 @@ def package(output, report_path, run_url):
         downloads.mkdir()
         write(stage / "observatory.json", {
             "records": rows, "pending": pending, "dictionary": dictionary, "categories": CATEGORIES,
-            "sources": sources, "coverage": coverage, "report": report, "run_url": run_url, "built_at": now(),
+            "sources": sources, "coverage": coverage, "report": report,
+            "search_hits": list(monitoring.get("search_hits", {}).values()), "run_url": run_url, "built_at": now(),
             "last_database_update": last_update,
         })
         write(downloads / "records.json", rows)
         write(downloads / "coverage.json", coverage)
+        write(downloads / "monitoring.json", {
+            "observations": pending, "search_hits": list(monitoring.get("search_hits", {}).values()),
+            "source_candidates": list(monitoring.get("source_candidates", {}).values()),
+        })
         shutil.copyfile(DATA / "dictionary.csv", downloads / "dictionary.csv")
         with (downloads / "records.csv").open("w", encoding="utf-8-sig", newline="") as output_csv:
             writer = csv.writer(output_csv)
@@ -85,5 +102,6 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, default=ROOT / "dist")
     parser.add_argument("--report", type=Path, default=LOCAL / "crawl-report.json")
     parser.add_argument("--run-url")
+    parser.add_argument("--previous-site", type=Path)
     args = parser.parse_args()
-    package(args.output.resolve(), args.report, args.run_url)
+    package(args.output.resolve(), args.report, args.run_url, args.previous_site)

@@ -124,7 +124,18 @@ def validate(official=None, pending=None):
             ensure(ids[old]["verification_status"] == HISTORICAL
                    and ids[old]["publication_date"] and row["publication_date"]
                    and ids[old]["publication_date"] < row["publication_date"], f"{key} 替代关系不满足历史顺序")
-    ensure(set(pending) == {"candidates"} and isinstance(pending["candidates"], dict), "待核验数据结构无效")
+    state_keys = {"candidates", "search_hits", "source_candidates"}
+    ensure("candidates" in pending and pending.keys() <= state_keys
+           and all(isinstance(value, dict) for value in pending.values()), "待核验数据结构无效")
+    for key, value in pending.get("search_hits", {}).items():
+        link = normalize_url(value["url"])
+        ensure(key == digest(link)[:24] and urlsplit(link).hostname == value["publisher_domain"]
+               and value["title"] and len(value["title"]) <= 250, "开放检索记录无效")
+    for key, item in pending.get("source_candidates", {}).items():
+        ensure(key == item["id"] and key.startswith("discovered-")
+               and type(item["enabled"]) is bool and (not item["enabled"] or item.get("activated_at")),
+               f"{key} 动态来源状态无效")
+        config.append(item)
     source_ids = set()
     for source in config:
         ensure(IDENTIFIER.fullmatch(source["id"]) and source["id"] not in source_ids,
@@ -137,7 +148,7 @@ def validate(official=None, pending=None):
                                                and not h.rsplit(".", 1)[-1].isdigit() for h in source["hosts"]),
                f"来源主机配置无效 {source['id']}")
     for key, item in pending["candidates"].items():
-        ensure(key == digest(normalize_url(item["source_url"]))[:24] and item["source_id"] in source_ids
+        ensure(key == digest(normalize_url(item["source_url"]))[:24] and item["source_id"] in source_ids | {"global-discovery", "history-rotation"}
                and item["category"] in CATEGORIES and item["versions"], f"{key} 线索身份无效")
         ensure(datetime.fromisoformat(item["first_seen_at"]).tzinfo is not None, f"{key} 首次发现缺少时区")
         ensure(all(other in ids for other in item["related_record_ids"]), f"{key} 找不到关联记录")

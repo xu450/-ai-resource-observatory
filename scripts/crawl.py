@@ -18,6 +18,7 @@ from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
 from db import DATA, LOCAL, ROOT, clip, digest, normalize_url, now, read, records, update_lock, write
+from discovery import GDELT, checked_url, official_class, require_public_host, rotated, search
 from validate import validate
 
 AGENT = "AIResourceObservatory"
@@ -257,7 +258,7 @@ def collect_source(source, fetcher, rules, formal, result, max_articles):
             final, title, published, body, attachments, format_name = article(fetcher, url, hosts, label, None if kind == "sitemap" else stamp)
             fetched += 1
             matches = keyword_matches(title, body, rules)
-            if not matches and kind != "document":
+            if not matches and (kind != "document" or source.get("require_match")):
                 continue
             item = result.get(digest(final)[:24])
             previous_attachments = {entry["url"]: entry for entry in item["versions"][-1]["attachments"]} if item else {}
@@ -292,6 +293,7 @@ def collect_source(source, fetcher, rules, formal, result, max_articles):
             excerpt = clip(body[max(0, hit.start() - 35):] if hit else body, 105)
             version = {"title": clip(title, 260), "publication_date": published, "format": format_name,
                        "keywords": matches, "excerpt": excerpt, "attachments": attachment_details,
+                       "field_signals": dict(extract_signals(body)),
                        "content_sha256": digest(body)}
             fingerprint = digest(str(version))
             if not item["versions"] or item["versions"][-1]["fingerprint"] != fingerprint:
@@ -304,8 +306,159 @@ def collect_source(source, fetcher, rules, formal, result, max_articles):
             errors.append({"url": url, "reason": type(exc).__name__})
     successful = fetched > 0 or (inspected == 0 and kind != "document")
     return {"id": source["id"], "status": "partial" if errors and successful else "ok" if successful else "failed",
-            "inspected": inspected, "changes": changes, "errors": errors,
+            "inspected": inspected, "fetched": fetched, "changes": changes, "errors": errors,
             "new": len(result) - before}
+
+
+def extract_signals(body):
+    patterns = {
+        "补贴比例": r"(?:补贴|支持|资助|subsidy|reimburse)[^。；.;]{0,34}?\d{1,3}(?:\.\d+)?[ %％]*[%％]",
+        "资金额度": r"(?:预算|财政资金|补贴|兑现|funding|budget)[^。；.;]{0,28}?(?:[$€£]\s*[\d,.]+|\d+(?:\.\d+)?\s*(?:万|亿)?元)",
+        "词元额度": r"(?:免费|额度|每月|free|quota|credits)[^。；.;]{0,25}?\d+(?:[,.]\d+)*\s*(?:万|亿|million|billion)?\s*(?:tokens?\b|词元)",
+        "支持对象": r"(?:支持对象|申报对象|eligibility|eligible applicants)[:：\s]*[^。；.;]{4,75}",
+    }
+    for label, pattern in patterns.items():
+        matches = list(dict.fromkeys(re.findall(pattern, body, re.I)))[:3]
+        if matches:
+            yield label, matches
+
+
+def fetch_source(source, fetcher, rules, formal, result, max_articles):
+    try:
+        if isinstance(fetcher, Fetcher) and source["id"].startswith("discovered-"):
+            require_public_host(urlsplit(checked_url(source["url"])).hostname)
+        return collect_source(source, fetcher, rules, formal, result, max_articles)
+    except (CrawlError, ValueError, OSError, ElementTree.ParseError, requests.RequestException) as exc:
+        return {"id": source["id"], "status": "failed", "inspected": 0, "fetched": 0,
+                "changes": 0, "errors": [{"url": source["url"], "reason": str(exc)[:180]}]}
+
+
+def source_failure(reason):
+    if "robots" in reason or re.search(r"HTTP (401|403|412|429)", reason):
+        return "访问限制"
+    if re.search(r"HTTP (404|410)", reason) or "超出来源配置" in reason:
+        return "地址或跳转异常"
+    if re.search(r"Timeout|Connection|HTTP 5|SSL", reason):
+        return "网络或服务异常"
+    if "动态" in reason or "没有解析到条目" in reason or "HTML 正文" in reason:
+        return "结构或动态加载"
+    return "内容解析异常"
+
+
+def scan_history(rows, fetcher, rules, formal, result, ordinal):
+    targets = {}
+    for row in rows:
+        for link in [row["source_url"], *(row["reference_urls"] or [])]:
+            if link:
+                targets.setdefault(normalize_url(link), row)
+    batch = rotated(sorted(targets), ordinal, 8)
+    outcomes = []
+    for url in batch:
+        row = targets[url]
+        host = urlsplit(url).hostname
+        profile = {"id": "history-rotation", "name": row["title"], "kind": "document",
+                   "url": url, "hosts": [host], "institution": row["institution"] or row["province"] or host,
+                   "country": row["country"], "category": row["category"], "province": row["province"]}
+        try:
+            checked_url(url)
+            if isinstance(fetcher, Fetcher):
+                require_public_host(host)
+            outcome = fetch_source(profile, fetcher, rules, formal, result, 1)
+        except (OSError, ValueError) as exc:
+            outcome = {"status": "failed", "inspected": 1, "fetched": 0, "changes": 0,
+                       "errors": [{"url": url, "reason": str(exc)[:180]}]}
+        outcomes.append({**outcome, "record_ids": formal[url]})
+    return outcomes
+
+
+def verify_discovered_listing(fetcher, rules, link):
+    host = urlsplit(link).hostname
+    _, kind, raw = fetcher.get(link, {host})
+    if "pdf" in kind or raw.startswith(b"%PDF-"):
+        return None
+    soup = BeautifulSoup(raw, "html.parser")
+    directories = []
+    for feed in soup.select('link[rel~="alternate"][type="application/rss+xml"][href], link[rel~="alternate"][type="application/atom+xml"][href]')[:2]:
+        directories.append((urljoin(link, feed["href"]), "feed"))
+    for anchor in soup.select("nav a[href], [role=navigation] a[href]"):
+        label = clean(anchor.get_text(" ", strip=True)).casefold()
+        if label in {"新闻", "新闻动态", "政务公开", "通知公告", "news", "latest news", "announcements", "press releases"}:
+            directories.append((urljoin(link, anchor["href"]), "html"))
+            break
+    for url, kind in directories:
+        if urlsplit(url).hostname != host or urlsplit(url).scheme != "https":
+            continue
+        try:
+            final, _, content = fetcher.get(url, {host})
+            if kind == "feed":
+                links = feed_links(content, final, "feed")
+            else:
+                listing = BeautifulSoup(content, "html.parser")
+                links = html_links(listing.select_one("main") or listing, final)
+            relevant = {u for u, title, _ in links if urlsplit(u).hostname == host
+                        and u != link and keyword_matches(title, "", rules)}
+            if relevant:
+                return final, kind
+        except (CrawlError, ValueError, OSError, ElementTree.ParseError, requests.RequestException):
+            continue
+    return None
+
+
+def scan_global(fetcher, config, rules, formal, state, ordinal):
+    result = {"id": "global-discovery", "provider": "GDELT DOC 2.0", "inspected": 0,
+              "results": 0, "new": 0, "changes": 0, "activated": 0, "errors": []}
+    try:
+        query, hits = search(fetcher, rules, ordinal)
+    except (CrawlError, ValueError, OSError, requests.RequestException) as exc:
+        return {**result, "status": "failed", "errors": [{"url": GDELT, "reason": str(exc)[:180]}]}
+    result.update(query=query, results=len(hits))
+    stored = state.setdefault("search_hits", {})
+    suggestions = state.setdefault("source_candidates", {})
+    config_hosts = {host: row for row in config for host in row["hosts"]}
+    eligible = []
+    for key, hit in hits.items():
+        if not keyword_matches(hit["title"], "", rules):
+            continue
+        if key not in stored:
+            stored[key] = {**hit, "first_seen_at": now()}
+            result["new"] += 1
+        host = hit["publisher_domain"]
+        meta = config_hosts.get(host)
+        classification = (meta["category"], meta["country"]) if meta else official_class(host, hit["publisher_country"])
+        if classification and urlsplit(hit["url"]).scheme == "https":
+            eligible.append((hit, meta, classification))
+    for hit, source, (category, country) in rotated(eligible, ordinal, 3):
+        host = hit["publisher_domain"]
+        url = hit["url"]
+        if digest(url)[:24] in state["candidates"]:
+            continue
+        result["inspected"] += 1
+        try:
+            if isinstance(fetcher, Fetcher):
+                require_public_host(host)
+            profile = {"id": "global-discovery", "name": hit["title"], "kind": "document",
+                       "url": url, "hosts": [host], "institution": source["institution"] if source else host,
+                       "country": country, "category": category, "require_match": True}
+            observation = fetch_source(profile, fetcher, rules, formal, state["candidates"], 1)
+            result["changes"] += observation["changes"]
+            result["errors"].extend(observation["errors"])
+            if source or not observation["changes"]:
+                continue
+            key = f"discovered-{digest(host)[:16]}"
+            entry = suggestions.setdefault(key, {
+                "id": key, "name": host, "institution": host, "category": category, "country": country,
+                "hosts": [host], "url": url, "kind": "document", "mode": "全球发现候选",
+                "first_seen_at": now(), "enabled": False,
+            })
+            listing = verify_discovered_listing(fetcher, rules, url)
+            if listing and not entry["enabled"]:
+                entry.update(url=listing[0], kind=listing[1], mode="全球发现后验证启用",
+                             enabled=True, activated_at=now())
+                result["activated"] += 1
+        except (CrawlError, OSError, ValueError, requests.RequestException) as exc:
+            result["errors"].append({"url": url, "reason": str(exc)[:180]})
+    result["status"] = "partial" if result["errors"] else "ok"
+    return result
 
 
 def crawl(source_ids=None, max_articles=5, probe=False, fetcher=None):
@@ -314,34 +467,48 @@ def crawl(source_ids=None, max_articles=5, probe=False, fetcher=None):
         old = read(DATA / "pending.json")
         result = read(DATA / "pending.json")
         formal = {}
-        for row in records():
+        rows = records()
+        for row in rows:
             for link in [row["source_url"], *(row["reference_urls"] or [])]:
                 if link:
                     formal.setdefault(normalize_url(link), []).append(row["record_id"])
         config = read(ROOT / "sources" / "sources.json")
         rules = read(ROOT / "sources" / "keywords.json")
-        selected = [item for item in config if item.get("enabled", True) and
+        started = now()
+        ordinal = date.fromisoformat(started[:10]).toordinal()
+        enabled_dynamic = [entry for entry in result.get("source_candidates", {}).values() if entry["enabled"]]
+        available = config + enabled_dynamic
+        selected = [item for item in available if item.get("enabled", True) and
                     (source_ids is None or item["id"] in source_ids)]
         if not selected or (source_ids and set(source_ids) - {item["id"] for item in selected}):
             raise ValueError("未找到指定的已启用来源")
+        if source_ids is None:
+            dynamic_batch = {entry["id"] for entry in rotated(enabled_dynamic, ordinal, 4)}
+            selected = [entry for entry in selected if not entry["id"].startswith("discovered-") or entry["id"] in dynamic_batch]
         fetcher = fetcher or Fetcher()
         outcomes = []
-        started = now()
         for source in selected:
-            try:
-                outcome = collect_source(source, fetcher, rules, formal,
-                                         result["candidates"], max_articles)
-            except (CrawlError, ValueError, OSError, ElementTree.ParseError) as exc:
-                outcome = {"id": source["id"], "status": "failed", "inspected": 0, "changes": 0,
-                           "errors": [{"url": source["url"], "reason": str(exc)[:180]}]}
+            outcome = fetch_source(source, fetcher, rules, formal, result["candidates"], max_articles)
             outcomes.append(outcome)
             print(source["id"], outcome["status"], outcome["inspected"], flush=True)
-        counts = Counter(item["status"] for item in outcomes)
-        status = "all_failed" if counts["failed"] == len(outcomes) else (
+
+        discovery = scan_global(fetcher, available, rules, formal, result, ordinal) if source_ids is None else None
+        if discovery:
+            print("global-discovery", discovery["status"], discovery["results"], flush=True)
+        history = scan_history(rows, fetcher, rules, formal, result["candidates"], ordinal) if source_ids is None else []
+        if history:
+            print("history-rotation", sum(item["status"] != "failed" for item in history), "/", len(history), flush=True)
+        all_outcomes = outcomes + history + ([discovery] if discovery else [])
+        for item in all_outcomes:
+            for error in item["errors"]:
+                error["type"] = source_failure(error["reason"])
+        counts = Counter(item["status"] for item in all_outcomes)
+        status = "all_failed" if counts["failed"] == len(all_outcomes) else (
             "partial" if counts["failed"] or counts["partial"] else "ok")
         report = {"started_at": started, "finished_at": now(), "status": status, "probe": probe,
                   "new_candidates": len(result["candidates"].keys() - old["candidates"].keys()),
-                  "changed_versions": sum(item["changes"] for item in outcomes), "sources": outcomes}
+                  "changed_versions": sum(item["changes"] for item in all_outcomes),
+                  "sources": outcomes, "discovery": discovery, "history": history}
         if not probe and result != old and status != "all_failed":
             validate(pending=result)
             write(LOCAL / "backups" / f"pending-{started.replace(':', '-')}-{uuid4().hex[:8]}.json", old)

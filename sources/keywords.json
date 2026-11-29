@@ -28,7 +28,27 @@
     "KI-Inferenz",
     "AI Research Resource",
     "AI Playground",
-    "计算资源开放申请"
+    "计算资源开放申请",
+    "KI-Rechenzeit",
+    "kostenloser KI-Zugang",
+    "accès gratuit à l’IA",
+    "crédits de calcul",
+    "subvention au calcul",
+    "AI利用支援",
+    "無償利用枠",
+    "計算資源提供",
+    "인공지능 컴퓨팅 지원",
+    "AI 무료 이용",
+    "GPU 지원",
+    "créditos de cómputo",
+    "acceso gratuito a IA",
+    "créditos de computação",
+    "acesso gratuito à IA",
+    "public compute access",
+    "AI access subsidies",
+    "大模型调用补贴",
+    "免费词元",
+    "Token额度"
   ],
   "resource": [
     "算力",
@@ -51,7 +71,16 @@
     "AI inference",
     "generative-ai",
     "artificial intelligence",
-    "supercomputing"
+    "supercomputing",
+    "künstliche intelligenz",
+    "intelligence artificielle",
+    "生成AI",
+    "인공지능",
+    "inteligencia artificial",
+    "inteligência artificial",
+    "AI supercomputer",
+    "ChatGPT Edu",
+    "e-infrastructure resources"
   ],
   "support": [
     "免费",
@@ -78,7 +107,15 @@
     "access",
     "free of charge",
     "dedicated platform",
-    "computing and storage resources"
+    "computing and storage resources",
+    "Förderung",
+    "gratuit",
+    "無償",
+    "무료",
+    "지원",
+    "subvención",
+    "gratuito",
+    "subsídio"
   ],
   "ignore_title": [
     "招标公告",
@@ -94,5 +131,31 @@
     "中标公告",
     "采购更正",
     "评审服务"
+  ],
+  "discovery_queries": [
+    [
+      "compute voucher",
+      "compute credits",
+      "AI compute funding",
+      "free compute access"
+    ],
+    [
+      "university AI access",
+      "free AI access",
+      "ChatGPT Edu",
+      "campus AI tools"
+    ],
+    [
+      "token credits",
+      "API credits",
+      "AI resource allocation",
+      "public AI infrastructure"
+    ],
+    [
+      "public compute access",
+      "AI access subsidies",
+      "AI compute subsidy",
+      "AI research resource"
+    ]
   ]
 }

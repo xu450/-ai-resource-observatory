@@ -222,6 +222,10 @@ function updates() {
   const newest = dated(db.records)[0]?.publication_date;
   const successful = last && !last.probe && ["ok","partial"].includes(last.status);
   const active = db.sources.filter(item=>item.enabled!==false).length;
+  const discovery = last?.discovery;
+  const history = last?.history ?? [];
+  const searchHits = [...(db.search_hits ?? [])].sort((a,b)=>compare(b.first_seen_at,a.first_seen_at));
+  const dynamic = db.sources.filter(item=>item.activated_at || item.added_at).sort((a,b)=>compare(b.activated_at ?? b.added_at,a.activated_at ?? a.added_at));
   return `<header class="intro"><h1>最新动态</h1><p>查询正式记录、监测线索和最近一次运行情况。</p></header>
     <div class="grid"><section class="panel"><h2>数据库与网站</h2><dl class="details">
     <dt>最新资料发布日期</dt><dd>${safe(newest ?? "暂无记录")}</dd>
@@ -232,7 +236,13 @@ function updates() {
     <dt>最近运行</dt><dd>${safe(last ? statuses[last.status] ?? last.status : "暂无记录")}${last?.probe ? " · 只读测试" : ""}</dd>
     <dt>最近成功抓取</dt><dd>${safe(formatTime(successful ? last.finished_at : last?.last_success_at))}</dd>
     <dt>计划时间</dt><dd>每天 08:15（北京时间），以 GitHub 实际触发为准</dd>
-    <dt>此次增量</dt><dd>${last && "new_candidates" in last ? `${last.new_candidates} 个新链接，${last.changed_versions} 个新版本` : "暂无记录"}</dd></dl></section></div>
+    <dt>此次增量</dt><dd>${last && "new_candidates" in last ? `${last.new_candidates} 个新观察链接，${last.changed_versions} 个观察版本` : "暂无记录"}</dd></dl></section></div>
+    <section class="panel full"><h2>开放发现与历史轮查</h2><dl class="details">
+    <dt>开放检索</dt><dd>${discovery ? `${safe(discovery.provider)} · ${safe(statuses[discovery.status] ?? (discovery.status==="failed" ? "检索失败" : discovery.status))} · 返回 ${discovery.results} 条 · 新线索 ${discovery.new} 条 · 新启用 ${discovery.activated} 个来源` : "暂无运行记录"}</dd>
+    <dt>历史轮查</dt><dd>${history.length ? `检查 ${history.length} 个历史入口，可访问 ${history.filter(item=>item.status!=="failed").length} 个` : "暂无运行记录"}</dd>
+    <dt>最近加入入口</dt><dd>${dynamic.length ? dynamic.slice(0,5).map(item=>source(item.url,item.name)).join(" · ") : "暂无新增监测入口"}</dd></dl>
+    ${discovery?.errors?.length || history.some(item=>item.errors?.length) ? `<details><summary>查看开放检索及历史轮查异常</summary><ul>${[...(discovery?.errors ?? []), ...history.flatMap(item=>item.errors ?? [])].map(e=>`<li>${source(e.url,"入口")} · ${safe(e.type)} · ${safe(e.type ?? "")} ${safe(e.reason)}</li>`).join("")}</ul></details>` : ""}
+    ${searchHits.length ? `<details><summary>查看最近的开放索引线索</summary><ul class="list">${searchHits.slice(0,15).map(hit=>`<li>${source(hit.url,hit.title)} <small>${safe(hit.publisher_domain)} · ${safe(hit.publisher_country ?? "媒体来源地未标注")}</small></li>`).join("")}</ul></details>` : ""}</section>
     <section class="panel"><h2>近期发布的政策与实践</h2>${recordList(dated(db.records.filter(row=>row.publication_date)).slice(0,10))}</section>
     <section class="panel full"><h2>历史资料补录</h2>${recordList(dated(db.records.filter(row=>row.verification_status==="已有资料导入")).slice(0,5))}<p><a href="#cn-government">查看全部导入资料</a></p></section>
     <section class="panel full"><h2>监测线索与版本</h2>
@@ -242,7 +252,8 @@ function updates() {
       return `<li>${tag(candidateStatus(item),"pending")} ${source(item.source_url,newestVersion.title)}
       <div class="meta">${safe(item.institution)} · 首次发现 ${safe(formatTime(item.first_seen_at))} · ${item.versions.length} 个观察版本</div>
       <details><summary>核对依据与观察历史</summary>${[...item.versions].reverse().map(version=>`<p class="meta">${safe(formatTime(version.observed_at))} · ${safe(version.format)} · ${safe(version.publication_date ?? "原文发布日期未识别")}</p>
-        <blockquote>${safe(version.excerpt)}</blockquote>${tags(version.keywords)}${version.attachments.map(file=>`<p>${source(file.url,file.title)}</p>`).join("")}`).join("")}
+        <blockquote>${safe(version.excerpt)}</blockquote>${tags(version.keywords)}
+        ${Object.entries(version.field_signals ?? {}).map(([name, items])=>`<p class="meta">${safe(name)}（待核） · ${safe(items.join(" · "))}</p>`).join("")}${version.attachments.map(file=>`<p>${source(file.url,file.title)}</p>`).join("")}`).join("")}
         ${item.related_record_ids.map(id=>`<button class="text-button" data-record="${safe(id)}">查看关联正式记录</button>`).join("")}</details></li>`;
     }).join("")}</ul>` : '<p class="empty">暂无持久化监测线索。</p>'}</section>
     <section class="panel full"><h2>监测范围与来源状态</h2>
@@ -251,8 +262,8 @@ function updates() {
     <tbody>${db.sources.map(item=>{
       const result = results.get(item.id);
       return `<tr><td>${source(item.url,item.name)}</td><td>${safe(item.mode)}</td><td>${safe(uniq([item.country,item.province]).join(" · "))}</td><td>
-      ${safe(item.enabled===false ? "已停用" : result ? sourceStatus[result.status] : "尚无运行记录")}
-      ${result?.errors?.length ? `<details><summary>${result.errors.length} 条异常</summary><ul>${result.errors.map(e=>`<li>${source(e.url,"来源链接")} · ${safe(e.reason)}</li>`).join("")}</ul></details>` : ""}</td></tr>`;
+      ${safe(item.enabled===false ? item.note ?? "候选来源，尚未启用" : result ? sourceStatus[result.status] : "尚无运行记录")}
+      ${result?.errors?.length ? `<details><summary>${result.errors.length} 条异常</summary><ul>${result.errors.map(e=>`<li>${source(e.url,"来源链接")} · ${safe(e.type ?? "")} ${safe(e.reason)}</li>`).join("")}</ul></details>` : ""}</td></tr>`;
     }).join("")}</tbody></table></div></section>`;
 }
 
@@ -262,18 +273,23 @@ function downloads() {
    <div class="grid">${formats.map(([ext,label,caption])=>`<section class="panel"><h2>${label}</h2><p>${caption}</p><p><a class="button" href="./downloads/records.${ext}" download>下载 ${label}</a></p></section>`).join("")}
    <section class="panel"><h2>数据字典</h2><p>字段定义、类型与统计口径。</p><p><a class="button" href="./downloads/dictionary.csv" download>下载数据字典</a></p></section></div>
    <section class="panel"><h2>地区覆盖记录</h2><p>原汇编中单独保存的 ${db.coverage.length} 条检索覆盖记录。</p><p><a class="button" href="./downloads/coverage.json" download>下载覆盖记录 JSON</a></p></section>
-   <section class="panel full"><h2>使用筛选结果</h2><p>各专题可按地区、机构、政策工具和期间筛选并导出。引用单条记录时，可附记录编号、官方原文链接与核验日期。</p></section>`;
+   <section class="panel"><h2>自动监测记录</h2><p>包含观测版本、开放索引线索和候选监测来源。</p><p><a class="button" href="./downloads/monitoring.json" download>下载监测记录 JSON</a></p></section>
+   <section class="panel full"><h2>使用筛选结果</h2><p>各专题可按地区、机构、政策工具和期间筛选并导出。引用记录时，可附记录编号、来源和核验状态。</p></section>`;
 }
 
 function methods() {
+  const countries = uniq(db.records.map(row=>row.country)).length;
+  const government = uniq(db.records.filter(row=>row.institution_type==="政府").map(row=>row.institution)).length;
+  const universities = uniq(db.records.filter(row=>row.institution_type==="高校").map(row=>row.institution)).length;
+  const monitor = count(db.sources.filter(row=>row.enabled!==false), row=>db.categories[row.category]);
   return `<header class="intro"><h1>关于平台与研究方法</h1><p>AI Resource Accessibility Observatory</p></header>
     <div class="docs">
-    <section class="panel"><h2>收录范围</h2><p>收录国内外政府、高校和教育科研组织降低算力、模型和词元使用成本的政策与实践。一般课程发布、商业产品宣传及缺少直接资源供给内容的新闻不计入。</p></section>
+    <section class="panel"><h2>收录范围</h2><p>收录国内外政府、高校和教育科研组织降低算力、模型和词元使用成本的政策与实践。一般课程发布、商业产品宣传及缺少直接资源供给内容的新闻不计入。</p><p>数据库覆盖 ${countries} 个国家和地区，已具名政府机构 ${government} 家、高校 ${universities} 所。监测入口分布为 ${safe(monitor.map(([label,n])=>`${label} ${n}`).join(" · "))}。</p></section>
     <section class="panel"><h2>如何核验</h2><p>以政府正式文件、公告和机构服务说明为依据核查政策实际提供的资源。原文未披露的字段保留为空。财务额度保留币种、周期及预算性质。已明示失效、替代的记录保留历史状态。</p><p>自动抓取只生成待核验线索和版本观察。只出现关键词、官方域名或可访问链接，尚不足以确认资料中的政策事实。</p></section>
     <section class="panel"><h2>统计口径</h2><p>文件与政策组使用独立编号。年度申报和实施通知与原政策并列保存，同组政策在政策数量中去重。工具和对象可多选，类别之和可能超过政策组数。</p>
     <p>发布日期、首次收录日期、数据更新时间和网站构建时间分别记录。今日及近 7 日发布指标使用明确到日的资料发布日期。历史资料补录日期单列。</p></section>
     <section class="panel"><h2>原始材料审计</h2><p>第三方原始汇编有 95 行，覆盖 31 个省区市。其中 85 行是政策线索，10 行用于记录原汇编的检索覆盖。全部政策线索可追溯到记录编号。专题同时展示已有资料导入和本站核验记录。导入资料的来源类型基于汇编链接，关键条款仍可复核。</p><p>原汇编综合金额缺乏一致的财政基数和可复算明细。本站保留来源中的年度预算、计划发放额度、资金性质及其他金额口径。</p></section>
-    <section class="panel"><h2>监测与更新</h2><p>每个公开入口按其栏目、订阅源、站点地图或原文进行增量检查。抓取状态见最新动态。GitHub Actions 定时可能延迟，运行失败时网站保留最后一次成功发布的数据。</p>
+    <section class="panel"><h2>监测与更新</h2><p>每天同时检索未限定域名的全球新闻索引、复查已配置的官方栏目或订阅源，并分批轮查历史公开链接。开放索引覆盖取决于收录与语言处理，官方来源候选需有可访问且相关的栏目或订阅源才自动启用。抓取状态见最新动态。GitHub Actions 定时可能延迟，故障时保留历史库。</p>
     <p>${source("https://github.com/xu450/-ai-resource-observatory","项目仓库")} · ${source("https://github.com/xu450/-ai-resource-observatory/actions","运行历史")}</p></section></div>`;
 }
 

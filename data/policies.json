@@ -5349,5 +5349,76 @@
     "source_date_note": "2026（柳州市同步推出）",
     "validity_note": "2026 年度",
     "reference_urls": null
+  },
+  {
+    "record_id": "uk-airr-open-call-2026",
+    "policy_id": "uk-airr",
+    "title": "英国 AIRR 2026 开放算力申请",
+    "institution": "UK Research and Innovation",
+    "institution_type": "科研资助机构",
+    "category": "world-government",
+    "country": "英国",
+    "province": null,
+    "city": null,
+    "level": "国家级",
+    "document_type": "申领通知",
+    "document_number": null,
+    "publication_date": null,
+    "effective_date": null,
+    "expiry_date": null,
+    "instrument_type": [
+      "公共算力"
+    ],
+    "target_group": [
+      "科研机构",
+      "企业"
+    ],
+    "support_method": "按项目分配超级计算机 GPU 小时",
+    "subsidy_ratio": null,
+    "subsidy_cap": null,
+    "budget": null,
+    "budget_period": null,
+    "budget_type": null,
+    "token_quota": null,
+    "quota_period": null,
+    "available_models": null,
+    "funding_source": null,
+    "application_method": "本轮于2026年7月17日16时截止，项目使用期限为6或12个月。",
+    "policy_status": "申请已截止",
+    "summary": "英国 AI Research Resource 的该轮开放申请为合资格项目分配 Isambard-AI GPU 时数，按项目设定使用额度。公告说明该申报渠道提供算力资源。",
+    "evidence_excerpt": "Each project can apply for between 50,000 and 1.4 million graphics processing unit",
+    "source_url": "https://www.gov.uk/government/publications/ai-research-resource/ai-open-access-call",
+    "source_type": "官方原文",
+    "verification_status": "已核验",
+    "first_seen_at": "2026-11-29",
+    "last_checked_at": "2026-11-29",
+    "related_record_ids": [
+      "uk-airr"
+    ],
+    "supersedes": null,
+    "seed_ids": null,
+    "subsidy_ratio_pct": null,
+    "subsidy_cap_amount": null,
+    "budget_amount": null,
+    "token_quota_amount": null,
+    "currency": null,
+    "support_details": null,
+    "quota_details": [
+      {
+        "amount": 50000,
+        "unit": "GPU小时（下限）",
+        "period": "6或12个月",
+        "target": "每个项目"
+      },
+      {
+        "amount": 1400000,
+        "unit": "GPU小时（上限）",
+        "period": "6或12个月",
+        "target": "每个项目"
+      }
+    ],
+    "source_date_note": "官方页面于2026-09-28更新",
+    "validity_note": null,
+    "reference_urls": null
   }
 ]
