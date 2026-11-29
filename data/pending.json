@@ -78,6 +78,268 @@
           "observed_at": "2026-11-29T22:49:55+08:00"
         }
       ]
+    },
+    "a11a08284bf7a0e91e84c588": {
+      "source_url": "https://whsj.wuhan.gov.cn/tzgg_93641/202611/t20261110_2877414.shtml",
+      "source_id": "wuhan-notices",
+      "category": "cn-government",
+      "institution": "武汉市数据局",
+      "country": "中国",
+      "province": "湖北省",
+      "first_seen_at": "2026-11-29T23:43:16+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "关于武汉市算力券算力供给方遴选结果的公告 - 武汉市数据局",
+          "publication_date": "2026-11-10",
+          "format": "HTML",
+          "keywords": [
+            "算力券"
+          ],
+          "excerpt": "6-11-10 15:32 来源： 武汉市数据局 分享到 根据《武汉市算力券管理办法》《武汉市数据局关于组织开展武汉市算力供给方入库遴选的通知》有关要求，武汉市数据局近期开展了算力供给方遴选工作，经公开征集、初",
+          "attachments": [],
+          "content_sha256": "63f33e816fb145cc1b9b1eca1c4e2a86bf40843829c88fe51a95ad06d338a510",
+          "fingerprint": "fb02a6002885f762d61380fa798a8bb950469be8aa9a45cede42397a68484020",
+          "observed_at": "2026-11-29T23:43:16+08:00"
+        }
+      ]
+    },
+    "5670b60531b34ef60680380a": {
+      "source_url": "https://www.nsf.gov/focus-areas/si/nairr",
+      "source_id": "nsf-ai",
+      "category": "world-government",
+      "institution": "美国国家科学基金会",
+      "country": "美国",
+      "province": null,
+      "first_seen_at": "2026-11-29T23:43:40+08:00",
+      "related_record_ids": [
+        "us-nsf-nairr"
+      ],
+      "versions": [
+        {
+          "title": "National Artificial Intelligence Research Resource",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "compute credits",
+            "AI Research Resource"
+          ],
+          "excerpt": "ry by expanding access to advanced AI research resources through the NAIRR portal and coordinated allocat",
+          "attachments": [],
+          "content_sha256": "35ab99f35a15b299a64407530949a58ba4e57a08cfcea51afc20304329b8d6a8",
+          "fingerprint": "f1785b3e7e0cb99dc0c24de4213798578f2a35cc57f2e8ee0604b4d770ef84e7",
+          "observed_at": "2026-11-29T23:43:40+08:00"
+        }
+      ]
+    },
+    "d56f89d90be748340a42d4ee": {
+      "source_url": "https://www.nsf.gov/funding/opportunities/dcl-advancing-research-intersection-biology-artificial",
+      "source_id": "nsf-ai",
+      "category": "world-government",
+      "institution": "美国国家科学基金会",
+      "country": "美国",
+      "province": null,
+      "first_seen_at": "2026-11-29T23:43:41+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Advancing Research at the intersection of Biology and Artificial Intelligence/Machine Learning (AI/ML)",
+          "publication_date": "2024-09-17",
+          "format": "HTML",
+          "keywords": [
+            "artificial intelligence",
+            "available to",
+            "funding opportunity",
+            "pilot",
+            "access to",
+            "access"
+          ],
+          "excerpt": "at the intersection of Biology and Artificial Intelligence/Machine Learning (AI/ML) Encourages proposals ",
+          "attachments": [],
+          "content_sha256": "988b0eb65b38dff46861553230455147a978dbcb2eefe375f312f8bb9b524c80",
+          "fingerprint": "971cfe886d83a9b9f8df20d77261a1355849f0cd21691c6ecdc77fbc542ab350",
+          "observed_at": "2026-11-29T23:43:41+08:00"
+        }
+      ]
+    },
+    "4ef0f52cdbb4597a01555208": {
+      "source_url": "https://www.nsf.gov/funding/opportunities/nairr-oc-foundations-operating-national-artificial-intelligence/506437/nsf25-546",
+      "source_id": "nsf-ai",
+      "category": "world-government",
+      "institution": "美国国家科学基金会",
+      "country": "美国",
+      "province": null,
+      "first_seen_at": "2026-11-29T23:43:45+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Foundations for Operating the National Artificial Intelligence Research Resource: the NAIRR Operations Center (NAIRR-OC)",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "AI Research Resource"
+          ],
+          "excerpt": " to manage and expand the National AI Research Resource, providing U.S. researchers and educators sustain",
+          "attachments": [],
+          "content_sha256": "e306dc5067a15c0998c10d455e611ca0392954e8f24d2c4fc643f7b0db257383",
+          "fingerprint": "85dc03592acc1e5d0ace25d20ed450f8e6894b21ab7e1510fd727b3522a66066",
+          "observed_at": "2026-11-29T23:43:45+08:00"
+        }
+      ]
+    },
+    "add2d5f75198ec91d49d6f4b": {
+      "source_url": "https://www.gov.uk/business-and-industry/artificial-intelligence",
+      "source_id": "uk-airr",
+      "category": "world-government",
+      "institution": "英国科学、创新与技术部",
+      "country": "英国",
+      "province": null,
+      "first_seen_at": "2026-11-29T23:43:48+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Artificial intelligence - GOV.UK",
+          "publication_date": "2026-09-08",
+          "format": "HTML",
+          "keywords": [
+            "AI Research Resource"
+          ],
+          "excerpt": "Science, Innovation and Technology AI Research Resource Guidance 28 September 2026 Department for Busines",
+          "attachments": [],
+          "content_sha256": "fc1305bebd6e9d09f037351bbb724072b5a9a172a22bfc3707b92b872561ccfd",
+          "fingerprint": "152f0785dea598d7485938ffcf10a1aeaabf52f5925a43ad89ae74eb6e9a349b",
+          "observed_at": "2026-11-29T23:43:48+08:00"
+        }
+      ]
+    },
+    "37cc24e8af560b8c0e6caee9": {
+      "source_url": "https://uit.stanford.edu/news/stanford-ai-tools-november-2026-platform-updates",
+      "source_id": "stanford-ai",
+      "category": "world-university",
+      "institution": "Stanford University",
+      "country": "美国",
+      "province": "California",
+      "first_seen_at": "2026-11-29T23:43:50+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Stanford AI Tools: November 2026 Platform Updates",
+          "publication_date": "2026-11-17",
+          "format": "HTML",
+          "keywords": [
+            "AI Playground"
+          ],
+          "excerpt": "t videos within Gemini Enterprise. AI Playground What’s new Gemini 3.1 Flash-Lite is available in AI Play",
+          "attachments": [],
+          "content_sha256": "1eb66e642ea67bdb8504f987b43c71cca85d62b2f81b9a9bd8fec3ed7dc41e55",
+          "fingerprint": "ead88806d78e8235b67907a447a6f1f145a67227976c3e505f14a9bd20e63621",
+          "observed_at": "2026-11-29T23:43:50+08:00"
+        }
+      ]
+    },
+    "f5a14a6a7067293a2232eff9": {
+      "source_url": "https://uit.stanford.edu/news/stanford-ai-tools-october-2026-platform-updates",
+      "source_id": "stanford-ai",
+      "category": "world-university",
+      "institution": "Stanford University",
+      "country": "美国",
+      "province": "California",
+      "first_seen_at": "2026-11-29T23:43:51+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Stanford AI Tools: October 2026 Platform Updates",
+          "publication_date": "2026-10-19",
+          "format": "HTML",
+          "keywords": [
+            "AI Playground"
+          ],
+          "excerpt": "ow available in Gemini Enterprise. AI Playground The AI Playground provides access to several new models,",
+          "attachments": [],
+          "content_sha256": "cbc067eb4b59d5c71e21a3a85f918ce636a674d6bd65fcc710372cee65fd8acc",
+          "fingerprint": "a59a8dbf8b2c134e31f8924c4001704e6c5c337040a0297cc285bf004692e6ab",
+          "observed_at": "2026-11-29T23:43:51+08:00"
+        }
+      ]
+    },
+    "fe18d8d83ef52fc07f633ae9": {
+      "source_url": "https://uit.stanford.edu/news/stanford-ai-tools-latest-updates",
+      "source_id": "stanford-ai",
+      "category": "world-university",
+      "institution": "Stanford University",
+      "country": "美国",
+      "province": "California",
+      "first_seen_at": "2026-11-29T23:43:52+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Stanford AI Tools: Latest Updates",
+          "publication_date": "2026-09-14",
+          "format": "HTML",
+          "keywords": [
+            "AI Playground"
+          ],
+          "excerpt": "r body of work. AI API Gateway and AI Playground For developers and researchers building directly against",
+          "attachments": [],
+          "content_sha256": "f0a4a60b5b66fc1827c572c5514ca5449b68d8fa7e71f025351ac2480efeea45",
+          "fingerprint": "0df2d5b17fa1de23e92de7fe255b05599fd2a1b7335cd01d277959da3f9e143b",
+          "observed_at": "2026-11-29T23:43:52+08:00"
+        }
+      ]
+    },
+    "5a3a4ca3d5429c76c6125637": {
+      "source_url": "https://uit.stanford.edu/news/new-ai-tools-stanford-arrive-june-30",
+      "source_id": "stanford-ai",
+      "category": "world-university",
+      "institution": "Stanford University",
+      "country": "美国",
+      "province": "California",
+      "first_seen_at": "2026-11-29T23:43:53+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "New AI Tools for Stanford Arrive June 30",
+          "publication_date": "2026-06-24",
+          "format": "HTML",
+          "keywords": [
+            "AI tools",
+            "available to",
+            "pilot",
+            "access to",
+            "access"
+          ],
+          "excerpt": "New AI Tools for Stanford Arrive June 30 OpenAI ChatGPT Edu, Google Gemini Enterprise, and Anthropic Clau",
+          "attachments": [],
+          "content_sha256": "1d8ebc6805db35568d859490770a13698eadc39336b5416eb289b50d7e8e9467",
+          "fingerprint": "8a0215a5cda0120817ce1ad512d6475020f8cc19a61503e582091888da9fdec4",
+          "observed_at": "2026-11-29T23:43:53+08:00"
+        }
+      ]
+    },
+    "cb377e3fb5f6276400789bce": {
+      "source_url": "https://uit.stanford.edu/news/stanford-ai-playground-now-approved-high-risk-data",
+      "source_id": "stanford-ai",
+      "category": "world-university",
+      "institution": "Stanford University",
+      "country": "美国",
+      "province": "California",
+      "first_seen_at": "2026-11-29T23:43:55+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Stanford AI Playground Now Approved for High Risk Data",
+          "publication_date": "2026-05-13",
+          "format": "HTML",
+          "keywords": [
+            "AI Playground"
+          ],
+          "excerpt": "Stanford AI Playground Now Approved for High Risk Data May 13, 2026 University IT’s AI Playground is now ",
+          "attachments": [],
+          "content_sha256": "fc90f57e6eaba959dd2c0c587305c0428d3b4963e3dbedf60133cc4ca8593968",
+          "fingerprint": "9de5b4920520c386216ba6242d67f38d1f024e4f93f778dfa415296a03842990",
+          "observed_at": "2026-11-29T23:43:55+08:00"
+        }
+      ]
     }
   }
 }
