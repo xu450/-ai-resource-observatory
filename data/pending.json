@@ -76,6 +76,18 @@
           "content_sha256": "8ba1e5f279019fb016c84b715681ad0c55ffb7cda12d9904b77d8af9948ecd6f",
           "fingerprint": "a2c9e72c4599d44f513381db4ca71b2ac331bf09367bf88f670b97a5101fc66d",
           "observed_at": "2026-11-29T22:49:55+08:00"
+        },
+        {
+          "title": "人工智能服务平台-同济大学信息化办公室",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [],
+          "excerpt": "首页 > 服务指南 > 科研服务 > 人工智能服务平台 服务指南 基础服务 统一身份认证服务 网络服务 邮件服务 同济云盘 校园卡服务 电子签章服务 正版软件平台 单位短信平台申请 教学服务 Canvas学习管",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "8ba1e5f279019fb016c84b715681ad0c55ffb7cda12d9904b77d8af9948ecd6f",
+          "fingerprint": "d2f6a6fa4ea4940d3ddb5b6ffb410f4eed1f8f5c5cfc321006212a604b3ed7a6",
+          "observed_at": "2026-11-29T23:49:03+08:00"
         }
       ]
     },
@@ -129,6 +141,21 @@
           "content_sha256": "35ab99f35a15b299a64407530949a58ba4e57a08cfcea51afc20304329b8d6a8",
           "fingerprint": "f1785b3e7e0cb99dc0c24de4213798578f2a35cc57f2e8ee0604b4d770ef84e7",
           "observed_at": "2026-11-29T23:43:40+08:00"
+        },
+        {
+          "title": "National Artificial Intelligence Research Resource",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "compute credits",
+            "AI Research Resource"
+          ],
+          "excerpt": "ry by expanding access to advanced AI research resources through the NAIRR portal and coordinated allocat",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "35ab99f35a15b299a64407530949a58ba4e57a08cfcea51afc20304329b8d6a8",
+          "fingerprint": "ee93cd730385abe7d5e1e6c3b33382f383118529cef5e8b8661c741b4b44b714",
+          "observed_at": "2026-11-29T23:49:11+08:00"
         }
       ]
     },
@@ -159,6 +186,25 @@
           "content_sha256": "988b0eb65b38dff46861553230455147a978dbcb2eefe375f312f8bb9b524c80",
           "fingerprint": "971cfe886d83a9b9f8df20d77261a1355849f0cd21691c6ecdc77fbc542ab350",
           "observed_at": "2026-11-29T23:43:41+08:00"
+        },
+        {
+          "title": "Advancing Research at the intersection of Biology and Artificial Intelligence/Machine Learning (AI/ML)",
+          "publication_date": "2024-09-17",
+          "format": "HTML",
+          "keywords": [
+            "artificial intelligence",
+            "available to",
+            "funding opportunity",
+            "pilot",
+            "access to",
+            "access"
+          ],
+          "excerpt": "at the intersection of Biology and Artificial Intelligence/Machine Learning (AI/ML) Encourages proposals ",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "988b0eb65b38dff46861553230455147a978dbcb2eefe375f312f8bb9b524c80",
+          "fingerprint": "73ef0dfcce74e3accd622a21cde620b60f80410d6404874c110cc6cc20d6c262",
+          "observed_at": "2026-11-29T23:49:12+08:00"
         }
       ]
     },
@@ -184,6 +230,20 @@
           "content_sha256": "e306dc5067a15c0998c10d455e611ca0392954e8f24d2c4fc643f7b0db257383",
           "fingerprint": "85dc03592acc1e5d0ace25d20ed450f8e6894b21ab7e1510fd727b3522a66066",
           "observed_at": "2026-11-29T23:43:45+08:00"
+        },
+        {
+          "title": "Foundations for Operating the National Artificial Intelligence Research Resource: the NAIRR Operations Center (NAIRR-OC)",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "AI Research Resource"
+          ],
+          "excerpt": " to manage and expand the National AI Research Resource, providing U.S. researchers and educators sustain",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "e306dc5067a15c0998c10d455e611ca0392954e8f24d2c4fc643f7b0db257383",
+          "fingerprint": "4c60d1bbffffbea2f499349fb77f74484b0339e46b6fe1cb58858d996eb25579",
+          "observed_at": "2026-11-29T23:49:16+08:00"
         }
       ]
     },
@@ -209,6 +269,20 @@
           "content_sha256": "fc1305bebd6e9d09f037351bbb724072b5a9a172a22bfc3707b92b872561ccfd",
           "fingerprint": "152f0785dea598d7485938ffcf10a1aeaabf52f5925a43ad89ae74eb6e9a349b",
           "observed_at": "2026-11-29T23:43:48+08:00"
+        },
+        {
+          "title": "Artificial intelligence - GOV.UK",
+          "publication_date": "2026-09-08",
+          "format": "HTML",
+          "keywords": [
+            "AI Research Resource"
+          ],
+          "excerpt": "Science, Innovation and Technology AI Research Resource Guidance 28 September 2026 Department for Busines",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "fc1305bebd6e9d09f037351bbb724072b5a9a172a22bfc3707b92b872561ccfd",
+          "fingerprint": "9ccc3eaabd1a2e6db7970dbeb5c95b1ac712199eb85e1e386ad5d9f1fe7b66bc",
+          "observed_at": "2026-11-29T23:49:20+08:00"
         }
       ]
     },
@@ -234,6 +308,20 @@
           "content_sha256": "1eb66e642ea67bdb8504f987b43c71cca85d62b2f81b9a9bd8fec3ed7dc41e55",
           "fingerprint": "ead88806d78e8235b67907a447a6f1f145a67227976c3e505f14a9bd20e63621",
           "observed_at": "2026-11-29T23:43:50+08:00"
+        },
+        {
+          "title": "Stanford AI Tools: November 2026 Platform Updates",
+          "publication_date": "2026-11-17",
+          "format": "HTML",
+          "keywords": [
+            "AI Playground"
+          ],
+          "excerpt": "t videos within Gemini Enterprise. AI Playground What’s new Gemini 3.1 Flash-Lite is available in AI Play",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "1eb66e642ea67bdb8504f987b43c71cca85d62b2f81b9a9bd8fec3ed7dc41e55",
+          "fingerprint": "10518eb51ef6d637067b9004355cc2dab402b5873d15b08e47b3ede5c8b2e30e",
+          "observed_at": "2026-11-29T23:49:22+08:00"
         }
       ]
     },
@@ -259,6 +347,20 @@
           "content_sha256": "cbc067eb4b59d5c71e21a3a85f918ce636a674d6bd65fcc710372cee65fd8acc",
           "fingerprint": "a59a8dbf8b2c134e31f8924c4001704e6c5c337040a0297cc285bf004692e6ab",
           "observed_at": "2026-11-29T23:43:51+08:00"
+        },
+        {
+          "title": "Stanford AI Tools: October 2026 Platform Updates",
+          "publication_date": "2026-10-19",
+          "format": "HTML",
+          "keywords": [
+            "AI Playground"
+          ],
+          "excerpt": "ow available in Gemini Enterprise. AI Playground The AI Playground provides access to several new models,",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "cbc067eb4b59d5c71e21a3a85f918ce636a674d6bd65fcc710372cee65fd8acc",
+          "fingerprint": "cb58a5fda4c17ba1bd8b554f295cd30d4b7b52476f3be041220da6bd794f066d",
+          "observed_at": "2026-11-29T23:49:23+08:00"
         }
       ]
     },
@@ -284,6 +386,20 @@
           "content_sha256": "f0a4a60b5b66fc1827c572c5514ca5449b68d8fa7e71f025351ac2480efeea45",
           "fingerprint": "0df2d5b17fa1de23e92de7fe255b05599fd2a1b7335cd01d277959da3f9e143b",
           "observed_at": "2026-11-29T23:43:52+08:00"
+        },
+        {
+          "title": "Stanford AI Tools: Latest Updates",
+          "publication_date": "2026-09-14",
+          "format": "HTML",
+          "keywords": [
+            "AI Playground"
+          ],
+          "excerpt": "r body of work. AI API Gateway and AI Playground For developers and researchers building directly against",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "f0a4a60b5b66fc1827c572c5514ca5449b68d8fa7e71f025351ac2480efeea45",
+          "fingerprint": "9bb2f35fa96e16ca20dc8c15b06f5c238cb387b51aa224f25044c412c657faa4",
+          "observed_at": "2026-11-29T23:49:24+08:00"
         }
       ]
     },
@@ -313,6 +429,25 @@
           "content_sha256": "1d8ebc6805db35568d859490770a13698eadc39336b5416eb289b50d7e8e9467",
           "fingerprint": "8a0215a5cda0120817ce1ad512d6475020f8cc19a61503e582091888da9fdec4",
           "observed_at": "2026-11-29T23:43:53+08:00"
+        },
+        {
+          "title": "New AI Tools for Stanford Arrive June 30",
+          "publication_date": "2026-06-24",
+          "format": "HTML",
+          "keywords": [
+            "AI tools",
+            "ChatGPT Edu",
+            "available to",
+            "pilot",
+            "access to",
+            "access"
+          ],
+          "excerpt": "New AI Tools for Stanford Arrive June 30 OpenAI ChatGPT Edu, Google Gemini Enterprise, and Anthropic Clau",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "1d8ebc6805db35568d859490770a13698eadc39336b5416eb289b50d7e8e9467",
+          "fingerprint": "b533bb2f02fdb5b82f34c5e0243cb7577c5d9c799d3bf562ded0817f0e033092",
+          "observed_at": "2026-11-29T23:49:25+08:00"
         }
       ]
     },
@@ -338,6 +473,270 @@
           "content_sha256": "fc90f57e6eaba959dd2c0c587305c0428d3b4963e3dbedf60133cc4ca8593968",
           "fingerprint": "9de5b4920520c386216ba6242d67f38d1f024e4f93f778dfa415296a03842990",
           "observed_at": "2026-11-29T23:43:55+08:00"
+        },
+        {
+          "title": "Stanford AI Playground Now Approved for High Risk Data",
+          "publication_date": "2026-05-13",
+          "format": "HTML",
+          "keywords": [
+            "AI Playground"
+          ],
+          "excerpt": "Stanford AI Playground Now Approved for High Risk Data May 13, 2026 University IT’s AI Playground is now ",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "fc90f57e6eaba959dd2c0c587305c0428d3b4963e3dbedf60133cc4ca8593968",
+          "fingerprint": "f2de3f3e020156aab3255e11c773e4527847771deb44c1877033c90acecad76b",
+          "observed_at": "2026-11-29T23:49:26+08:00"
+        }
+      ]
+    },
+    "80a74549dac834677b0d8aaf": {
+      "source_url": "https://ki-edu-nrw.ruhr-uni-bochum.de/ueber-das-projekt/phase-2/generative-kuenstliche-intelligenz/",
+      "source_id": "nrw-news",
+      "category": "world-university",
+      "institution": "KI:edu.nrw",
+      "country": "德国",
+      "province": "Nordrhein-Westfalen",
+      "first_seen_at": "2026-11-29T23:49:30+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Generative Künstliche Intelligenz",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "künstliche intelligenz",
+            "kostenlos"
+          ],
+          "excerpt": "rning Analytics POLARIS Generative Künstliche Intelligenz Querschnittsthemen AI Literacy Ethik Studienber",
+          "attachments": [
+            {
+              "url": "https://ki-edu-nrw.ruhr-uni-bochum.de/wp-content/uploads/2025/07/2025_07_09_KI-Strategiepapier_NRW.pdf",
+              "title": "KI-Strategiepapier NRW 2.0 herunterladen",
+              "sha256": "bd9f74224e4c21332d1bd8ce1c9a71fbed58ef0b625e91f09777804c6c16adf3",
+              "keywords": []
+            }
+          ],
+          "field_signals": {},
+          "content_sha256": "a9546d4fe470fdeeb4293581a1cf853d9b85ae799a393664cbe8329539e5e2ba",
+          "fingerprint": "3207303acfdb5d000e58bec7f5931b86dc08fd390755f0789dddc59fda40b88d",
+          "observed_at": "2026-11-29T23:49:30+08:00"
+        }
+      ]
+    },
+    "1b2b8b52cc35ec57c6483f01": {
+      "source_url": "https://ki-edu-nrw.ruhr-uni-bochum.de/tag/generative-kuenstliche-intelligenz/",
+      "source_id": "nrw-news",
+      "category": "world-university",
+      "institution": "KI:edu.nrw",
+      "country": "德国",
+      "province": "Nordrhein-Westfalen",
+      "first_seen_at": "2026-11-29T23:49:31+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Schlagwörter",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "KI-Inferenz"
+          ],
+          "excerpt": "as verändert sich in... Gemeinsame KI-Inferenz für NRW-Hochschulen 11. Mai 2026 Jessica Dudde Aus dem Net",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "02e170217ba9653c299fb4c9d23b0c72ea2dada4f38fb7f375884592bc8343f5",
+          "fingerprint": "62825c50c1dc0a9e9d1b168c74a0115fbf12d59e3806ad79ca50cc59910ef512",
+          "observed_at": "2026-11-29T23:49:31+08:00"
+        }
+      ]
+    },
+    "5b7c4c65f5aa00cb3c6ac787": {
+      "source_url": "https://www.sigma2.no/news/2026/national-library-norway-trained-two-language-models-olivia-three-days",
+      "source_id": "sigma2-news",
+      "category": "world-government",
+      "institution": "Sigma2",
+      "country": "挪威",
+      "province": null,
+      "first_seen_at": "2026-11-29T23:49:36+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "National Library of Norway trained two language models on Olivia in three days",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "GPU",
+            "language model",
+            "allocation"
+          ],
+          "excerpt": "onal Library of Norway trained two language models on Olivia in three days 24.11.2026 From 19 to 21 Octob",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "d4bccaa217ad74f8e846b58462bbf375874d0c63165c11e98348cc1fa6111bfd",
+          "fingerprint": "9e64d12635abf719624e0c696d7cd0f8b3fa194941ed0166b2b23348e2538557",
+          "observed_at": "2026-11-29T23:49:36+08:00"
+        }
+      ]
+    },
+    "a99c0547ee7d294ea5d77fd6": {
+      "source_url": "https://www.sigma2.no/news/2026/norway-joins-lumi-ai-europes-new-ai-supercomputer",
+      "source_id": "sigma2-news",
+      "category": "world-government",
+      "institution": "Sigma2",
+      "country": "挪威",
+      "province": null,
+      "first_seen_at": "2026-11-29T23:49:37+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Norway joins LUMI-AI, Europe's new AI supercomputer",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "GPU",
+            "artificial intelligence",
+            "AI supercomputer",
+            "available to",
+            "access to",
+            "access"
+          ],
+          "excerpt": "Norway joins LUMI-AI, Europe's new AI supercomputer 01.09.2026 EuroHPC Joint Undertaking (EuroHPC JU) has",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "073e3a85a141850943498034fd85da58305f7c17db0beb53d82732f896d6a64a",
+          "fingerprint": "c50ba6c9f13d928079fb5d71ec345ac3ac11de547365121491d6eb1de08fe10d",
+          "observed_at": "2026-11-29T23:49:37+08:00"
+        }
+      ]
+    },
+    "78e8494a566bb69c43f34216": {
+      "source_url": "https://www.sigma2.no/news/2026/norwegian-language-models-borealis-and-compute-behind-it",
+      "source_id": "sigma2-news",
+      "category": "world-government",
+      "institution": "Sigma2",
+      "country": "挪威",
+      "province": null,
+      "first_seen_at": "2026-11-29T23:49:38+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Norwegian language models Borealis and the compute behind it",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "language model",
+            "access to",
+            "access"
+          ],
+          "excerpt": "Norwegian language models Borealis and the compute behind it 12.08.2026 Earlier this week, the National L",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "d60845279dc6cf8c5d23910a3177c0ce06c4df7dd23ab1afbf9c8187aab7f181",
+          "fingerprint": "e93d7346a3f10d8ccf16be15a93e6f0e6765a04417d310e36ad287a45f661fb3",
+          "observed_at": "2026-11-29T23:49:38+08:00"
+        }
+      ]
+    },
+    "336136faff368eaa5b08d642": {
+      "source_url": "https://www.sigma2.no/news/2026/call-e-infrastructure-resources-0",
+      "source_id": "sigma2-news",
+      "category": "world-government",
+      "institution": "Sigma2",
+      "country": "挪威",
+      "province": null,
+      "first_seen_at": "2026-11-29T23:49:41+08:00",
+      "related_record_ids": [
+        "norway-sigma2-2026"
+      ],
+      "versions": [
+        {
+          "title": "Call for e-infrastructure resources",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "artificial intelligence",
+            "e-infrastructure resources",
+            "allocation",
+            "access to",
+            "access",
+            "computing and storage resources"
+          ],
+          "excerpt": "Call for e-infrastructure resources 16.06.2026 Does your project require large-scale computations, advanc",
+          "attachments": [
+            {
+              "url": "https://www.sigma2.no/sites/default/files/2026-06/Guidelines-RFK-2026.2-Final_0.pdf",
+              "title": "the Guidelines for Resource Allocation",
+              "sha256": "09b8dae2418142824980163a838439707afa6d1e5c647a98c60c55d664fa1c0c",
+              "keywords": [
+                "GPU",
+                "allocation",
+                "resource access",
+                "access to",
+                "access",
+                "computing and storage resources"
+              ]
+            }
+          ],
+          "field_signals": {},
+          "content_sha256": "32c4ebd90b184f141e589d17dccb04848fb451abce9bfb4fc4935496ab5d0ece",
+          "fingerprint": "f43a97c28a0aae2cf52193ef45e85bf86cc1e64941fbfba14feaa31de2845f25",
+          "observed_at": "2026-11-29T23:49:41+08:00"
+        }
+      ]
+    },
+    "0f95c6932ae6f5230cf687c5": {
+      "source_url": "https://uit.stanford.edu/service/ai-api-gateway",
+      "source_id": "history-rotation",
+      "category": "world-university",
+      "institution": "Stanford University",
+      "country": "美国",
+      "province": "California",
+      "first_seen_at": "2026-11-29T23:50:02+08:00",
+      "related_record_ids": [
+        "stanford-ai-api-gateway"
+      ],
+      "versions": [
+        {
+          "title": "AI API Gateway",
+          "publication_date": "2026-03-04",
+          "format": "HTML",
+          "keywords": [
+            "AI Playground"
+          ],
+          "excerpt": "PI access to the models within the AI Playground New Resources for Using AI Code Assistants With AI API G",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "fad006dd32be66416a2da48b180f324ed755d11e571942d66e0e3531cf0be7ee",
+          "fingerprint": "3bd16ed8c1d8ebaeee48fd8f8f419d22a53121c1610acf9457fdc034514158bd",
+          "observed_at": "2026-11-29T23:50:02+08:00"
+        }
+      ]
+    },
+    "c28fe6c748f80bbd0437dbe7": {
+      "source_url": "https://uit.stanford.edu/service/aiplayground",
+      "source_id": "history-rotation",
+      "category": "world-university",
+      "institution": "Stanford University",
+      "country": "美国",
+      "province": "California",
+      "first_seen_at": "2026-11-29T23:50:03+08:00",
+      "related_record_ids": [
+        "stanford-playground"
+      ],
+      "versions": [
+        {
+          "title": "AI Playground",
+          "publication_date": "2026-05-13",
+          "format": "HTML",
+          "keywords": [
+            "AI Playground"
+          ],
+          "excerpt": "AI Playground A Stanford-managed platform to explore the latest AI models and tools Launch Quick Start Gu",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "edb2eee1a6c7e3d56531615dac7e45bf95183d4d5ae61b37765ebf5abc648fa6",
+          "fingerprint": "9890db80aa03743429e038b1add8413b986d870043f9aa89d3564c4637aa8c04",
+          "observed_at": "2026-11-29T23:50:03+08:00"
         }
       ]
     }
