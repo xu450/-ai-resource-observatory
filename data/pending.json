@@ -24,6 +24,20 @@
           "content_sha256": "65d1d3e20a4048a2e7d2f7fad52eeed6d7831713f44e430a34032dc6db04cee2",
           "fingerprint": "69a31f73e209f024131e6bc306311948ebbc070b706e207f7727ec73952b77bf",
           "observed_at": "2026-11-29T22:49:48+08:00"
+        },
+        {
+          "title": "湖北省数据局印发《关于促进词元经济发展的若干措施》 - 武汉市数据局",
+          "publication_date": "2026-11-26",
+          "format": "HTML",
+          "keywords": [
+            "算力券"
+          ],
+          "excerpt": "新行动，发放“场景券”，鼓励龙头企业开放智能体应用场景。将词元消费纳入算力券补贴范围，落实OPC（One Person Company，一人公司）支持政策，为小微创业团队提供普惠词元额度。 五、创新词元服务模式",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "65d1d3e20a4048a2e7d2f7fad52eeed6d7831713f44e430a34032dc6db04cee2",
+          "fingerprint": "6693a25324306143f3b320cbd583ec73dbd4f34da69a1f9d348c7f0a2d31a4db",
+          "observed_at": "2026-11-29T23:57:38+08:00"
         }
       ]
     },
@@ -51,6 +65,20 @@
           "content_sha256": "367c7d0faf8a0d749afdfd0d2ac074f29602720b9b76fba2305493f845042fca",
           "fingerprint": "fc314c2b455de350c6b6002249bcaa0e82f9059eb05ee5255417e863a197916e",
           "observed_at": "2026-11-29T22:49:50+08:00"
+        },
+        {
+          "title": "武汉市数据局关于组织开展算力券申领工作的通知 - 武汉市数据局",
+          "publication_date": "2026-11-16",
+          "format": "HTML",
+          "keywords": [
+            "算力券"
+          ],
+          "excerpt": "： 武汉市数据局 分享到 各区数据主管部门、各有关单位： 根据《武汉市算力券管理办法》（武数据规〔2026〕2号）有关要求，现启动算力券申领工作，有关事项通知如下： 一、申领平台及时间 申领平台：武汉城市算力网",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "367c7d0faf8a0d749afdfd0d2ac074f29602720b9b76fba2305493f845042fca",
+          "fingerprint": "0b37caf466bfc139bd55286bef87004e4c36360bced463f229eab4e20acd9d47",
+          "observed_at": "2026-11-29T23:57:40+08:00"
         }
       ]
     },
@@ -113,6 +141,20 @@
           "content_sha256": "63f33e816fb145cc1b9b1eca1c4e2a86bf40843829c88fe51a95ad06d338a510",
           "fingerprint": "fb02a6002885f762d61380fa798a8bb950469be8aa9a45cede42397a68484020",
           "observed_at": "2026-11-29T23:43:16+08:00"
+        },
+        {
+          "title": "关于武汉市算力券算力供给方遴选结果的公告 - 武汉市数据局",
+          "publication_date": "2026-11-10",
+          "format": "HTML",
+          "keywords": [
+            "算力券"
+          ],
+          "excerpt": "6-11-10 15:32 来源： 武汉市数据局 分享到 根据《武汉市算力券管理办法》《武汉市数据局关于组织开展武汉市算力供给方入库遴选的通知》有关要求，武汉市数据局近期开展了算力供给方遴选工作，经公开征集、初",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "63f33e816fb145cc1b9b1eca1c4e2a86bf40843829c88fe51a95ad06d338a510",
+          "fingerprint": "02195b95c8b417393fe35bc6452820deb98e51826d8fe0569c0b9c007b39fbd9",
+          "observed_at": "2026-11-29T23:57:41+08:00"
         }
       ]
     },
@@ -322,6 +364,21 @@
           "content_sha256": "1eb66e642ea67bdb8504f987b43c71cca85d62b2f81b9a9bd8fec3ed7dc41e55",
           "fingerprint": "10518eb51ef6d637067b9004355cc2dab402b5873d15b08e47b3ede5c8b2e30e",
           "observed_at": "2026-11-29T23:49:22+08:00"
+        },
+        {
+          "title": "Stanford AI Tools: November 2026 Platform Updates",
+          "publication_date": "2026-11-17",
+          "format": "HTML",
+          "keywords": [
+            "AI Playground",
+            "ChatGPT Edu"
+          ],
+          "excerpt": "Platform Updates November 17, 2026 ChatGPT Edu, Google Gemini Enterprise, and Claude for Education remain",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "1eb66e642ea67bdb8504f987b43c71cca85d62b2f81b9a9bd8fec3ed7dc41e55",
+          "fingerprint": "34e14bad13e8f5096b924cf2420a29545c8685ab00610d83fc750f9dd956cdf1",
+          "observed_at": "2026-11-29T23:58:19+08:00"
         }
       ]
     },
@@ -361,6 +418,21 @@
           "content_sha256": "cbc067eb4b59d5c71e21a3a85f918ce636a674d6bd65fcc710372cee65fd8acc",
           "fingerprint": "cb58a5fda4c17ba1bd8b554f295cd30d4b7b52476f3be041220da6bd794f066d",
           "observed_at": "2026-11-29T23:49:23+08:00"
+        },
+        {
+          "title": "Stanford AI Tools: October 2026 Platform Updates",
+          "publication_date": "2026-10-19",
+          "format": "HTML",
+          "keywords": [
+            "AI Playground",
+            "ChatGPT Edu"
+          ],
+          "excerpt": " Platform Updates October 19, 2026 ChatGPT Edu, Google Gemini Enterprise, and Claude for Education remain",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "cbc067eb4b59d5c71e21a3a85f918ce636a674d6bd65fcc710372cee65fd8acc",
+          "fingerprint": "30370a18546200374b6bdddff9ba99b46222bd4f5424f317236663dafa3b5113",
+          "observed_at": "2026-11-29T23:58:20+08:00"
         }
       ]
     },
@@ -400,6 +472,21 @@
           "content_sha256": "f0a4a60b5b66fc1827c572c5514ca5449b68d8fa7e71f025351ac2480efeea45",
           "fingerprint": "9bb2f35fa96e16ca20dc8c15b06f5c238cb387b51aa224f25044c412c657faa4",
           "observed_at": "2026-11-29T23:49:24+08:00"
+        },
+        {
+          "title": "Stanford AI Tools: Latest Updates",
+          "publication_date": "2026-09-14",
+          "format": "HTML",
+          "keywords": [
+            "AI Playground",
+            "ChatGPT Edu"
+          ],
+          "excerpt": "er 14, 2026 In case you missed it: ChatGPT Edu, Google Gemini Enterprise, and Claude for Education were l",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "f0a4a60b5b66fc1827c572c5514ca5449b68d8fa7e71f025351ac2480efeea45",
+          "fingerprint": "1d609863cdb0d2c8c82a1b171ecf01779be9cfd0b893014aefc1e08603c7ea7f",
+          "observed_at": "2026-11-29T23:58:21+08:00"
         }
       ]
     },
@@ -448,6 +535,20 @@
           "content_sha256": "1d8ebc6805db35568d859490770a13698eadc39336b5416eb289b50d7e8e9467",
           "fingerprint": "b533bb2f02fdb5b82f34c5e0243cb7577c5d9c799d3bf562ded0817f0e033092",
           "observed_at": "2026-11-29T23:49:25+08:00"
+        },
+        {
+          "title": "New AI Tools for Stanford Arrive June 30",
+          "publication_date": "2026-06-24",
+          "format": "HTML",
+          "keywords": [
+            "ChatGPT Edu"
+          ],
+          "excerpt": "for Stanford Arrive June 30 OpenAI ChatGPT Edu, Google Gemini Enterprise, and Anthropic Claude for Educat",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "1d8ebc6805db35568d859490770a13698eadc39336b5416eb289b50d7e8e9467",
+          "fingerprint": "a5727304b3e142ada848893ba810d725016db1cbc2bd09a511290b954b482b6f",
+          "observed_at": "2026-11-29T23:58:22+08:00"
         }
       ]
     },
@@ -739,6 +840,71 @@
           "observed_at": "2026-11-29T23:50:03+08:00"
         }
       ]
+    },
+    "f95c3d2821ac2814646f92ab": {
+      "source_url": "https://news.nus.edu.sg/supercharging-education-building-ai-tools-to-support-teaching-and-learning-at-nus/",
+      "source_id": "nus-rss",
+      "category": "world-university",
+      "institution": "National University of Singapore",
+      "country": "新加坡",
+      "province": null,
+      "first_seen_at": "2026-11-29T23:58:49+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Supercharging education: Building AI tools to support teaching and learning at NUS",
+          "publication_date": "2026-09-15",
+          "format": "HTML",
+          "keywords": [
+            "AI tools",
+            "artificial intelligence",
+            "pilot"
+          ],
+          "excerpt": " Supercharging education: Building AI tools to support teaching and learning at NUS AI toolkeys featured ",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "b10fabc8a7188dcc392b2b146b0547322e347d0a76f8b44c5fdca86870f406e2",
+          "fingerprint": "84505855e1aba8d320baf70c523decb974a4c29f4d053e7079201177612a2f3b",
+          "observed_at": "2026-11-29T23:58:49+08:00"
+        }
+      ]
+    },
+    "90522db3dc0213e9ffe3db8e": {
+      "source_url": "https://whsj.wuhan.gov.cn/tzgg_93641/202609/t20260930_2856596.shtml",
+      "source_id": "history-rotation",
+      "category": "cn-government",
+      "institution": "武汉市数据局",
+      "country": "中国",
+      "province": "湖北省",
+      "first_seen_at": "2026-11-29T23:59:18+08:00",
+      "related_record_ids": [
+        "wuhan-2026-2"
+      ],
+      "versions": [
+        {
+          "title": "武汉市数据局关于印发武汉市算力券管理办法的通知 - 武汉市数据局",
+          "publication_date": "2026-09-30",
+          "format": "HTML",
+          "keywords": [
+            "算力券"
+          ],
+          "excerpt": "武汉市数据局 分享到 各有关单位： 经武汉市人民政府同意，现将《武汉市算力券管理办法》印发给你们，请做好政策宣传，认真遵照执行。 武汉市数据局 2026年9月28日 武汉市算力券管理办法 第一章 总则 第一条 ",
+          "attachments": [],
+          "field_signals": {
+            "资金额度": [
+              "补贴总额最高300万元"
+            ],
+            "支持对象": [
+              "支持对象、范围和标准 第四条 算力需求方包括企业（含OPC）、科研机构、高校、医疗机构"
+            ]
+          },
+          "content_sha256": "c1af2d2ff076e8092c820ccd0d9b3d780902b9fba286ac6a428379aaea8f75e2",
+          "fingerprint": "4dae79853b1233124dcca682b1e6e164ea1082684d74559dc3ffcddc7270d971",
+          "observed_at": "2026-11-29T23:59:18+08:00"
+        }
+      ]
     }
-  }
+  },
+  "search_hits": {},
+  "source_candidates": {}
 }
