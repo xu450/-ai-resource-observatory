@@ -48,7 +48,9 @@
     "AI access subsidies",
     "大模型调用补贴",
     "免费词元",
-    "Token额度"
+    "Token额度",
+    "ChatGPT Edu",
+    "campus AI access"
   ],
   "resource": [
     "算力",
@@ -157,5 +159,11 @@
       "AI compute subsidy",
       "AI research resource"
     ]
+  ],
+  "discovery_fallback_queries": [
+    "compute credits",
+    "AI compute funding",
+    "ChatGPT Edu",
+    "public AI infrastructure"
   ]
 }

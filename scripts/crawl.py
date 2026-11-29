@@ -18,7 +18,7 @@ from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
 from db import DATA, LOCAL, ROOT, clip, digest, normalize_url, now, read, records, update_lock, write
-from discovery import GDELT, checked_url, official_class, require_public_host, rotated, search
+from discovery import GDELT, HN, checked_url, official_class, require_public_host, rotated, search, search_hn
 from validate import validate
 
 AGENT = "AIResourceObservatory"
@@ -37,17 +37,19 @@ class Fetcher:
         self.session.headers.update({"User-Agent": f"{AGENT}/1.0"})
         self.last_request = {}
         self.robots = {}
+        self.delays = {}
         self.responses = {}
 
     def request(self, url):
         host = urlsplit(url).hostname
         for attempt in range(2):
-            pause = 1.0 - (time.monotonic() - self.last_request.get(host, 0))
+            pause = self.delays.get(host, 1.0) - (time.monotonic() - self.last_request.get(host, 0))
             if pause > 0:
                 time.sleep(pause)
             self.last_request[host] = time.monotonic()
             try:
-                response = self.session.get(url, timeout=TIMEOUT, allow_redirects=False, stream=True)
+                timeout = (6, 18) if host == "api.gdeltproject.org" else TIMEOUT
+                response = self.session.get(url, timeout=timeout, allow_redirects=False, stream=True)
                 if response.status_code not in {500, 502, 503, 504} or attempt:
                     return response
                 response.close()
@@ -66,8 +68,10 @@ class Fetcher:
                     content = self.body(response, 512 * 1024).decode("utf-8", errors="replace")
                     parser.parse(content.splitlines())
                     delay = parser.crawl_delay(AGENT) or parser.crawl_delay("*")
-                    if delay and delay > 1:
+                    if delay and delay > 30:
                         raise CrawlError(f"robots.txt 请求间隔为 {delay} 秒；暂缓此站")
+                    if delay:
+                        self.delays[parts.hostname] = max(1, delay)
                 elif response.status_code in (404, 410):
                     parser.parse([])
                 else:
@@ -410,7 +414,13 @@ def scan_global(fetcher, config, rules, formal, state, ordinal):
     try:
         query, hits = search(fetcher, rules, ordinal)
     except (CrawlError, ValueError, OSError, requests.RequestException) as exc:
-        return {**result, "status": "failed", "errors": [{"url": GDELT, "reason": str(exc)[:180]}]}
+        result["errors"].append({"url": GDELT, "reason": str(exc)[:180]})
+        try:
+            query, hits = search_hn(fetcher, rules, ordinal)
+            result["provider"] = "Algolia Hacker News"
+        except (CrawlError, ValueError, OSError, requests.RequestException) as fallback_error:
+            result["errors"].append({"url": HN, "reason": str(fallback_error)[:180]})
+            return {**result, "status": "failed"}
     result.update(query=query, results=len(hits))
     stored = state.setdefault("search_hits", {})
     suggestions = state.setdefault("source_candidates", {})

@@ -1,4 +1,5 @@
 import copy
+from datetime import date
 import json
 from pathlib import Path
 import shutil
@@ -155,6 +156,26 @@ class DataTests(unittest.TestCase):
         self.assertEqual(crawl.scan_global(OpenSearchFixture(), [], rules, {}, state, 1)["changes"], 0)
         validate(pending=state)
 
+
+    def test_fallback_index_survives_primary_timeout(self):
+        class FallbackFixture:
+            def get(self, url, allowed_hosts):
+                if url.startswith(crawl.GDELT):
+                    raise crawl.CrawlError("ReadTimeout")
+                self.hosts = allowed_hosts
+                return url, "application/json", json.dumps({"hits": [
+                    {"url": "https://example.org/program", "title": "ChatGPT Edu access"}
+                ]}).encode()
+
+        fixture = FallbackFixture()
+        state = {"candidates": {}}
+        result = crawl.scan_global(fixture, [], read(ROOT / "sources" / "keywords.json"), {}, state,
+                                   date(2026, 11, 29).toordinal())
+        self.assertEqual((result["provider"], result["status"], result["new"]),
+                         ("Algolia Hacker News", "partial", 1))
+        self.assertEqual(fixture.hosts, {"hn.algolia.com"})
+        self.assertEqual(len(result["errors"]), 1)
+        validate(pending=state)
 
     def test_manual_revision_retains_first_seen_and_backup(self):
         with tempfile.TemporaryDirectory() as directory:
