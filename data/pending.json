@@ -37,7 +37,39 @@
           "field_signals": {},
           "content_sha256": "65d1d3e20a4048a2e7d2f7fad52eeed6d7831713f44e430a34032dc6db04cee2",
           "fingerprint": "6693a25324306143f3b320cbd583ec73dbd4f34da69a1f9d348c7f0a2d31a4db",
-          "observed_at": "2026-11-29T23:57:38+08:00"
+          "observed_at": "2026-11-29T23:57:38+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T12:07:51+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "关于促进词元经济发展的若干措施",
+                "evidence": "湖北省数据局印发《关于促进词元经济发展的若干措施》"
+              },
+              "institution": {
+                "value": "湖北省数据局",
+                "evidence": "来源： 湖北省数据局"
+              },
+              "publication_date": {
+                "value": "2026-11-26",
+                "evidence": "2026-11-26 19:38 来源： 湖北省数据局"
+              },
+              "target_group": {
+                "value": "小微创业团队、OPC（一人公司）",
+                "evidence": "将词元消费纳入算力券补贴范围，落实OPC（One Person Company，一人公司）支持政策，为小微创业团队提供普惠词元额度。"
+              },
+              "support_method": {
+                "value": "算力券补贴、提供普惠词元额度",
+                "evidence": "将词元消费纳入算力券补贴范围，落实OPC（One Person Company，一人公司）支持政策，为小微创业团队提供普惠词元额度。"
+              },
+              "token_quota": {
+                "value": "普惠词元额度",
+                "evidence": "为小微创业团队提供普惠词元额度"
+              }
+            },
+            "status": "待人工复核"
+          }
         }
       ]
     },
@@ -78,7 +110,39 @@
           "field_signals": {},
           "content_sha256": "367c7d0faf8a0d749afdfd0d2ac074f29602720b9b76fba2305493f845042fca",
           "fingerprint": "0b37caf466bfc139bd55286bef87004e4c36360bced463f229eab4e20acd9d47",
-          "observed_at": "2026-11-29T23:57:40+08:00"
+          "observed_at": "2026-11-29T23:57:40+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T12:07:49+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "武汉市数据局关于组织开展算力券申领工作的通知",
+                "evidence": "武汉市数据局关于组织开展算力券申领工作的通知"
+              },
+              "institution": {
+                "value": "武汉市数据局",
+                "evidence": "武汉市数据局 2026年11月16日"
+              },
+              "publication_date": {
+                "value": "2026-11-16",
+                "evidence": "2026-11-16 16:58 来源： 武汉市数据局"
+              },
+              "instrument_type": {
+                "value": "算力券",
+                "evidence": "现启动算力券申领工作"
+              },
+              "target_group": {
+                "value": "算力需求方",
+                "evidence": "算力需求方统一在算力平台进行算力券申领。"
+              },
+              "support_method": {
+                "value": "算力券补贴（兑付补贴资金）",
+                "evidence": "根据《武汉市算力券管理办法》完成审核后，尽快按程序拨付补贴资金。"
+              }
+            },
+            "status": "待人工复核"
+          }
         }
       ]
     },
@@ -154,7 +218,14 @@
           "field_signals": {},
           "content_sha256": "63f33e816fb145cc1b9b1eca1c4e2a86bf40843829c88fe51a95ad06d338a510",
           "fingerprint": "02195b95c8b417393fe35bc6452820deb98e51826d8fe0569c0b9c007b39fbd9",
-          "observed_at": "2026-11-29T23:57:41+08:00"
+          "observed_at": "2026-11-29T23:57:41+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T12:07:46+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "待人工复核"
+          }
         }
       ]
     },
@@ -378,7 +449,31 @@
           "field_signals": {},
           "content_sha256": "1eb66e642ea67bdb8504f987b43c71cca85d62b2f81b9a9bd8fec3ed7dc41e55",
           "fingerprint": "34e14bad13e8f5096b924cf2420a29545c8685ab00610d83fc750f9dd956cdf1",
-          "observed_at": "2026-11-29T23:58:19+08:00"
+          "observed_at": "2026-11-29T23:58:19+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T12:07:40+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "Stanford AI Tools: November 2026 Platform Updates",
+                "evidence": "Stanford AI Tools: November 2026 Platform Updates"
+              },
+              "institution": {
+                "value": "Stanford",
+                "evidence": "remain available to all Stanford faculty, students, postdocs, and staff"
+              },
+              "publication_date": {
+                "value": "November 17, 2026",
+                "evidence": "November 17, 2026"
+              },
+              "target_group": {
+                "value": "Stanford faculty, students, postdocs, and staff",
+                "evidence": "remain available to all Stanford faculty, students, postdocs, and staff"
+              }
+            },
+            "status": "待人工复核"
+          }
         }
       ]
     },
@@ -432,7 +527,35 @@
           "field_signals": {},
           "content_sha256": "cbc067eb4b59d5c71e21a3a85f918ce636a674d6bd65fcc710372cee65fd8acc",
           "fingerprint": "30370a18546200374b6bdddff9ba99b46222bd4f5424f317236663dafa3b5113",
-          "observed_at": "2026-11-29T23:58:20+08:00"
+          "observed_at": "2026-11-29T23:58:20+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T12:07:38+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "Stanford AI Tools: October 2026 Platform Updates",
+                "evidence": "Stanford AI Tools: October 2026 Platform Updates"
+              },
+              "institution": {
+                "value": "Stanford",
+                "evidence": "Stanford AI Tools: October 2026 Platform Updates"
+              },
+              "publication_date": {
+                "value": "October 19, 2026",
+                "evidence": "October 19, 2026"
+              },
+              "target_group": {
+                "value": "Stanford faculty, students, postdocs, and staff",
+                "evidence": "ChatGPT Edu, Google Gemini Enterprise, and Claude for Education remain available to all Stanford faculty, students, postdocs, and staff."
+              },
+              "support_method": {
+                "value": "free Standard account; Premium has a fee and needs PTA approval",
+                "evidence": "Standard is free for active faculty, staff, postdocs, and students; Premium has a fee and needs PTA approval."
+              }
+            },
+            "status": "待人工复核"
+          }
         }
       ]
     },
@@ -861,7 +984,23 @@
           "field_signals": {},
           "content_sha256": "fad006dd32be66416a2da48b180f324ed755d11e571942d66e0e3531cf0be7ee",
           "fingerprint": "3bd16ed8c1d8ebaeee48fd8f8f419d22a53121c1610acf9457fdc034514158bd",
-          "observed_at": "2026-11-29T23:50:02+08:00"
+          "observed_at": "2026-11-29T23:50:02+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T12:07:56+08:00",
+            "relevant": true,
+            "fields": {
+              "institution": {
+                "value": "Stanford",
+                "evidence": "Maintained by University IT"
+              },
+              "target_group": {
+                "value": "all Stanford faculty, staff, and students with a valid PTA",
+                "evidence": "Available to all Stanford faculty, staff, and students with a valid PTA"
+              }
+            },
+            "status": "待人工复核"
+          }
         }
       ]
     },
@@ -889,7 +1028,31 @@
           "field_signals": {},
           "content_sha256": "edb2eee1a6c7e3d56531615dac7e45bf95183d4d5ae61b37765ebf5abc648fa6",
           "fingerprint": "9890db80aa03743429e038b1add8413b986d870043f9aa89d3564c4637aa8c04",
-          "observed_at": "2026-11-29T23:50:03+08:00"
+          "observed_at": "2026-11-29T23:50:03+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T12:07:54+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "AI Playground",
+                "evidence": "AI Playground A Stanford-managed platform to explore the latest AI models and tools"
+              },
+              "institution": {
+                "value": "Stanford",
+                "evidence": "A Stanford-managed platform"
+              },
+              "target_group": {
+                "value": "All Stanford faculty, staff, and students",
+                "evidence": "Designed for All Stanford faculty, staff, and students"
+              },
+              "support_method": {
+                "value": "Free platform providing access to multiple LLMs and AI tools",
+                "evidence": "The Stanford AI Playground is a user-friendly platform, built on open-source technologies, that allows you to safely try various AI models from vendors like OpenAI, Google, and Anthropic in one spot."
+              }
+            },
+            "status": "待人工复核"
+          }
         }
       ]
     },
@@ -1417,6 +1580,49 @@
           "content_sha256": "8eb27d88846e19875716246b959fdb62a827084ef466bef07eeaf7826e437586",
           "fingerprint": "d4681389a716bed6eb74b71c55c938cee061aeba11c60f83456ce0ae7a37dd09",
           "observed_at": "2026-11-30T11:16:53+08:00"
+        }
+      ]
+    },
+    "f78c67bc8f797ec1475d2002": {
+      "source_url": "https://uit.stanford.edu/service/openai-chatgpt-edu",
+      "source_id": "stanford-ai",
+      "category": "world-university",
+      "institution": "Stanford University",
+      "country": "美国",
+      "province": "California",
+      "first_seen_at": "2026-11-30T12:06:45+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "OpenAI ChatGPT Edu",
+          "publication_date": "2026-11-05",
+          "format": "HTML",
+          "keywords": [
+            "AI Playground",
+            "ChatGPT Edu"
+          ],
+          "excerpt": "OpenAI ChatGPT Edu ChatGPT tailored for universities Get ChatGPT Edu Standard Get ChatGPT Edu Pro Get Cha",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "7f5ac9b5d0fcf4337966db39ba60fb815af22b22254dee6d3849cf21c66f253c",
+          "fingerprint": "03ee70297555dfe2c1657a2d6366633732254886671359ef7dded31d54a16c27",
+          "observed_at": "2026-11-30T12:06:45+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T12:07:29+08:00",
+            "relevant": true,
+            "fields": {
+              "institution": {
+                "value": "Stanford",
+                "evidence": "enabling Stanford to apply AI-powered approaches responsibly across teaching, learning, and research"
+              },
+              "publication_date": {
+                "value": "November 5, 2026",
+                "evidence": "Last modified November 5, 2026"
+              }
+            },
+            "status": "待人工复核"
+          }
         }
       ]
     }
@@ -2682,6 +2888,127 @@
       "first_seen_at": "2026-11-30T11:16:09+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI Sprachmodelle kostenlos Studierende Zugang",
+      "category_hint": "world-university"
+    },
+    "feb5158cda175ec3b30e55d4": {
+      "url": "https://www.withum.com/resources/ai-and-the-rd-tax-credit-which-activities-may-qualify",
+      "title": "AI and the R&D Tax Credit: Which Activities May Qualify? - Withum",
+      "publisher_domain": "www.withum.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-11-30T12:06:42+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits public research grant",
+      "category_hint": "world-government"
+    },
+    "769918271e102fea8131dd91": {
+      "url": "https://ainowinstitute.org/reports/public-good-private-gain/part-i-taking-stock-of-business-structures/openai",
+      "title": "OpenAI - AI Now Institute",
+      "publisher_domain": "ainowinstitute.org",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-11-30T12:06:42+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits public research grant",
+      "category_hint": "world-government"
+    },
+    "f78c67bc8f797ec1475d2002": {
+      "url": "https://uit.stanford.edu/service/openai-chatgpt-edu",
+      "title": "OpenAI ChatGPT Edu | University IT",
+      "publisher_domain": "uit.stanford.edu",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-11-30T12:06:43+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university free AI model access faculty students API credits",
+      "category_hint": "world-university"
+    },
+    "46191746fce2b87e4b838db1": {
+      "url": "https://superpowerdaily.com/posts/uc-signs-1-2-million-a-year-openai-deal-despite-faculty-calls-for-delay",
+      "title": "UC signs $1.2 million-a-year OpenAI deal despite faculty calls for delay | Superpower Daily",
+      "publisher_domain": "superpowerdaily.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-11-30T12:06:43+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university free AI model access faculty students API credits",
+      "category_hint": "world-university"
+    },
+    "101ed5c3e9a85ecd3ae8a293": {
+      "url": "https://whizi.io/resources/claude-for-education",
+      "title": "Claude for Education: School Plan, Free at Some Campuses",
+      "publisher_domain": "whizi.io",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-11-30T12:06:43+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university free AI model access faculty students API credits",
+      "category_hint": "world-university"
+    },
+    "a04d5a1fd055a7bcda5f09d3": {
+      "url": "https://support.wharton.upenn.edu/help/chatgpt-edu-work-and-codex",
+      "title": "OpenAI: ChatGPT and Codex | Wharton Knowledge Base",
+      "publisher_domain": "support.wharton.upenn.edu",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-11-30T12:06:43+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university free AI model access faculty students API credits",
+      "category_hint": "world-university"
+    },
+    "f728bf301e91128df0702d64": {
+      "url": "https://www.it.tamu.edu/ai/ai-services-comparison.html",
+      "title": "AI Tool Comparison Matrix | Technology Services",
+      "publisher_domain": "www.it.tamu.edu",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-11-30T12:06:43+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university free AI model access faculty students API credits",
+      "category_hint": "world-university"
+    },
+    "492127cbd070b2375546b404": {
+      "url": "https://its.uri.edu/2026/11/18/chatgpt-academic-researchers-november-2026",
+      "title": "Free ChatGPT Plus for Academic Researchers: Applications Open November 23 – Information Technology Services",
+      "publisher_domain": "its.uri.edu",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-11-30T12:06:43+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university free AI model access faculty students API credits",
+      "category_hint": "world-university"
+    },
+    "44d0a05090ed40bdfc0fce71": {
+      "url": "https://www.getaiperks.com/en/ai/ai-for-college-students",
+      "title": "Best AI for College Students 2026: Free Plans and Offers | Get AI Perks",
+      "publisher_domain": "www.getaiperks.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-11-30T12:06:43+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university free AI model access faculty students API credits",
+      "category_hint": "world-university"
+    },
+    "729a544f076ca513313b22e6": {
+      "url": "https://creditforstartups.com/students/perplexity-student-discount",
+      "title": "Perplexity Student Discount 2026: Is Pro Free for Students? | Credit for Startups",
+      "publisher_domain": "creditforstartups.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-11-30T12:06:43+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university free AI model access faculty students API credits",
+      "category_hint": "world-university"
+    },
+    "cf2a551f8887eaba34ced272": {
+      "url": "https://casrai.org/news/openai-academic-researchers-200000-free-access-2026",
+      "title": "OpenAI expands free access to 200,000 researchers — CASRAI",
+      "publisher_domain": "casrai.org",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-11-30T12:06:43+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university free AI model access faculty students API credits",
       "category_hint": "world-university"
     }
   },
