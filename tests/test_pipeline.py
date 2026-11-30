@@ -13,6 +13,7 @@ from openpyxl import load_workbook
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 import crawl
+import enrich
 import review
 from build import package
 from db import DATA, ROOT, digest, normalize_url, read, records, safe_csv_cell, write
@@ -176,6 +177,23 @@ class DataTests(unittest.TestCase):
         self.assertEqual(fixture.hosts, {"hn.algolia.com"})
         self.assertEqual(len(result["errors"]), 1)
         validate(pending=state)
+
+    def test_ai_extraction_requires_verbatim_evidence(self):
+        class Response:
+            status_code = 200
+            def json(self):
+                return {"choices": [{"finish_reason": "stop", "message": {"content": json.dumps({
+                    "relevant": True, "fields": {
+                        "token_quota": {"value": "100万", "evidence": "每周100万Token"},
+                        "budget": {"value": "500万元", "evidence": "财政预算500万元"},
+                    }})}}], "usage": {"total_tokens": 50}}
+
+        with patch("enrich.requests.post", return_value=Response()):
+            relevant, fields, usage = enrich.extract("学校每周100万Token免费提供给师生。",
+                                                      "https://www.micuapi.ai/v1", "test", "secret")
+        self.assertTrue(relevant)
+        self.assertEqual(set(fields), {"token_quota"})
+        self.assertEqual(usage["total_tokens"], 50)
 
     def test_manual_revision_retains_first_seen_and_backup(self):
         with tempfile.TemporaryDirectory() as directory:

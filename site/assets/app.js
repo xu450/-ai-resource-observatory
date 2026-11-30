@@ -253,6 +253,8 @@ function updates() {
       <div class="meta">${safe(item.institution)} · 首次发现 ${safe(formatTime(item.first_seen_at))} · ${item.versions.length} 个观察版本</div>
       <details><summary>核对依据与观察历史</summary>${[...item.versions].reverse().map(version=>`<p class="meta">${safe(formatTime(version.observed_at))} · ${safe(version.format)} · ${safe(version.publication_date ?? "原文发布日期未识别")}</p>
         <blockquote>${safe(version.excerpt)}</blockquote>${tags(version.keywords)}
+        ${version.ai_analysis ? `<p class="meta">AI提取 · ${safe(version.ai_analysis.model)} · ${safe(version.ai_analysis.status)} · ${version.ai_analysis.relevant ? "识别为相关" : "识别为不相关"}</p>
+        <dl class="details">${Object.entries(version.ai_analysis.fields).map(([name, field])=>`<dt>${safe(name)}</dt><dd>${safe(pretty(field.value))}<br><small>依据 · ${safe(field.evidence)}</small></dd>`).join("")}</dl>` : ""}
         ${Object.entries(version.field_signals ?? {}).map(([name, items])=>`<p class="meta">${safe(name)}（待核） · ${safe(items.join(" · "))}</p>`).join("")}${version.attachments.map(file=>`<p>${source(file.url,file.title)}</p>`).join("")}`).join("")}
         ${item.related_record_ids.map(id=>`<button class="text-button" data-record="${safe(id)}">查看关联正式记录</button>`).join("")}</details></li>`;
     }).join("")}</ul>` : '<p class="empty">暂无持久化监测线索。</p>'}</section>

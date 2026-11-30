@@ -55,6 +55,13 @@ jobs:
         id: crawl
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl)
         run: python scripts/crawl.py --allow-unavailable
+      - name: AI 提取公开资料字段
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl)
+        env:
+          MICU_API_KEY: ${{ secrets.MICU_API_KEY }}
+          MICU_BASE_URL: ${{ vars.MICU_BASE_URL }}
+          MICU_MODEL: ${{ vars.MICU_MODEL }}
+        run: python scripts/enrich.py
       - name: 保存抓取报告
         if: always() && steps.crawl.outcome != 'skipped'
         uses: actions/upload-artifact@v4
