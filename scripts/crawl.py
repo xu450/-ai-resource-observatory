@@ -538,9 +538,13 @@ def scan_tavily_official_hits(state, sources, fetcher, rules, formal, limit=20):
                        and hit["publisher_domain"] in s["hosts"]), None)
         if not source:
             classification = official_class(hit["publisher_domain"], hit.get("publisher_country"))
-            if not classification:
-                continue
-            category, country = classification
+            if classification:
+                category, country = classification
+            else:
+                category = hit.get("category_hint")
+                if category not in {"cn-government", "cn-university", "world-government", "world-university"}:
+                    continue
+                country = "待确定"
             source = {"id": "global-discovery", "name": hit["title"], "kind": "document",
                       "url": url, "hosts": [hit["publisher_domain"]], "institution": hit["publisher_domain"],
                       "country": country, "category": category, "require_match": True}
