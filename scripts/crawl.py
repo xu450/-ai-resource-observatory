@@ -1,6 +1,7 @@
 """Monitor public sources and stage evidence for human review."""
 
 import argparse
+import os
 from collections import Counter
 from datetime import date, datetime, timedelta
 from email.utils import parsedate_to_datetime
@@ -19,6 +20,7 @@ from pypdf import PdfReader
 
 from db import DATA, LOCAL, ROOT, clip, digest, normalize_url, now, read, records, update_lock, write
 from discovery import GDELT, HN, checked_url, official_class, require_public_host, rotated, search, search_hn
+from tavily_search import search as tavily_search
 from validate import validate
 
 AGENT = "AIResourceObservatory"
@@ -471,6 +473,53 @@ def scan_global(fetcher, config, rules, formal, state, ordinal):
     return result
 
 
+TAVILY_QUERIES = {
+    "cn-government": ["算力券 模型券 词元券 政策 申报", "人工智能 算力 补贴 额度 政府", "智算券 数据券 语料券 实施"],
+    "cn-university": ["高校 师生 免费 大模型 API Token 额度", "大学 信息化 大模型 每周 词元 配额", "高校 免费 算力账户 模型服务 师生"],
+    "world-government": ["government AI compute credits public research grant", "public AI infrastructure compute funding startups research", "gobierno subvención computación inteligencia artificial"],
+    "world-university": ["university free AI model access faculty students API credits", "universidad acceso gratuito inteligencia artificial estudiantes", "Universität KI Sprachmodelle kostenlos Studierende Zugang"],
+}
+
+
+def scan_tavily(state):
+    result = {"id": "tavily-discovery", "provider": "Tavily", "status": "ok",
+              "queries": 0, "credits": 0, "results": 0, "new": 0, "changes": 0, "errors": []}
+    stored = state.setdefault("search_hits", {})
+    for category, queries in TAVILY_QUERIES.items():
+        for query in queries:
+            try:
+                response = tavily_search(query, days=30)
+                result["queries"] += 1
+                usage = response.get("usage", {})
+                if isinstance(usage, dict) and isinstance(usage.get("credits"), (int, float)):
+                    if result["credits"] is not None:
+                        result["credits"] += usage["credits"]
+                else:
+                    result["credits"] = None
+                hits = response.get("results", [])
+                result["results"] += len(hits)
+                for hit in hits:
+                    try:
+                        link = checked_url(hit["url"])
+                        title = " ".join(hit["title"].split())[:250]
+                    except (KeyError, TypeError, ValueError, AttributeError):
+                        continue
+                    key = digest(link)[:24]
+                    if title and key not in stored:
+                        stored[key] = {"url": link, "title": title,
+                                       "publisher_domain": urlsplit(link).hostname,
+                                       "publisher_country": None, "language": None,
+                                       "first_seen_at": now(), "discovery_channel": "Tavily",
+                                       "query": query, "category_hint": category}
+                        result["new"] += 1
+            except (ValueError, requests.RequestException) as exc:
+                result["errors"].append({"url": "https://api.tavily.com/search", "reason": str(exc)[:120]})
+                result["status"] = "partial" if result["queries"] else "failed"
+                if "432" in str(exc) or "401" in str(exc) or "403" in str(exc):
+                    return result
+    return result
+
+
 def crawl(source_ids=None, max_articles=5, probe=False, fetcher=None):
     with update_lock():
         validate()
@@ -502,13 +551,16 @@ def crawl(source_ids=None, max_articles=5, probe=False, fetcher=None):
             outcomes.append(outcome)
             print(source["id"], outcome["status"], outcome["inspected"], flush=True)
 
+        tavily = scan_tavily(result) if source_ids is None and os.environ.get("TAVILY_API_KEY") else None
+        if tavily:
+            print("tavily-discovery", tavily["status"], tavily["queries"], tavily["new"], flush=True)
         discovery = scan_global(fetcher, available, rules, formal, result, ordinal) if source_ids is None else None
         if discovery:
             print("global-discovery", discovery["status"], discovery["results"], flush=True)
         history = scan_history(rows, fetcher, rules, formal, result["candidates"], ordinal) if source_ids is None else []
         if history:
             print("history-rotation", sum(item["status"] != "failed" for item in history), "/", len(history), flush=True)
-        all_outcomes = outcomes + history + ([discovery] if discovery else [])
+        all_outcomes = outcomes + history + ([discovery] if discovery else []) + ([tavily] if tavily else [])
         for item in all_outcomes:
             for error in item["errors"]:
                 error["type"] = source_failure(error["reason"])
@@ -518,7 +570,7 @@ def crawl(source_ids=None, max_articles=5, probe=False, fetcher=None):
         report = {"started_at": started, "finished_at": now(), "status": status, "probe": probe,
                   "new_candidates": len(result["candidates"].keys() - old["candidates"].keys()),
                   "changed_versions": sum(item["changes"] for item in all_outcomes),
-                  "sources": outcomes, "discovery": discovery, "history": history}
+                  "sources": outcomes, "discovery": discovery, "tavily": tavily, "history": history}
         if not probe and result != old and status != "all_failed":
             validate(pending=result)
             write(LOCAL / "backups" / f"pending-{started.replace(':', '-')}-{uuid4().hex[:8]}.json", old)

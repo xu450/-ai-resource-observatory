@@ -54,6 +54,8 @@ jobs:
       - name: 联网抓取和记录结果
         id: crawl
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl)
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
         run: python scripts/crawl.py --allow-unavailable
       - name: AI 提取公开资料字段
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl)
