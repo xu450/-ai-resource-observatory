@@ -16,6 +16,7 @@
 !/.github/workflows/
 /.github/workflows/*
 !/.github/workflows/observatory.yml
+!/.github/workflows/api-check.yml
 /data/*
 !/data/policies.json
 !/data/practices.json
