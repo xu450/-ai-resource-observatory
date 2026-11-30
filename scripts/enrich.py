@@ -85,6 +85,7 @@ def main():
         source_rows += list(state.get("source_candidates", {}).values())
         trusted = {row["id"]: row for row in source_rows if row.get("enabled", True)}
         trusted["history-rotation"] = None
+        trusted["global-discovery"] = None
         fetcher = Fetcher()
         observations = sorted(state["candidates"].values(),
                               key=lambda item: item["versions"][-1]["observed_at"], reverse=True)

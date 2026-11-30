@@ -64,6 +64,9 @@ jobs:
           MICU_BASE_URL: ${{ vars.MICU_BASE_URL }}
           MICU_MODEL: ${{ vars.MICU_MODEL }}
         run: python scripts/enrich.py
+      - name: 自动收录有依据的官方资料
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl)
+        run: python scripts/auto_publish.py
       - name: 保存抓取报告
         if: always() && steps.crawl.outcome != 'skipped'
         uses: actions/upload-artifact@v4
@@ -73,6 +76,16 @@ jobs:
           include-hidden-files: true
           if-no-files-found: ignore
           retention-days: 30
+      - name: 持久化数据库
+        run: |
+          python scripts/validate.py
+          if ! git diff --quiet -- data/pending.json data/policies.json data/practices.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -- data/pending.json data/policies.json data/practices.json
+            git commit -m "更新公开政策监测数据"
+            git push origin HEAD:main
+          fi
       - name: 构建网站及下载文件
         env:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
@@ -81,15 +94,6 @@ jobs:
           curl --fail --silent --max-time 12 https://xu450.github.io/-ai-resource-observatory/observatory.json \
             --output .local/previous-site.json || true
           python scripts/build.py --run-url "$RUN_URL" --previous-site .local/previous-site.json
-      - name: 持久化线索与版本
-        run: |
-          if ! git diff --quiet -- data/pending.json; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -- data/pending.json
-            git commit -m "更新公开政策监测线索"
-            git push origin HEAD:main
-          fi
       - name: 配置 Pages
         uses: actions/configure-pages@v5
       - name: 上传 Pages 产物

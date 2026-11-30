@@ -64,7 +64,7 @@ def validate(official=None, pending=None):
             ensure(bool(row["source_url"]) == (row["source_type"] != "来源待补充"), f"{key} 来源链接与类型不一致")
         else:
             additional = ("institution", "target_group", "evidence_excerpt", "source_url", "last_checked_at")
-            ensure(all(row[name] for name in additional) and (row["source_type"] == "官方原文" and row["verification_status"] in {VERIFIED, HISTORICAL}
+            ensure(all(row[name] for name in additional) and (row["source_type"] == "官方原文" and row["verification_status"] in {VERIFIED, HISTORICAL, "自动提取"}
                         or row["source_type"] == "权威媒体报道" and row["verification_status"] == "权威媒体核验"), f"{key} 缺少人工官方原文核验")
         if row["source_url"]:
             url = normalize_url(row["source_url"])

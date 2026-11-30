@@ -529,17 +529,28 @@ def scan_tavily_official_hits(state, sources, fetcher, rules, formal, limit=20):
     count = 0
     for hit in state.get("search_hits", {}).values():
         url = hit["url"]
+        last_attempt = hit.get("last_processed_at")
+        if last_attempt and datetime.fromisoformat(now()) - datetime.fromisoformat(last_attempt) < timedelta(days=1):
+            continue
         if digest(url)[:24] in state["candidates"] or url in formal:
             continue
         source = next((s for s in sources if s.get("enabled", True)
                        and hit["publisher_domain"] in s["hosts"]), None)
         if not source:
-            continue
+            classification = official_class(hit["publisher_domain"], hit.get("publisher_country"))
+            if not classification:
+                continue
+            category, country = classification
+            source = {"id": "global-discovery", "name": hit["title"], "kind": "document",
+                      "url": url, "hosts": [hit["publisher_domain"]], "institution": hit["publisher_domain"],
+                      "country": country, "category": category, "require_match": True}
         if count >= limit:
             break
         count += 1
         document = {**source, "url": url, "kind": "document", "require_match": True}
         outcome = fetch_source(document, fetcher, rules, formal, state["candidates"], 1)
+        hit["last_processed_at"] = now()
+        hit["processing_status"] = outcome["status"]
         print("tavily-original", outcome["status"], hit["publisher_domain"], flush=True)
     return count
 

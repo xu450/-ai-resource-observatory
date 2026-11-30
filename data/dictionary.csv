@@ -32,7 +32,7 @@ summary,独立摘要,string,独立撰写的机制说明
 evidence_excerpt,原文依据,string,简短原文定位证据
 source_url,资料来源,url,主要公开资料链接
 source_type,来源类型,string,来源类型与核验状态分别标注
-verification_status,核验状态,string,已有资料导入／已核验／历史政策
+verification_status,核验状态,string,已有资料导入／自动提取／已核验／历史政策
 first_seen_at,首次发现日期,date,平台首次收录或发现日期
 last_checked_at,最后核验日期,date,实质内容最近核对日期
 related_record_ids,关联记录,array,引用同政策组记录

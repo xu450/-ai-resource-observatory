@@ -215,58 +215,13 @@ function candidateStatus(item) {
 }
 
 function updates() {
-  const last = db.report;
-  const results = new Map((last?.sources ?? []).map(item=>[item.id,item]));
-  const candidates = [...db.pending].sort((a,b)=>compare(b.versions.at(-1).observed_at,a.versions.at(-1).observed_at));
-  const sourceStatus = {ok:"验证可用",partial:"部分内容访问失败",failed:"来源异常"};
-  const newest = dated(db.records)[0]?.publication_date;
-  const successful = last && !last.probe && ["ok","partial"].includes(last.status);
-  const active = db.sources.filter(item=>item.enabled!==false).length;
-  const discovery = last?.discovery;
-  const history = last?.history ?? [];
-  const searchHits = [...(db.search_hits ?? [])].sort((a,b)=>compare(b.first_seen_at,a.first_seen_at));
-  const dynamic = db.sources.filter(item=>item.activated_at || item.added_at).sort((a,b)=>compare(b.activated_at ?? b.added_at,a.activated_at ?? a.added_at));
-  return `<header class="intro"><h1>最新动态</h1><p>查询正式记录、监测线索和最近一次运行情况。</p></header>
-    <div class="grid"><section class="panel"><h2>数据库与网站</h2><dl class="details">
-    <dt>最新资料发布日期</dt><dd>${safe(newest ?? "暂无记录")}</dd>
-    <dt>数据库最近更新</dt><dd>${safe(formatTime(db.last_database_update))}</dd>
-    <dt>网站构建时间</dt><dd>${safe(formatTime(db.built_at))}（北京时间）</dd>
-    <dt>部署运行</dt><dd>${db.run_url ? source(db.run_url,"GitHub Actions 运行与部署状态") : "本地构建"}</dd></dl></section>
-    <section class="panel"><h2>自动抓取</h2><dl class="details">
-    <dt>最近运行</dt><dd>${safe(last ? statuses[last.status] ?? last.status : "暂无记录")}${last?.probe ? " · 只读测试" : ""}</dd>
-    <dt>最近成功抓取</dt><dd>${safe(formatTime(successful ? last.finished_at : last?.last_success_at))}</dd>
-    <dt>计划时间</dt><dd>每天 08:15（北京时间），以 GitHub 实际触发为准</dd>
-    <dt>此次增量</dt><dd>${last && "new_candidates" in last ? `${last.new_candidates} 个新观察链接，${last.changed_versions} 个观察版本` : "暂无记录"}</dd></dl></section></div>
-    <section class="panel full"><h2>开放发现与历史轮查</h2><dl class="details">
-    <dt>开放检索</dt><dd>${discovery ? `${safe(discovery.provider)} · ${safe(statuses[discovery.status] ?? (discovery.status==="failed" ? "检索失败" : discovery.status))} · 返回 ${discovery.results} 条 · 新线索 ${discovery.new} 条 · 新启用 ${discovery.activated} 个来源` : "暂无运行记录"}</dd>
-    <dt>历史轮查</dt><dd>${history.length ? `检查 ${history.length} 个历史入口，可访问 ${history.filter(item=>item.status!=="failed").length} 个` : "暂无运行记录"}</dd>
-    <dt>最近加入入口</dt><dd>${dynamic.length ? dynamic.slice(0,5).map(item=>source(item.url,item.name)).join(" · ") : "暂无新增监测入口"}</dd></dl>
-    ${discovery?.errors?.length || history.some(item=>item.errors?.length) ? `<details><summary>查看开放检索及历史轮查异常</summary><ul>${[...(discovery?.errors ?? []), ...history.flatMap(item=>item.errors ?? [])].map(e=>`<li>${source(e.url,"入口")} · ${safe(e.type)} · ${safe(e.type ?? "")} ${safe(e.reason)}</li>`).join("")}</ul></details>` : ""}
-    ${searchHits.length ? `<details><summary>查看最近的开放索引线索</summary><ul class="list">${searchHits.slice(0,15).map(hit=>`<li>${source(hit.url,hit.title)} <small>${safe(hit.publisher_domain)} · ${safe(hit.publisher_country ?? "媒体来源地未标注")}</small></li>`).join("")}</ul></details>` : ""}</section>
-    <section class="panel"><h2>近期发布的政策与实践</h2>${recordList(dated(db.records.filter(row=>row.publication_date)).slice(0,10))}</section>
-    <section class="panel full"><h2>历史资料补录</h2>${recordList(dated(db.records.filter(row=>row.verification_status==="已有资料导入")).slice(0,5))}<p><a href="#cn-government">查看全部导入资料</a></p></section>
-    <section class="panel full"><h2>监测线索与版本</h2>
-    <p class="meta">待核验 ${candidates.filter(item=>candidateStatus(item).includes("待核验")).length} 条。自动发现和原文版本监测独立于正式统计。</p>
-    ${candidates.length ? `<ul class="list">${candidates.map(item=>{
-      const newestVersion = item.versions.at(-1);
-      return `<li>${tag(candidateStatus(item),"pending")} ${source(item.source_url,newestVersion.title)}
-      <div class="meta">${safe(item.institution)} · 首次发现 ${safe(formatTime(item.first_seen_at))} · ${item.versions.length} 个观察版本</div>
-      <details><summary>核对依据与观察历史</summary>${[...item.versions].reverse().map(version=>`<p class="meta">${safe(formatTime(version.observed_at))} · ${safe(version.format)} · ${safe(version.publication_date ?? "原文发布日期未识别")}</p>
-        <blockquote>${safe(version.excerpt)}</blockquote>${tags(version.keywords)}
-        ${version.ai_analysis ? `<p class="meta">AI提取 · ${safe(version.ai_analysis.model)} · ${safe(version.ai_analysis.status)} · ${version.ai_analysis.relevant ? "识别为相关" : "识别为不相关"}</p>
-        <dl class="details">${Object.entries(version.ai_analysis.fields).map(([name, field])=>`<dt>${safe(name)}</dt><dd>${safe(pretty(field.value))}<br><small>依据 · ${safe(field.evidence)}</small></dd>`).join("")}</dl>` : ""}
-        ${Object.entries(version.field_signals ?? {}).map(([name, items])=>`<p class="meta">${safe(name)}（待核） · ${safe(items.join(" · "))}</p>`).join("")}${version.attachments.map(file=>`<p>${source(file.url,file.title)}</p>`).join("")}`).join("")}
-        ${item.related_record_ids.map(id=>`<button class="text-button" data-record="${safe(id)}">查看关联正式记录</button>`).join("")}</details></li>`;
-    }).join("")}</ul>` : '<p class="empty">暂无持久化监测线索。</p>'}</section>
-    <section class="panel full"><h2>监测范围与来源状态</h2>
-    <p class="meta">${active} 个启用入口。最近一次报告覆盖 ${results.size} 个，其中 ${[...results.values()].filter(r=>r.status!=="failed").length} 个可解析。</p>
-    <div class="scroll" tabindex="0" role="region" aria-label="监测来源状态表"><table><thead><tr><th scope="col">来源</th><th scope="col">监测方式</th><th scope="col">地区</th><th scope="col">最近结果</th></tr></thead>
-    <tbody>${db.sources.map(item=>{
-      const result = results.get(item.id);
-      return `<tr><td>${source(item.url,item.name)}</td><td>${safe(item.mode)}</td><td>${safe(uniq([item.country,item.province]).join(" · "))}</td><td>
-      ${safe(item.enabled===false ? item.note ?? "候选来源，尚未启用" : result ? sourceStatus[result.status] : "尚无运行记录")}
-      ${result?.errors?.length ? `<details><summary>${result.errors.length} 条异常</summary><ul>${result.errors.map(e=>`<li>${source(e.url,"来源链接")} · ${safe(e.type ?? "")} ${safe(e.reason)}</li>`).join("")}</ul></details>` : ""}</td></tr>`;
-    }).join("")}</tbody></table></div></section>`;
+  const latest = dated(db.records.filter(row => row.publication_date)).slice(0, 20);
+  const added = [...db.records].sort((a,b)=>compare(b.first_seen_at,a.first_seen_at)).slice(0, 10);
+  return `<header class="intro"><h1>最新动态</h1><p>浏览近期发布和最近收录的政策与实践。</p></header>
+    <div class="grid"><section class="panel"><h2>近期发布</h2>${recordList(latest)}</section>
+    <section class="panel"><h2>最近收录</h2>${recordList(added)}</section>
+    <section class="panel full"><h2>更新信息</h2><p>数据库最近更新：${safe(formatTime(db.last_database_update))}；计划每天北京时间 02:15、08:15、14:15、20:15 更新。</p>
+    <p><a href="https://github.com/xu450/-ai-resource-observatory/actions/workflows/observatory.yml">查看或手动运行更新</a></p></section></div>`;
 }
 
 function downloads() {
