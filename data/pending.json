@@ -2014,6 +2014,628 @@
           }
         }
       ]
+    },
+    "a137c1f0f39956e00c9d9456": {
+      "source_url": "https://feng.ifeng.com/c/8y0jK7DNumw",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "feng.ifeng.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-11-30T13:46:45+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "词元券、语料券、模型券申领来了_大风号_凤凰网",
+          "publication_date": "2026-11-12",
+          "format": "HTML",
+          "keywords": [
+            "模型券",
+            "词元券",
+            "语料券"
+          ],
+          "excerpt": "年算力发展资金300万元，面向企业、高校、科研机构及OPC等主体，发放词元券、语料券、模型券，支持人工智能算力、算法、数据等关键环节创新和业态培育。全文如下： 算力发展资金是指为落实省级相关文件精神，由省、市财",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "支持，支持总额原则上不超过实际支付费用的25%"
+            ]
+          },
+          "content_sha256": "e2372e34381c5e6fa32a648366d82030e7f1c1b48d66bffbe27c5b58051a853e",
+          "fingerprint": "fb01d64cbd12ec22dce265c31a399005c2a8a9470dd47a86b9058a5aff6928d2",
+          "observed_at": "2026-11-30T13:46:45+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T13:48:37+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "连云港市支持人工智能创新发展有关实施方案",
+                "evidence": "联合印发《连云港市支持人工智能创新发展有关实施方案》（连数发〔2026〕63号）"
+              },
+              "institution": {
+                "value": "市数据局",
+                "evidence": "市数据局会同市委网信办、市发改委、市工信局、市财政局，联合印发"
+              },
+              "instrument_type": {
+                "value": "词元券",
+                "evidence": "发放词元券、语料券、模型券"
+              },
+              "target_group": {
+                "value": "企业、高校、科研机构及OPC等主体",
+                "evidence": "面向企业、高校、科研机构及OPC等主体，发放词元券、语料券、模型券"
+              },
+              "support_method": {
+                "value": "购买智能算力服务",
+                "evidence": "支持市域范围内的企业、高校、科研机构及OPC等主体购买智能算力服务（含智能算力租赁）开展模型训练、模型推理、智能体应用等活动"
+              },
+              "subsidy_ratio": {
+                "value": "不超过实际支付费用的25%",
+                "evidence": "支持总额原则上不超过实际支付费用的25%"
+              },
+              "subsidy_cap": {
+                "value": "不超过100万元",
+                "evidence": "同一申报主体支持总额不超过100万元"
+              },
+              "budget": {
+                "value": "300万元",
+                "evidence": "使用2026年算力发展资金300万元"
+              },
+              "funding_source": {
+                "value": "省级资金、市级资金",
+                "evidence": "词元券资金由省级资金、市级资金共同组成"
+              }
+            },
+            "status": "待人工复核"
+          }
+        }
+      ]
+    },
+    "1607c7548bc6fe270ac35336": {
+      "source_url": "https://finance.sina.com.cn/wm/2026-11-20/doc-inizkuqy7149699.shtml",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "finance.sina.com.cn",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-11-30T13:46:46+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "淮安“词元券”“语料券”“模型券”申领，来了！",
+          "publication_date": "2026-11-20",
+          "format": "HTML",
+          "keywords": [
+            "模型券",
+            "词元券",
+            "语料券"
+          ],
+          "excerpt": "发改委会同市委网信办、市工信局、市财政局、市数据局同步印发 《淮安市“词元券”“语料券”实施细则》 ，面向企业、高校院所、研究机构及OPC等主体发放“词元券”“语料券”“模型券”，支持人工智能算力、算法、数据等",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "35cc73a03cf1bf7146b0a3f0a44a3bf1a25eb3ade8993984958f9a663601b749",
+          "fingerprint": "822b46071a3f12bd3d4858738011fe637b0e4453745ec2f6c8f93227ba59b8f7",
+          "observed_at": "2026-11-30T13:46:46+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T13:48:32+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "淮安市促进人工智能产业高质量发展的若干措施",
+                "evidence": "《淮安市促进人工智能产业高质量发展的若干措施》"
+              },
+              "instrument_type": {
+                "value": "词元券",
+                "evidence": "面向企业、高校院所、研究机构及OPC等主体发放“词元券”“语料券”“模型券”"
+              },
+              "target_group": {
+                "value": "企业、高校院所、研究机构及OPC等主体",
+                "evidence": "面向企业、高校院所、研究机构及OPC等主体发放“词元券”“语料券”“模型券”"
+              },
+              "support_method": {
+                "value": "按不高于实际发生费用的50%给予补助",
+                "evidence": "产生的词元（Token）计量费用按不高于实际发生费用的50%给予补助"
+              },
+              "subsidy_ratio": {
+                "value": "不高于实际发生费用的50%",
+                "evidence": "产生的词元（Token）计量费用按不高于实际发生费用的50%给予补助"
+              }
+            },
+            "status": "待人工复核"
+          }
+        }
+      ]
+    },
+    "2f0003b2f34a15d288ff905a": {
+      "source_url": "https://js.chinadaily.com.cn/a/202611/12/WS6af59fabe4b0e14252fcace4.html",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "js.chinadaily.com.cn",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-11-30T13:46:48+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "最高补贴1000万元 南通崇川发布《人工智能产业政策2.0版》",
+          "publication_date": "2026-11-12",
+          "format": "HTML",
+          "keywords": [
+            "算力券",
+            "数据券"
+          ],
+          "excerpt": "人工智能产业政策2.0版》围绕算力、模型、数据三大核心要素，创新推出“算力券”“词元（Token）券”“数据券”三券齐发的扶持举措，单项最高补贴金额达1000万元，旨在全方位赋能产业升级和科技创新。 发“算力券",
+          "attachments": [],
+          "field_signals": {
+            "资金额度": [
+              "补贴1000万元",
+              "补贴金额达1000万元"
+            ]
+          },
+          "content_sha256": "6064984fbcdd42c97c8942133903f2dfaf13059d9f69b505467d3d5b59bce27e",
+          "fingerprint": "2976422631ba13087c81328d869f7d0c3358145e806ffc69e5510a4992771ecb",
+          "observed_at": "2026-11-30T13:46:48+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T13:48:30+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "最高补贴1000万元 南通崇川发布《人工智能产业政策2.0版》",
+                "evidence": "最高补贴1000万元 南通崇川发布《人工智能产业政策2.0版》"
+              },
+              "institution": {
+                "value": "崇川区",
+                "evidence": "崇川区于近日正式发布《崇川区人工智能产业政策2.0版》"
+              },
+              "publication_date": {
+                "value": "2026-11-12",
+                "evidence": "来源：中国日报网 2026-11-12 19:14"
+              },
+              "instrument_type": {
+                "value": "算力券",
+                "evidence": "创新推出“算力券”“词元（Token）券”“数据券”三券齐发"
+              },
+              "target_group": {
+                "value": "企业",
+                "evidence": "申报主体须为在崇川区内正常经营、依法注册登记、具有独立法人资格的企业"
+              },
+              "support_method": {
+                "value": "补贴",
+                "evidence": "单项最高补贴金额达1000万元"
+              },
+              "subsidy_ratio": {
+                "value": "50%",
+                "evidence": "科技研发企业租用智能算力，可按实际支付费用的50%、最高50万元给予补贴"
+              },
+              "subsidy_cap": {
+                "value": "50万元",
+                "evidence": "科技研发企业租用智能算力，可按实际支付费用的50%、最高50万元给予补贴"
+              }
+            },
+            "status": "待人工复核"
+          }
+        }
+      ]
+    },
+    "23d196fb0c4d772cb3f15411": {
+      "source_url": "https://feng.ifeng.com/c/8y02GytH5G8",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "feng.ifeng.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-11-30T13:46:49+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "最高补贴1000万元！南通崇川AI产业“新三券”落地_大风号_凤凰网",
+          "publication_date": "2026-11-12",
+          "format": "HTML",
+          "keywords": [
+            "算力券",
+            "数据券"
+          ],
+          "excerpt": "标志着《崇川区人工智能产业政策2.0版》全面落地实施。本次政策全新推出算力券、词元（Token）券、数据券“三券齐发”扶持体系，单项最高补贴1000万元，以全链条、高精度、快兑现的硬核举措，为人工智能产业高质量",
+          "attachments": [],
+          "field_signals": {
+            "资金额度": [
+              "补贴1000万元",
+              "补贴，对国内大模型、头部云厂商落地项目最高补贴1000万元",
+              "补贴、最高50万元"
+            ]
+          },
+          "content_sha256": "67945fb66d4d7da3b50496dee384beabbca23e55390c0cb49a4e227bc3bafc85",
+          "fingerprint": "366d4b22d56b3c460e481e1a4e45f3d97c5fe1132a024172f9ec6fa990a27535",
+          "observed_at": "2026-11-30T13:46:49+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T13:48:23+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "崇川区人工智能产业政策2.0版",
+                "evidence": "标志着《崇川区人工智能产业政策2.0版》全面落地实施"
+              },
+              "institution": {
+                "value": "南通市崇川区",
+                "evidence": "11月12日，南通市崇川区人工智能“新三券”发布仪式在AIGC产业园举行"
+              },
+              "publication_date": {
+                "value": "2026年10月24日",
+                "evidence": "本次新版政策自2026年10月24日起施行，有效期一年"
+              },
+              "instrument_type": {
+                "value": "算力券",
+                "evidence": "本次政策全新推出算力券、词元（Token）券、数据券“三券齐发”扶持体系"
+              },
+              "target_group": {
+                "value": "研发企业",
+                "evidence": "研发企业租用智能算力可享50%费用补贴、最高50万元"
+              },
+              "support_method": {
+                "value": "50%费用补贴",
+                "evidence": "研发企业租用智能算力可享50%费用补贴、最高50万元"
+              },
+              "subsidy_ratio": {
+                "value": "50%",
+                "evidence": "研发企业租用智能算力可享50%费用补贴、最高50万元"
+              },
+              "subsidy_cap": {
+                "value": "最高50万元",
+                "evidence": "研发企业租用智能算力可享50%费用补贴、最高50万元"
+              }
+            },
+            "status": "待人工复核"
+          }
+        }
+      ]
+    },
+    "539c44b464dc7927379f4872": {
+      "source_url": "https://news.qq.com/rain/a/20261125A0FJPO00",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "news.qq.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-11-30T13:46:52+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "最高500万元！南通“词元券”“语料券”开始申领！",
+          "publication_date": "2026-11-25",
+          "format": "HTML",
+          "keywords": [
+            "词元券",
+            "语料券"
+          ],
+          "excerpt": "最高500万元！南通“词元券”“语料券”开始申领！ 南通本地宝 2026-11-25 21:03 发布于 广东 问AI · 语料券限交易所挂牌如何促进数据合规流通？ 好消息 南通“词元券”“语料券” 开始申领了",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "支持比例不超过购买 智能算力服务 实际支付费用的50%",
+              "支持比例不超过购买 高质量数据集 和语料资源实际支付费用的50%"
+            ],
+            "资金额度": [
+              "补贴上限500万元",
+              "补贴上限不超过500万元",
+              "补贴上限不超过100万元"
+            ],
+            "支持对象": [
+              "支持对象及条件 Summer Solstice 1"
+            ]
+          },
+          "content_sha256": "f74cb42cffcc03a175c1b8e91a459a2272c7b43145f52449a70f154f117aa8f6",
+          "fingerprint": "76febce483139baadff6fda71fa7f11991d84605b6a71c25b78bc69dcc6fb4bd",
+          "observed_at": "2026-11-30T13:46:52+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T13:48:16+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "最高500万元！南通“词元券”“语料券”开始申领！",
+                "evidence": "最高500万元！南通“词元券”“语料券”开始申领！"
+              },
+              "institution": {
+                "value": "南通本地宝",
+                "evidence": "最高500万元！南通“词元券”“语料券”开始申领！ 南通本地宝 2026-11-25 21:03 发布于 广东"
+              },
+              "publication_date": {
+                "value": "2026-11-25",
+                "evidence": "南通本地宝 2026-11-25 21:03 发布于 广东"
+              },
+              "instrument_type": {
+                "value": "词元券",
+                "evidence": "申报词元券的，须具备明确的 智能算力应用场景 规划和真实的 智能算力服务 采购需求"
+              },
+              "target_group": {
+                "value": "南通市区范围内（崇川区、通州区、海门区、南通经济技术开发区、通州湾示范区）正常运营的企业、高校院所、研究机构及 OPC 等单一主体",
+                "evidence": "1.在南通市区范围内（崇川区、通州区、海门区、南通经济技术开发区、通州湾示范区）正常运营的企业、高校院所、研究机构及 OPC 等单一主体，且信用记录良好，近三年内无重大违法违规行为，无安全生产事故记录。"
+              },
+              "support_method": {
+                "value": "补贴",
+                "evidence": "补贴范围及标准 Summer Solstice"
+              },
+              "subsidy_ratio": {
+                "value": "不超过购买 智能算力服务 实际支付费用的50%",
+                "evidence": "支持比例不超过购买 智能算力服务 实际支付费用的50%，单个主体年度补贴上限不超过500万元。"
+              },
+              "subsidy_cap": {
+                "value": "不超过500万元",
+                "evidence": "支持比例不超过购买 智能算力服务 实际支付费用的50%，单个主体年度补贴上限不超过500万元。"
+              },
+              "quota_period": {
+                "value": "年度",
+                "evidence": "支持比例不超过购买 智能算力服务 实际支付费用的50%，单个主体年度补贴上限不超过500万元。"
+              },
+              "funding_source": {
+                "value": "市级财政资金",
+                "evidence": "同笔支出不得重复申领市级财政资金支持。"
+              }
+            },
+            "status": "待人工复核"
+          }
+        }
+      ]
+    },
+    "9cb01427c81c692d31b7aae6": {
+      "source_url": "https://www.163.com/dy/article/LCVDHL770552QUVB.html",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "www.163.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-11-30T13:46:53+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "【早安·盱眙】淮安“词元券”“语料券”，开始申领！",
+          "publication_date": "2026-11-30",
+          "format": "HTML",
+          "keywords": [
+            "词元券",
+            "语料券"
+          ],
+          "excerpt": "端下载 网易首页 > 网易号 > 正文 申请入驻 【早安·盱眙】淮安“词元券”“语料券”，开始申领！ 2026-11-30 07:10:05 来源: 虎虎见闻 江苏 举报 0 分享至 用微信扫码二维码 分享至好",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "补贴标准 词元券： （1）智能算力租用服务费用：按不高于实际支付费用的50%"
+            ]
+          },
+          "content_sha256": "52c08677c178e3a62945a79ff0fe5aba59c36b2eb9ff7383ea211962a306a2e8",
+          "fingerprint": "3acf83e35200b76c2dbc3e035cf30da76ad1b2e15f4254f41cbe4ee2ab5bc813",
+          "observed_at": "2026-11-30T13:46:53+08:00"
+        }
+      ]
+    },
+    "3dc5d2d1d063d212b175935e": {
+      "source_url": "https://feng.ifeng.com/c/8yJUv7oDAjD",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "feng.ifeng.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-11-30T13:46:55+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "最高500万元！南通这项补贴开始申请_大风号_凤凰网",
+          "publication_date": "2026-11-24",
+          "format": "HTML",
+          "keywords": [
+            "词元券",
+            "语料券"
+          ],
+          "excerpt": "集 和语料资源的账单 有“真金白银”来分担了 市数据局23日消息，我市词元券、语料券申报工作已正式启动，市区范围内（崇川区、通州区、海门区、南通经济技术开发区、通州湾示范区）正常运营的企业、高校院所、研究机构及",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "补贴比例不超过实际支付费用的50%"
+            ],
+            "资金额度": [
+              "补贴比例不超过实际支付费用的50%，单主体年度补贴上限500万元",
+              "补贴比例不超过实际支付费用的50%，单主体年度补贴上限100万元"
+            ]
+          },
+          "content_sha256": "4ab6703f15f307900b53b35fba0a2232c664a45731492fbc17d5d10d261bb2ef",
+          "fingerprint": "ab995d28f401e431e274a667b1d61653692d1776c7250a9ceb0f8f5ab748241e",
+          "observed_at": "2026-11-30T13:46:55+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T13:48:09+08:00",
+            "relevant": true,
+            "fields": {
+              "institution": {
+                "value": "市数据局",
+                "evidence": "市数据局23日消息"
+              },
+              "instrument_type": {
+                "value": "词元券",
+                "evidence": "我市词元券、语料券申报工作已正式启动"
+              },
+              "target_group": {
+                "value": "企业、高校院所、研究机构及OPC等主体",
+                "evidence": "正常运营的企业、高校院所、研究机构及OPC等主体"
+              },
+              "support_method": {
+                "value": "补贴",
+                "evidence": "补贴比例不超过实际支付费用的50%"
+              },
+              "subsidy_ratio": {
+                "value": "不超过实际支付费用的50%",
+                "evidence": "补贴比例不超过实际支付费用的50%"
+              },
+              "subsidy_cap": {
+                "value": "单主体年度补贴上限500万元",
+                "evidence": "单主体年度补贴上限500万元"
+              },
+              "quota_period": {
+                "value": "年度",
+                "evidence": "单主体年度补贴上限500万元"
+              }
+            },
+            "status": "待人工复核"
+          }
+        }
+      ]
+    },
+    "32ee4101d37524bbdef92940": {
+      "source_url": "https://www.163.com/dy/article/LB9N30PT0514C983.html",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "www.163.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-11-30T13:46:58+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "高校开始发 Token 了｜每人每天 1 亿，算力正在成为大学新基建",
+          "publication_date": "2026-11-09",
+          "format": "HTML",
+          "keywords": [
+            "算力券",
+            "算力补贴"
+          ],
+          "excerpt": "同济大学、清华大学、北京大学等高校陆续把大模型 Token、算力账户、算力券直接发到师生账户里，登录校园统一身份认证就能领。 AI 使用额度正从少数课题组才有的科研资源，变成学校统一配置的一项基础资源。 中国科",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "8c93ac1a6cc314de7c260517b4fe9c4da77fa8c75d872548a617859490b9064a",
+          "fingerprint": "3e47e1db5a9a98a8c235f29e9a5876c0027da69e53bbd3cb52b922c3fb364ef6",
+          "observed_at": "2026-11-30T13:46:58+08:00"
+        }
+      ]
+    },
+    "985d41208ebcd97d4b59bc10": {
+      "source_url": "https://finance.sina.com.cn/jjxw/2026-11-25/doc-inizwwnp9678879.shtml",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "finance.sina.com.cn",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-11-30T13:46:58+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "算力扩张遇到“资金墙”，800万元担保到位",
+          "publication_date": "2026-11-25",
+          "format": "HTML",
+          "keywords": [
+            "算力补贴"
+          ],
+          "excerpt": "“畅通算力资源供给”，对使用智算、超算算力的企业给予年度最高200万元算力补贴，同时在金融支持环节配套“算力保”专属融资担保产品，为OPC及OPC创业者提供单户最高1000万元的信用融资担保。这意味着，像禾曙软",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "b7e170ee093192cb1f305afc31b7882f048a997b03ae8b2c66bbfc5b0039572c",
+          "fingerprint": "8c714dd3b8017d241145b9caf73114aaae2a94f782ad3e3f4bfd54e78bae2b6c",
+          "observed_at": "2026-11-30T13:46:58+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T13:48:02+08:00",
+            "relevant": true,
+            "fields": {
+              "institution": {
+                "value": "嘉兴出台",
+                "evidence": "今年5月，嘉兴出台《嘉兴市支持人工智能OPC创新发展的若干措施（试行）》"
+              },
+              "publication_date": {
+                "value": "6月10日起",
+                "evidence": "6月10日起正式施行"
+              },
+              "instrument_type": {
+                "value": "《嘉兴市支持人工智能OPC创新发展的若干措施（试行）》",
+                "evidence": "今年5月，嘉兴出台《嘉兴市支持人工智能OPC创新发展的若干措施（试行）》"
+              },
+              "target_group": {
+                "value": "使用智算、超算算力的企业",
+                "evidence": "对使用智算、超算算力的企业给予年度最高200万元算力补贴"
+              },
+              "support_method": {
+                "value": "算力补贴",
+                "evidence": "对使用智算、超算算力的企业给予年度最高200万元算力补贴"
+              },
+              "subsidy_cap": {
+                "value": "年度最高200万元",
+                "evidence": "对使用智算、超算算力的企业给予年度最高200万元算力补贴"
+              }
+            },
+            "status": "待人工复核"
+          }
+        }
+      ]
+    },
+    "c9c36c016ec94fca02861c42": {
+      "source_url": "https://news.qq.com/rain/a/20261122A04UMR00",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "news.qq.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-11-30T13:46:59+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "中关村延庆园TokenHub·词元汇在京投用",
+          "publication_date": "2026-11-22",
+          "format": "HTML",
+          "keywords": [
+            "算力补贴"
+          ],
+          "excerpt": "足各类科创企业的智能化开发与运营需求。 平台最大亮点为 普惠化、直达式算力补贴机制 ，企业算力使用补贴最高可达50%。补贴采用 实时直抵抵扣 模式，无需企业先行垫付费用、后续报销，彻底简化补贴申领流程，大幅减轻",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "补贴机制 ，企业算力使用补贴最高可达50%"
+            ]
+          },
+          "content_sha256": "ab6202162640bda02e4b537bd0c246d938c8eb3453fa6c1ad91d964c157a8ca9",
+          "fingerprint": "dd32696a884a9018babf911071c4d7ef24de9a0d3c5a4e11d38abb4596c45eac",
+          "observed_at": "2026-11-30T13:46:59+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T13:47:55+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "中关村延庆园TokenHub·词元汇在京投用",
+                "evidence": "中关村延庆园TokenHub·词元汇在京投用"
+              },
+              "institution": {
+                "value": "中关村科技园区延庆园管委会",
+                "evidence": "由中关村科技园区延庆园管委会指导"
+              },
+              "publication_date": {
+                "value": "2026-11-22",
+                "evidence": "央广网 2026-11-22 09:05"
+              },
+              "instrument_type": {
+                "value": "平台",
+                "evidence": "词元服务平台"
+              },
+              "target_group": {
+                "value": "中小微企业",
+                "evidence": "降低中小微企业人工智能算力使用成本"
+              },
+              "support_method": {
+                "value": "普惠化、直达式算力补贴机制",
+                "evidence": "平台最大亮点为 普惠化、直达式算力补贴机制"
+              },
+              "subsidy_ratio": {
+                "value": "最高可达50%",
+                "evidence": "企业算力使用补贴最高可达50%"
+              },
+              "token_quota": {
+                "value": "100元体验券",
+                "evidence": "她当场申领了100元体验券"
+              }
+            },
+            "status": "待人工复核"
+          }
+        }
+      ]
     }
   },
   "search_hits": {
@@ -2034,7 +2656,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 模型券 词元券 政策 申报",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:45+08:00",
+      "processing_status": "ok"
     },
     "1607c7548bc6fe270ac35336": {
       "url": "https://finance.sina.com.cn/wm/2026-11-20/doc-inizkuqy7149699.shtml",
@@ -2045,7 +2669,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 模型券 词元券 政策 申报",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:46+08:00",
+      "processing_status": "ok"
     },
     "2f0003b2f34a15d288ff905a": {
       "url": "https://js.chinadaily.com.cn/a/202611/12/WS6af59fabe4b0e14252fcace4.html",
@@ -2056,7 +2682,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 模型券 词元券 政策 申报",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:48+08:00",
+      "processing_status": "ok"
     },
     "120b17f03b8e7a5795887bcd": {
       "url": "https://www.sohu.com/a/1097565983_121106842",
@@ -2067,7 +2695,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 模型券 词元券 政策 申报",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:49+08:00",
+      "processing_status": "failed"
     },
     "23d196fb0c4d772cb3f15411": {
       "url": "https://feng.ifeng.com/c/8y02GytH5G8",
@@ -2078,7 +2708,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 模型券 词元券 政策 申报",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:49+08:00",
+      "processing_status": "ok"
     },
     "b3a0838e8cb58b6149d31767": {
       "url": "https://m.sohu.com/a/1106302441_121106832",
@@ -2089,7 +2721,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 模型券 词元券 政策 申报",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:50+08:00",
+      "processing_status": "failed"
     },
     "539c44b464dc7927379f4872": {
       "url": "https://news.qq.com/rain/a/20261125A0FJPO00",
@@ -2100,7 +2734,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 模型券 词元券 政策 申报",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:52+08:00",
+      "processing_status": "ok"
     },
     "9cb01427c81c692d31b7aae6": {
       "url": "https://www.163.com/dy/article/LCVDHL770552QUVB.html",
@@ -2111,7 +2747,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 模型券 词元券 政策 申报",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:53+08:00",
+      "processing_status": "ok"
     },
     "08263dd3b209ab45a6cce398": {
       "url": "https://m.sohu.com/a/1105524891_122014422?pvid=000115_3w_a",
@@ -2122,7 +2760,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 模型券 词元券 政策 申报",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:53+08:00",
+      "processing_status": "failed"
     },
     "5d59f40d99c50508f4feac9a": {
       "url": "https://www.sohu.com/a/1100755138_120578424",
@@ -2133,7 +2773,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 模型券 词元券 政策 申报",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:53+08:00",
+      "processing_status": "failed"
     },
     "e97bfdb324f7a23b2546e3f9": {
       "url": "https://zhuanlan.zhihu.com/p/2101014229755097499",
@@ -2144,7 +2786,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "人工智能 算力 补贴 额度 政府",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:54+08:00",
+      "processing_status": "failed"
     },
     "cee5458e1a4fc2f2fd101bfe": {
       "url": "https://m.36kr.com/p/4072322824705161",
@@ -2155,7 +2799,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "人工智能 算力 补贴 额度 政府",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:55+08:00",
+      "processing_status": "failed"
     },
     "ab6f95d15619bca3e4ac16dd": {
       "url": "https://www.sohu.com/a/1097553493_121106842",
@@ -2166,7 +2812,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "人工智能 算力 补贴 额度 政府",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:55+08:00",
+      "processing_status": "failed"
     },
     "3dc5d2d1d063d212b175935e": {
       "url": "https://feng.ifeng.com/c/8yJUv7oDAjD",
@@ -2177,7 +2825,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "人工智能 算力 补贴 额度 政府",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:55+08:00",
+      "processing_status": "ok"
     },
     "d66d6ac5a680224ed5824b8c": {
       "url": "https://baike.baidu.com/item/%E6%B2%B3%E5%8C%97%E7%9C%81%E6%94%AF%E6%8C%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BDOPC%E5%88%9B%E6%96%B0%E5%8F%91%E5%B1%95%E8%8B%A5%E5%B9%B2%E6%8E%AA%E6%96%BD/69618515",
@@ -2188,7 +2838,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "人工智能 算力 补贴 额度 政府",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:57+08:00",
+      "processing_status": "failed"
     },
     "32ee4101d37524bbdef92940": {
       "url": "https://www.163.com/dy/article/LB9N30PT0514C983.html",
@@ -2199,7 +2851,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "人工智能 算力 补贴 额度 政府",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:58+08:00",
+      "processing_status": "ok"
     },
     "985d41208ebcd97d4b59bc10": {
       "url": "https://finance.sina.com.cn/jjxw/2026-11-25/doc-inizwwnp9678879.shtml",
@@ -2210,7 +2864,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "人工智能 算力 补贴 额度 政府",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:58+08:00",
+      "processing_status": "ok"
     },
     "c9c36c016ec94fca02861c42": {
       "url": "https://news.qq.com/rain/a/20261122A04UMR00",
@@ -2221,7 +2877,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "人工智能 算力 补贴 额度 政府",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:59+08:00",
+      "processing_status": "ok"
     },
     "c0c8b2619bdbc8653ed12821": {
       "url": "https://m.sohu.com/a/1106123503_123038118",
@@ -2232,7 +2890,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "人工智能 算力 补贴 额度 政府",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:59+08:00",
+      "processing_status": "failed"
     },
     "5f172a5a6e09fc04f35855a0": {
       "url": "https://m.sohu.com/a/1106592636_121106832",
@@ -2243,7 +2903,9 @@
       "first_seen_at": "2026-11-30T11:16:06+08:00",
       "discovery_channel": "Tavily",
       "query": "人工智能 算力 补贴 额度 政府",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-11-30T13:46:59+08:00",
+      "processing_status": "failed"
     },
     "19602c0dd685130b5a04bce2": {
       "url": "https://www.sohu.com/a/1100887238_120578424",
