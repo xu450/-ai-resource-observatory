@@ -90,7 +90,7 @@ def main():
                               key=lambda item: item["versions"][-1]["observed_at"], reverse=True)
         attempted = 0
         for item in observations:
-            if attempted >= 2:
+            if attempted >= 8:
                 break
             version = item["versions"][-1]
             if version.get("ai_analysis") or item["source_id"] not in trusted:

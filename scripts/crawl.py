@@ -487,8 +487,10 @@ def scan_tavily(state):
     result = {"id": "tavily-discovery", "provider": "Tavily", "status": "ok",
               "queries": 0, "credits": 0, "results": 0, "new": 0, "changes": 0, "errors": []}
     stored = state.setdefault("search_hits", {})
+    # One query per category and run; rotate wording across the four daily runs.
+    slot = int(time.time() // (6 * 3600))
     for category, queries in TAVILY_QUERIES.items():
-        for query in queries:
+        for query in [queries[slot % len(queries)]]:
             try:
                 response = tavily_search(query, days=30)
                 result["queries"] += 1
@@ -520,6 +522,26 @@ def scan_tavily(state):
                 if "432" in str(exc) or "401" in str(exc) or "403" in str(exc):
                     return result
     return result
+
+
+def scan_tavily_official_hits(state, sources, fetcher, rules, formal, limit=20):
+    """Process saved results for known official hosts; other hosts stay in search_hits."""
+    count = 0
+    for hit in state.get("search_hits", {}).values():
+        url = hit["url"]
+        if digest(url)[:24] in state["candidates"] or url in formal:
+            continue
+        source = next((s for s in sources if s.get("enabled", True)
+                       and hit["publisher_domain"] in s["hosts"]), None)
+        if not source:
+            continue
+        if count >= limit:
+            break
+        count += 1
+        document = {**source, "url": url, "kind": "document", "require_match": True}
+        outcome = fetch_source(document, fetcher, rules, formal, state["candidates"], 1)
+        print("tavily-original", outcome["status"], hit["publisher_domain"], flush=True)
+    return count
 
 
 def crawl(source_ids=None, max_articles=5, probe=False, fetcher=None):
@@ -556,6 +578,8 @@ def crawl(source_ids=None, max_articles=5, probe=False, fetcher=None):
         tavily = scan_tavily(result) if source_ids is None and os.environ.get("TAVILY_API_KEY") else None
         if tavily:
             print("tavily-discovery", tavily["status"], tavily["queries"], tavily["new"], flush=True)
+        if source_ids is None:
+            scan_tavily_official_hits(result, available, fetcher, rules, formal)
         discovery = scan_global(fetcher, available, rules, formal, result, ordinal) if source_ids is None else None
         if discovery:
             print("global-discovery", discovery["status"], discovery["results"], flush=True)

@@ -44,7 +44,7 @@ def benchmark():
         try:
             result = search(query)
             print(f"查询 {name} | 用时 {time.monotonic()-started:.2f} 秒 | 返回 {len(result['results'])} 条 | 用量 {result.get('usage', '未返回')}")
-            for item in result["results"][:5]:
+            for item in result["results"][:10]:
                 url = item.get("url", "")
                 if url.startswith(("https://", "http://")):
                     print("  ", str(item.get("title", ""))[:120].replace("\n", " "), url[:400])
