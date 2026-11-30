@@ -43,7 +43,7 @@ def extract(body, base, model, key):
         headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json",
                  "User-Agent": "AI-Resource-Accessibility-Observatory/1.0"},
         json={"model": model, "messages": [{"role": "user", "content": PROMPT + body}],
-              "max_tokens": 1024, "temperature": 0, "response_format": {"type": "json_object"}},
+              "max_tokens": 2048, "temperature": 0, "response_format": {"type": "json_object"}},
         timeout=(10, 90), allow_redirects=False,
     )
     if response.status_code != 200:
@@ -105,7 +105,7 @@ def main():
                 if digest(body) != version["content_sha256"]:
                     print("来源正文已变化，等待下次抓取", host)
                     continue
-                body = body[:14000]
+                body = body[:8000]
                 attempted += 1
                 relevant, fields, usage = extract(body, base, model, key)
                 version["ai_analysis"] = {"model": model, "analyzed_at": now(), "relevant": relevant,
@@ -117,7 +117,9 @@ def main():
                 print("AI 分析已保存", host, "相关", relevant, "依据字段", len(fields),
                       "tokens", usage.get("total_tokens", "未返回"))
             except (CrawlError, ValueError, OSError, requests.RequestException, KeyError, IndexError, TypeError) as exc:
-                print("AI 分析未保存", host, type(exc).__name__)
+                known = {"模型回答未完整结束", "模型输出结构错误", "未找到有原文依据的字段"}
+                reason = str(exc) if str(exc) in known or re.fullmatch(r"模型 HTTP \d{3}", str(exc)) else type(exc).__name__
+                print("AI 分析未保存", host, reason)
                 if isinstance(exc, requests.RequestException):
                     break
         print("本次 AI 请求次数", attempted)
