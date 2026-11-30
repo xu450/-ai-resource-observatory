@@ -158,7 +158,7 @@ def validate(official=None, pending=None):
                    and version["title"] and len(version["excerpt"]) <= 105
                    and len(version["title"]) <= 260 and version["format"] in {"HTML", "PDF"}
                    and version["fingerprint"] != previous_fingerprint
-                   and datetime.fromisoformat(version["observed_at"]).tzinfo is not None, f"{key} 线索版本无效")
+                   and datetime.fromisoformat(version["observed_at"]).tzinfo is not None, f"{key} 线索版本无效: title={bool(version.get('title'))} excerpt_length={len(version.get('excerpt', ''))} format={version.get('format')} duplicate={version.get('fingerprint') == previous_fingerprint}")
             previous_fingerprint = version["fingerprint"]
             for attachment in version["attachments"]:
                 normalize_url(attachment["url"])

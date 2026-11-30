@@ -1061,9 +1061,9 @@
     "policy_status": null,
     "summary": "复旦大学国家人工智能产教融合创新平台面向校内师生免费开放模型 API，初始额度每人每周一亿 Token，使用高峰可动态调整。",
     "evidence_excerpt": "每人每周初始配额为1亿Token",
-    "source_url": "https://www.jfdaily.com/sgh/detail?id=4102060",
-    "source_type": "权威媒体报道",
-    "verification_status": "权威媒体核验",
+    "source_url": "https://news.fudan.edu.cn/2026/1127/c45a151298/page.htm",
+    "source_type": "官方原文",
+    "verification_status": "已核验",
     "first_seen_at": "2026-11-30",
     "last_checked_at": "2026-11-30",
     "related_record_ids": null,
@@ -1079,6 +1079,7 @@
     "source_date_note": null,
     "validity_note": null,
     "reference_urls": [
+      "https://www.jfdaily.com/sgh/detail?id=4102060",
       "https://m.thepaper.cn/newsDetail_forward_34576509",
       "https://cfff.fudan.edu.cn/"
     ]
@@ -1141,5 +1142,68 @@
     "reference_urls": [
       "https://m.thepaper.cn/newsDetail_forward_34576509"
     ]
+  },
+  {
+    "record_id": "ecnu-ai-quota",
+    "policy_id": "ecnu-ai-platform",
+    "title": "华东师范大学大模型开放平台个人令牌配额",
+    "institution": "华东师范大学",
+    "institution_type": "高校",
+    "category": "cn-university",
+    "country": "中国",
+    "province": "上海市",
+    "city": "上海",
+    "level": "校级",
+    "document_type": "服务说明",
+    "document_number": null,
+    "publication_date": null,
+    "effective_date": "2026-11-05",
+    "expiry_date": null,
+    "instrument_type": [
+      "API访问",
+      "模型访问"
+    ],
+    "target_group": [
+      "师生"
+    ],
+    "support_method": "学校大模型开放平台提供免费个人令牌额度",
+    "subsidy_ratio": null,
+    "subsidy_cap": null,
+    "budget": null,
+    "budget_period": null,
+    "budget_type": null,
+    "token_quota": null,
+    "quota_period": "滚动7天",
+    "available_models": null,
+    "funding_source": null,
+    "application_method": null,
+    "policy_status": null,
+    "summary": "学校开发者平台说明，个人令牌的免费配额自2026年11月5日起提高至每7天25000 credits，不同模型和能力共享配额。",
+    "evidence_excerpt": "个人令牌的免费配额由每 7 天 20000 credits 提高至 25000 credits",
+    "source_url": "https://developer.ecnu.edu.cn/vitepress/llm/limit.html",
+    "source_type": "官方原文",
+    "verification_status": "已核验",
+    "first_seen_at": "2026-11-30",
+    "last_checked_at": "2026-11-30",
+    "related_record_ids": null,
+    "supersedes": null,
+    "seed_ids": null,
+    "subsidy_ratio_pct": null,
+    "subsidy_cap_amount": null,
+    "budget_amount": null,
+    "token_quota_amount": null,
+    "currency": null,
+    "support_details": null,
+    "quota_details": [
+      {
+        "amount": 25000,
+        "unit": "credits",
+        "period": "滚动7天",
+        "target": "个人令牌用户"
+      }
+    ],
+    "source_date_note": null,
+    "validity_note": null,
+    "reference_urls": null
   }
 ]

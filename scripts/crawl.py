@@ -263,6 +263,8 @@ def collect_source(source, fetcher, rules, formal, result, max_articles):
         try:
             final, title, published, body, attachments, format_name = article(fetcher, url, hosts, label, None if kind == "sitemap" else stamp)
             fetched += 1
+            if not title or not title.strip():
+                raise CrawlError("页面缺少可识别标题")
             matches = keyword_matches(title, body, rules)
             if not matches and (kind != "document" or source.get("require_match")):
                 continue
