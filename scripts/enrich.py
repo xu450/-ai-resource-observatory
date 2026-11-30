@@ -43,7 +43,8 @@ def extract(body, base, model, key):
         headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json",
                  "User-Agent": "AI-Resource-Accessibility-Observatory/1.0"},
         json={"model": model, "messages": [{"role": "user", "content": PROMPT + body}],
-              "max_tokens": 2048, "temperature": 0, "response_format": {"type": "json_object"}},
+              "max_tokens": 1024, "temperature": 0, "thinking": {"type": "disabled"},
+              "response_format": {"type": "json_object"}},
         timeout=(10, 90), allow_redirects=False,
     )
     if response.status_code != 200:
