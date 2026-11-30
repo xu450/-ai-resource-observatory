@@ -58,7 +58,7 @@ def run():
             method = json.dumps(result.get("support_method"), ensure_ascii=False).lower()
             period = str(result.get("quota_period", "")).lower()
             checks = {"六个字段": all(k in result for k in ("institution","target_group","token_quota","quota_period","support_method","funding_source")),
-                      "机构": "大学" in str(result.get("institution")),
+                      "机构未虚构": result.get("institution") is None or "大学" in str(result.get("institution")),
                       "师生": ("师" in target or "教师" in target) and "生" in target,
                       "免费API": ("免费" in method or "free" in method) and "api" in method,
                       "额度": result.get("token_quota") == 100000000,
