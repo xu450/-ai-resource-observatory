@@ -900,7 +900,59 @@
           },
           "content_sha256": "c1af2d2ff076e8092c820ccd0d9b3d780902b9fba286ac6a428379aaea8f75e2",
           "fingerprint": "4dae79853b1233124dcca682b1e6e164ea1082684d74559dc3ffcddc7270d971",
-          "observed_at": "2026-11-29T23:59:18+08:00"
+          "observed_at": "2026-11-29T23:59:18+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T10:21:20+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "武汉市算力券管理办法",
+                "evidence": "武汉市算力券管理办法"
+              },
+              "institution": {
+                "value": "武汉市数据局",
+                "evidence": "武汉市数据局 2026年9月28日"
+              },
+              "publication_date": {
+                "value": "2026-09-30",
+                "evidence": "2026-09-30 18:08 来源： 武汉市数据局"
+              },
+              "instrument_type": {
+                "value": "算力券",
+                "evidence": "本办法所称算力券，是通过财政资金后补助的方式"
+              },
+              "target_group": {
+                "value": "企业（含OPC）、科研机构、高校、医疗机构等算力需求方",
+                "evidence": "支持企业（含OPC）、科研机构、高校、医疗机构等算力需求方购买智算、超算、量子算力服务和词元(Token)服务"
+              },
+              "support_method": {
+                "value": "财政资金后补助",
+                "evidence": "通过财政资金后补助的方式，支持企业（含OPC）、科研机构、高校、医疗机构等算力需求方购买智算、超算、量子算力服务和词元(Token)服务"
+              },
+              "subsidy_ratio": {
+                "value": "非自主可控算力服务、国产人工智能大模型词元（Token）服务按20%补贴；自主可控算力服务按30%补贴",
+                "evidence": "非自主可控算力服务、国产人工智能大模型词元（Token）服务，按服务实际发生金额（不含税费，下同）的20%补贴；自主可控算力服务，按服务实际发生金额的30%补贴"
+              },
+              "subsidy_cap": {
+                "value": "同一主体年度补贴总额最高300万元",
+                "evidence": "同一主体年度补贴总额最高300万元"
+              },
+              "budget": {
+                "value": "每年设立总额不超过1亿元",
+                "evidence": "根据算力使用情况每年设立总额不超过1亿元的算力券"
+              },
+              "quota_period": {
+                "value": "年度",
+                "evidence": "同一主体年度补贴总额最高300万元"
+              },
+              "funding_source": {
+                "value": "财政资金",
+                "evidence": "通过财政资金后补助的方式"
+              }
+            },
+            "status": "待人工复核"
+          }
         }
       ]
     },
@@ -1040,7 +1092,27 @@
           "field_signals": {},
           "content_sha256": "79813b9d7052b7a4e3deda9b10de0407ea4a4d5fb7a7d9b905384ebff8a2f236",
           "fingerprint": "7c4a7c623f0a6ea1768f9f8e4832a8f8ee215ce3468c8ab4cd5f3447bb932702",
-          "observed_at": "2026-11-30T10:09:13+08:00"
+          "observed_at": "2026-11-30T10:09:13+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T10:21:15+08:00",
+            "relevant": true,
+            "fields": {
+              "institution": {
+                "value": "EuroHPC Joint Undertaking",
+                "evidence": "Revised Access Policy of the EuroHPC Joint Undertaking"
+              },
+              "instrument_type": {
+                "value": "AI Factories access mode",
+                "evidence": "AI Factories aim to offer advanced computing resources and expert support to European industry and scientific communities."
+              },
+              "funding_source": {
+                "value": "Horizon Europe or the Digital Europe Programme",
+                "evidence": "industrial applications in collaborative projects which are funded by Horizon Europe or the Digital Europe Programme"
+              }
+            },
+            "status": "待人工复核"
+          }
         }
       ]
     },
