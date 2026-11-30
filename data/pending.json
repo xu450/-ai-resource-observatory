@@ -903,8 +903,183 @@
           "observed_at": "2026-11-29T23:59:18+08:00"
         }
       ]
+    },
+    "9ec6350aa0890a6e96403fa5": {
+      "source_url": "https://www.beijing.gov.cn/fuwu/lqfw/gggs/202609/t20260923_4877889.html",
+      "source_id": "history-rotation",
+      "category": "cn-government",
+      "institution": "北京市",
+      "country": "中国",
+      "province": "北京市",
+      "first_seen_at": "2026-11-30T10:09:04+08:00",
+      "related_record_ids": [
+        "legacy-007"
+      ],
+      "versions": [
+        {
+          "title": "北京首次发放“算力创新券” 符合条件的科技型中小微企业免费领 每年最高额度50万元",
+          "publication_date": "2026-09-23",
+          "format": "HTML",
+          "keywords": [
+            "算力",
+            "人工智能",
+            "推理",
+            "免费",
+            "额度"
+          ],
+          "excerpt": "政务服务 > 利企服务 > 公告提示 北京首次发放“算力创新券” 符合条件的科技型中小微企业免费领 每年最高额度50万元 日期：2026-09-23 14:38 来源：北京青年报 分享： X 字号： 大 中 小",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "2cb753df62c134cea233109ee895bf30a2e8aa0cee5c03047aef63e1b2623903",
+          "fingerprint": "dd16c3a6c0a555999c3d9718841257f89eab4bbedebc3c5f843f451029e28222",
+          "observed_at": "2026-11-30T10:09:04+08:00"
+        }
+      ]
+    },
+    "686a6782538fb0bda006089c": {
+      "source_url": "https://www.by.gov.cn/zcdx/zcjd/content/post_10852907.html",
+      "source_id": "history-rotation",
+      "category": "cn-government",
+      "institution": "广东省",
+      "country": "中国",
+      "province": "广东省",
+      "first_seen_at": "2026-11-30T10:09:07+08:00",
+      "related_record_ids": [
+        "legacy-086"
+      ],
+      "versions": [
+        {
+          "title": "【音频】《广州市白云区支持人工智能和数据产业高质量发展若干措施》政策解读",
+          "publication_date": "2026-04-01",
+          "format": "HTML",
+          "keywords": [
+            "算力券",
+            "数据券"
+          ],
+          "excerpt": "业制造、智慧城市、商业航天等重点场景推动算力资源优化配置；另一方面推出算力券补贴政策，对年度实际购买算力、Token服务费用超100万元的单位，按实际费用的10%给予算力券补助，针对OPC等小微初创企业，首次申",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "补贴比例提升至15%",
+              "支持人工智能公共服务平台建设，经评审通过后按平台实际建设投入费用的30%",
+              "补贴比例从常规的10%"
+            ],
+            "资金额度": [
+              "补贴政策，对年度实际购买算力、Token服务费用超100万元",
+              "补贴比例提升至15%，年度算力使用补贴兑现总规模最高1000万元"
+            ]
+          },
+          "content_sha256": "1cc5cd9abc6da23c8e484b07863a82696b1e13b05aa302f1b57e65512d5f0ef3",
+          "fingerprint": "737c89be9390de9f8fdc7cc517dbb66821a9afd0b115b53d0191f48a0183aab9",
+          "observed_at": "2026-11-30T10:09:07+08:00"
+        }
+      ]
+    },
+    "5c321417548a6f17fa980590": {
+      "source_url": "https://www.cpem.org.cn/list2/105221.html",
+      "source_id": "history-rotation",
+      "category": "cn-government",
+      "institution": "新疆维吾尔自治区",
+      "country": "中国",
+      "province": "新疆维吾尔自治区",
+      "first_seen_at": "2026-11-30T10:09:11+08:00",
+      "related_record_ids": [
+        "legacy-079"
+      ],
+      "versions": [
+        {
+          "title": "新疆克拉玛依：智算中心绿电使用量达标 给予0.05～0.06元/度补贴",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "算力券"
+          ],
+          "excerpt": "。 六、构建产业生态 鼓励企业、高校、科研机构等使用算力服务，向其发放算力券用于抵扣算力服务费，每年发放总额不超过1000万元。 七、鼓励科技创新 以第一承担单位获得国家科技计划立项并在我市实施的智能算力项目，",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "资助额度的50%",
+              "资助额度的30%",
+              "资助比例原则上不超过总研发投入的40%"
+            ]
+          },
+          "content_sha256": "20441ae2279f9bc2ca97d7c738b4ed6c2d628c0ec6dc61a2c1df750ccbd79a5f",
+          "fingerprint": "f3181aace721dffa84177aa414c3ec868b15ed3a26ce33457acb786267a82d6b",
+          "observed_at": "2026-11-30T10:09:11+08:00"
+        }
+      ]
+    },
+    "b858998f7e826467a94a09b2": {
+      "source_url": "https://www.eurohpc-ju.europa.eu/ai-factories/ai-factories-access-modes_en",
+      "source_id": "history-rotation",
+      "category": "world-government",
+      "institution": "European High Performance Computing Joint Undertaking",
+      "country": "欧盟",
+      "province": null,
+      "first_seen_at": "2026-11-30T10:09:13+08:00",
+      "related_record_ids": [
+        "eurohpc-ai-factories"
+      ],
+      "versions": [
+        {
+          "title": "AI Factories Access Modes",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "generative AI",
+            "GPU",
+            "language model",
+            "artificial intelligence",
+            "access call",
+            "available to",
+            "access",
+            "free of charge"
+          ],
+          "excerpt": "ills and expertise in the field of artificial intelligence. Different access modes and types are availabl",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "79813b9d7052b7a4e3deda9b10de0407ea4a4d5fb7a7d9b905384ebff8a2f236",
+          "fingerprint": "7c4a7c623f0a6ea1768f9f8e4832a8f8ee215ce3468c8ab4cd5f3447bb932702",
+          "observed_at": "2026-11-30T10:09:13+08:00"
+        }
+      ]
+    },
+    "7ac3678fb9148aa01b2e08c6": {
+      "source_url": "https://www.fujian.gov.cn/xwdt/fjyw/202602/t20260212_7092670.htm",
+      "source_id": "history-rotation",
+      "category": "cn-government",
+      "institution": "福建省",
+      "country": "中国",
+      "province": "福建省",
+      "first_seen_at": "2026-11-30T10:09:24+08:00",
+      "related_record_ids": [
+        "legacy-094"
+      ],
+      "versions": [
+        {
+          "title": "我省出台人工智能项目实施方案",
+          "publication_date": "2026-02-12",
+          "format": "HTML",
+          "keywords": [],
+          "excerpt": "近日，《福建省人工智能项目实施方案》（以下简称《实施方案》）出台，提出聚力发展行业垂直模型、新一代智能终端、智能体等新技术新产品，培育壮大重点骨干企业，打造提升高能级公共平台，加快人工智能产业发展，推动“人工智",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "25ff3c8e093ae2e32c439c5db92560df33976124e23a56c48ee37fae2366bd8f",
+          "fingerprint": "7c1b0afaafa7d2632c84f1a4de5b05e079573b8b52afd8761fd78d1405d252d1",
+          "observed_at": "2026-11-30T10:09:24+08:00"
+        }
+      ]
     }
   },
-  "search_hits": {},
+  "search_hits": {
+    "388f4546c7e6b84152b2679a": {
+      "url": "https://www.fastcompany.com/91507219/chatgpt-edu-researchers-project-metadata-universities-exclusive",
+      "title": "ChatGPT Edu feature reveals researchers' project metadata across universities",
+      "publisher_domain": "www.fastcompany.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-11-30T10:09:01+08:00"
+    }
+  },
   "source_candidates": {}
 }
