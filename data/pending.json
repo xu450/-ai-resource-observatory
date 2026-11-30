@@ -486,7 +486,35 @@
           "field_signals": {},
           "content_sha256": "f0a4a60b5b66fc1827c572c5514ca5449b68d8fa7e71f025351ac2480efeea45",
           "fingerprint": "1d609863cdb0d2c8c82a1b171ecf01779be9cfd0b893014aefc1e08603c7ea7f",
-          "observed_at": "2026-11-29T23:58:21+08:00"
+          "observed_at": "2026-11-29T23:58:21+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T10:34:27+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "Stanford AI Tools: Latest Updates",
+                "evidence": "Stanford AI Tools: Latest Updates September 14, 2026"
+              },
+              "institution": {
+                "value": "Stanford",
+                "evidence": "All Stanford faculty, students, postdocs, and staff with a SUNet ID have free access to these tools"
+              },
+              "publication_date": {
+                "value": "September 14, 2026",
+                "evidence": "Stanford AI Tools: Latest Updates September 14, 2026"
+              },
+              "target_group": {
+                "value": "All Stanford faculty, students, postdocs, and staff with a SUNet ID; affiliates",
+                "evidence": "All Stanford faculty, students, postdocs, and staff with a SUNet ID have free access to these tools; affiliates have a paid option as well."
+              },
+              "support_method": {
+                "value": "free access; discounted Pro/Premium tiers",
+                "evidence": "All Stanford faculty, students, postdocs, and staff with a SUNet ID have free access to these tools; affiliates have a paid option as well. For heavier workloads, discounted Pro/Premium tiers of all three tools remain available for purchase on a Stanford PTA or through a student account."
+              }
+            },
+            "status": "待人工复核"
+          }
         }
       ]
     },
@@ -548,7 +576,31 @@
           "field_signals": {},
           "content_sha256": "1d8ebc6805db35568d859490770a13698eadc39336b5416eb289b50d7e8e9467",
           "fingerprint": "a5727304b3e142ada848893ba810d725016db1cbc2bd09a511290b954b482b6f",
-          "observed_at": "2026-11-29T23:58:22+08:00"
+          "observed_at": "2026-11-29T23:58:22+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T10:34:23+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "New AI Tools for Stanford Arrive June 30",
+                "evidence": "New AI Tools for Stanford Arrive June 30"
+              },
+              "instrument_type": {
+                "value": "campus pilot",
+                "evidence": "These offerings are part of a campus pilot through August 2027."
+              },
+              "target_group": {
+                "value": "Stanford faculty, students, postdocs, and staff",
+                "evidence": "ChatGPT Edu, Google Gemini Enterprise, and Anthropic Claude for Education will be available to Stanford faculty, students, postdocs, and staff on June 30."
+              },
+              "support_method": {
+                "value": "提供ChatGPT Edu、Google Gemini Enterprise、Anthropic Claude for Education访问许可",
+                "evidence": "ChatGPT Edu, Google Gemini Enterprise, and Anthropic Claude for Education will be available to Stanford faculty, students, postdocs, and staff on June 30."
+              }
+            },
+            "status": "待人工复核"
+          }
         }
       ]
     },
