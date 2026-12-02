@@ -1,6 +1,6 @@
 """Search Tavily for public policy evidence without exposing credentials."""
 
-import hashlib
+from datetime import datetime, timedelta, timezone
 import os
 import time
 
@@ -14,9 +14,9 @@ def search(query, depth="basic", days=None):
     if not key:
         raise ValueError("TAVILY_API_KEY 未配置")
     payload = {"query": query, "search_depth": depth, "max_results": 10,
-               "include_usage": True, "include_answer": False}
+               "auto_parameters": False, "include_usage": True, "include_answer": False}
     if days:
-        payload["time_range"] = "week" if days == 7 else "month" if days == 30 else "year"
+        payload["start_date"] = (datetime.now(timezone.utc).date() - timedelta(days=days)).isoformat()
     headers = {"Authorization": "Bearer " + key, "Content-Type": "application/json"}
     response = requests.post(URL, json=payload, headers=headers, timeout=(10, 50), allow_redirects=False)
     if response.status_code != 200:

@@ -88,10 +88,17 @@ def main():
         trusted["global-discovery"] = None
         fetcher = Fetcher()
         observations = sorted(state["candidates"].values(),
-                              key=lambda item: item["versions"][-1]["observed_at"], reverse=True)
+                              key=lambda item: (
+                                  item["source_id"] in trusted and trusted[item["source_id"]] is not None,
+                                  bool(item["versions"][-1].get("field_signals")),
+                                  item["versions"][-1].get("publication_date") or item["first_seen_at"][:10],
+                              ), reverse=True)
+        deadline = time.monotonic() + 420
+        cached = {v["content_sha256"]: v["ai_analysis"] for item in observations for v in item["versions"]
+                  if v.get("ai_analysis")}
         attempted = 0
         for item in observations:
-            if attempted >= 8:
+            if attempted >= 24 or time.monotonic() >= deadline:
                 break
             version = item["versions"][-1]
             if version.get("ai_analysis") or item["source_id"] not in trusted:
@@ -100,6 +107,9 @@ def main():
                 related = [row for row in records() if row["record_id"] in item["related_record_ids"]]
                 if not any(row["source_type"] == "官方原文" and row["last_checked_at"] for row in related):
                     continue
+            if version["content_sha256"] in cached:
+                version["ai_analysis"] = cached[version["content_sha256"]]
+                continue
             host = urlsplit(checked_url(item["source_url"])).hostname
             try:
                 require_public_host(host)
@@ -112,6 +122,7 @@ def main():
                 relevant, fields, usage = extract(body, base, model, key)
                 version["ai_analysis"] = {"model": model, "analyzed_at": now(), "relevant": relevant,
                                           "fields": fields, "status": "待人工复核"}
+                cached[version["content_sha256"]] = version["ai_analysis"]
                 validate(pending=state)
                 write(LOCAL / "backups" / ("pending-before-ai-" + now().replace(":", "-") + ".json"), previous)
                 write(DATA / "pending.json", state)
@@ -124,6 +135,9 @@ def main():
                 print("AI 分析未保存", host, reason)
                 if isinstance(exc, requests.RequestException):
                     break
+        if state != previous:
+            validate(pending=state)
+            write(DATA / "pending.json", state)
         print("本次 AI 请求次数", attempted)
 
 

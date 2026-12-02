@@ -19,6 +19,10 @@ on:
         description: 执行真实联网抓取
         type: boolean
         default: true
+      backfill:
+        description: 同时补检最近90天
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -55,6 +59,7 @@ jobs:
         id: crawl
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl)
         env:
+          OBSERVATORY_BACKFILL: ${{ inputs.backfill }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
         run: python scripts/crawl.py --allow-unavailable
       - name: AI 提取公开资料字段

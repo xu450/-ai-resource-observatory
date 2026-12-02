@@ -476,10 +476,10 @@ def scan_global(fetcher, config, rules, formal, state, ordinal):
 
 
 TAVILY_QUERIES = {
-    "cn-government": ["算力券 模型券 词元券 政策 申报", "人工智能 算力 补贴 额度 政府", "智算券 数据券 语料券 实施"],
-    "cn-university": ["高校 师生 免费 大模型 API Token 额度", "大学 信息化 大模型 每周 词元 配额", "高校 免费 算力账户 模型服务 师生"],
-    "world-government": ["government AI compute credits public research grant", "public AI infrastructure compute funding startups research", "gobierno subvención computación inteligencia artificial"],
-    "world-university": ["university free AI model access faculty students API credits", "universidad acceso gratuito inteligencia artificial estudiantes", "Universität KI Sprachmodelle kostenlos Studierende Zugang"],
+    "cn-government": ["算力券 智算券 训力券 申报 兑付", "模型券 词元券 推理算力 API调用 补贴", "数据券 语料券 实施细则", "公共算力服务 人工智能应用补贴 创业 中小企业"],
+    "cn-university": ["高校 信息化 免费 大模型 API Token 额度", "大学 网络中心 词元 资源积分 追加配额", "高校 智算中心 免费 科研算力 服务账户", "高校 图书馆 校级AI订阅 统一采购 师生 报销"],
+    "world-government": ["government AI compute credits grants startups public research Asia Africa Middle East", "France Allemagne accès calcul IA financement public KI Rechenleistung Förderung", "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil", "政府 生成AI 計算資源 公募 AI 컴퓨팅 자원 지원"],
+    "world-university": ["university campus free ChatGPT Claude Gemini researchers AI API credits", "Universität KI kostenlos Studierende crédits calcul IA université", "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa", "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료"],
 }
 
 
@@ -488,11 +488,18 @@ def scan_tavily(state):
               "queries": 0, "credits": 0, "results": 0, "new": 0, "changes": 0, "errors": []}
     stored = state.setdefault("search_hits", {})
     # One query per category and run; rotate wording across the four daily runs.
-    slot = int(time.time() // (6 * 3600))
+    clock = datetime.fromisoformat(now())
+    ordinal = clock.date().toordinal()
+    slot = ordinal * 5 + clock.hour // 6
+    extra = 90 if clock.day == 1 else 30 if clock.weekday() == 0 else None
+    windows = [7, extra] if clock.hour < 6 and extra else [7]
+    if os.environ.get("OBSERVATORY_BACKFILL") == "true":
+        windows = [7, 90]
     for category, queries in TAVILY_QUERIES.items():
-        for query in [queries[slot % len(queries)]]:
+        for index, days in enumerate(windows):
+            query = queries[(slot + index) % len(queries)]
             try:
-                response = tavily_search(query, days=30)
+                response = tavily_search(query, depth="advanced" if days == 90 else "basic", days=days)
                 result["queries"] += 1
                 usage = response.get("usage", {})
                 if isinstance(usage, dict) and isinstance(usage.get("credits"), (int, float)):
@@ -524,11 +531,30 @@ def scan_tavily(state):
     return result
 
 
-def scan_tavily_official_hits(state, sources, fetcher, rules, formal, limit=20):
-    """Process saved results for known official hosts; other hosts stay in search_hits."""
+def scan_tavily_official_hits(state, sources, fetcher, rules, formal, limit=36):
+    """Prioritize new official evidence while reserving capacity for older leads."""
     count = 0
-    for hit in state.get("search_hits", {}).values():
+    hits = list(state.get("search_hits", {}).values())
+    def rank(hit):
+        known = any(s.get("enabled", True) and hit["publisher_domain"] in s["hosts"] for s in sources)
+        official = official_class(hit["publisher_domain"], hit.get("publisher_country"))
+        return (bool(known or official), bool(keyword_matches(hit["title"], "", rules)), hit["first_seen_at"])
+    hits.sort(key=rank, reverse=True)
+    # Alternate recent, high-confidence leads with the oldest never-attempted leads.
+    backlog = iter(sorted((h for h in hits if not h.get("last_processed_at")), key=lambda h: h["first_seen_at"]))
+    priority = []
+    for index, hit in enumerate(hits):
+        priority.append(hit)
+        if index % 3 == 0:
+            older = next(backlog, None)
+            if older:
+                priority.append(older)
+    processed = set()
+    for hit in priority:
         url = hit["url"]
+        if url in processed:
+            continue
+        processed.add(url)
         last_attempt = hit.get("last_processed_at")
         if last_attempt and datetime.fromisoformat(now()) - datetime.fromisoformat(last_attempt) < timedelta(days=1):
             continue

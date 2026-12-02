@@ -20,10 +20,14 @@ def compact(value):
 
 
 def build_record(item, sources, existing):
-    if item['source_id'] not in sources or item['related_record_ids']:
+    if item['related_record_ids']:
         return None
-    source = sources[item['source_id']]
-    if urlsplit(item['source_url']).hostname not in source['hosts']:
+    host = urlsplit(item['source_url']).hostname
+    source = sources.get(item['source_id'])
+    if item['source_id'] == 'global-discovery':
+        source = next((row for row in sources.values() if host in row['hosts']
+                       and row['category'] == item['category']), None)
+    if not source or host not in source['hosts']:
         return None
     version = item['versions'][-1]
     analysis = version.get('ai_analysis') or {}
@@ -36,6 +40,8 @@ def build_record(item, sources, existing):
     method = literal(fields, 'support_method')
     instrument = literal(fields, 'instrument_type')
     if not all((title, institution, target, method, instrument)):
+        return None
+    if source['institution'] == host:
         return None
     if compact(institution) not in compact(source['institution']) and compact(source['institution']) not in compact(institution):
         return None
@@ -55,7 +61,7 @@ def build_record(item, sources, existing):
               'category': item['category'], 'country': source['country'], 'province': source.get('province'),
               'level': '未判定', 'document_type': '公开资料', 'publication_date': version.get('publication_date'),
               'instrument_type': [instrument], 'target_group': [target], 'support_method': method,
-              'summary': '依据公开原文自动提取；具体适用条件以来源为准。',
+              'summary': method,
               'evidence_excerpt': fields['support_method']['evidence'], 'source_url': url,
               'source_type': '官方原文', 'verification_status': '自动提取',
               'first_seen_at': item['first_seen_at'][:10], 'last_checked_at': stamp}
