@@ -83,9 +83,9 @@ function overview() {
     <section class="panel"><div class="section-head"><h2>最近收录</h2><a href="#updates">查询更新记录</a></div>${recordList(additions)}</section>`;
 }
 
-function recordList(rows) {
+function recordList(rows, showReceived = false) {
   return rows.length ? `<ul class="list">${rows.map(row => `<li><button class="text-button" data-record="${safe(row.record_id)}">${safe(row.title)}</button>
-    <div class="meta">${safe(db.categories[row.category])} · ${safe(row.institution ?? row.city ?? row.province)} · ${safe(row.publication_date ?? row.source_date_note ?? "发布日期未披露")} · ${safe(status(row))}</div></li>`).join("")}</ul>` : '<p class="empty">暂无正式记录。</p>';
+    <div class="meta">${safe(db.categories[row.category])} · ${safe(row.institution ?? row.city ?? row.province)} · ${safe(row.publication_date ?? row.source_date_note ?? "发布日期未披露")} · ${safe(status(row))}${showReceived ? ` · 收录 ${safe(row.first_seen_at)}` : ""}</div></li>`).join("")}</ul>` : '<p class="empty">暂无正式记录。</p>';
 }
 
 function selectField(name, label, options) {
@@ -215,11 +215,17 @@ function candidateStatus(item) {
 }
 
 function updates() {
-  const latest = dated(db.records.filter(row => row.publication_date)).slice(0, 20);
-  const added = [...db.records].sort((a,b)=>compare(b.first_seen_at,a.first_seen_at)).slice(0, 10);
-  return `<header class="intro"><h1>最新动态</h1><p>浏览近期发布和最近收录的政策与实践。</p></header>
-    <div class="grid"><section class="panel"><h2>近期发布</h2>${recordList(latest)}</section>
-    <section class="panel"><h2>最近收录</h2>${recordList(added)}</section>
+  const cutoff = bjt.format(new Date(Date.now() - 90 * 86400000));
+  const recent = dated(db.records.filter(row => row.publication_date >= cutoff));
+  const isUpdate = row => Boolean(row.supersedes?.length || row.related_record_ids?.length);
+  const added = [...db.records].sort((a,b) => compare(b.first_seen_at,a.first_seen_at) ||
+    compare(b.publication_date ?? "",a.publication_date ?? ""));
+  const historical = added.filter(row => row.publication_date && row.publication_date < cutoff);
+  return `<header class="intro"><h1>最新动态</h1><p>发布日期和本站收录日期分别显示。</p></header>
+    <div class="grid"><section class="panel"><h2>近期发布</h2>${recordList(recent.filter(row => !isUpdate(row)).slice(0, 10))}</section>
+    <section class="panel"><h2>政策更新与执行文件</h2>${recordList(recent.filter(isUpdate).slice(0, 10))}</section>
+    <section class="panel"><h2>最近收录</h2>${recordList(added.filter(row => !historical.includes(row)).slice(0, 10), true)}</section>
+    <section class="panel"><h2>历史资料补录</h2>${recordList(historical.slice(0, 10), true)}</section>
     <section class="panel full"><h2>更新信息</h2><p>数据库最近更新：${safe(formatTime(db.last_database_update))}；计划每天北京时间 02:15、08:15、14:15、20:15 更新。</p>
     <p><a href="https://github.com/xu450/-ai-resource-observatory/actions/workflows/observatory.yml">查看或手动运行更新</a></p></section></div>`;
 }
