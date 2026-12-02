@@ -431,6 +431,27 @@
             "fields": {},
             "status": "待人工复核"
           }
+        },
+        {
+          "title": "Artificial intelligence - GOV.UK",
+          "publication_date": "2026-09-08",
+          "format": "HTML",
+          "keywords": [
+            "AI Research Resource"
+          ],
+          "excerpt": "ness, Energy & Industrial Strategy AI Research Resource Guidance 28 September 2026 Department for Busines",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "4492b1521eed1ed0009492a5f546476c155d587a5322b1540e25013b39e570ff",
+          "fingerprint": "b5cdf1d24f9437ed89cb04f4403b8433961d09b6566ffab05cc3eea31452e0ae",
+          "observed_at": "2026-12-02T14:46:33+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-02T14:48:22+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "待人工复核"
+          }
         }
       ]
     },
@@ -885,7 +906,14 @@
           "field_signals": {},
           "content_sha256": "d4bccaa217ad74f8e846b58462bbf375874d0c63165c11e98348cc1fa6111bfd",
           "fingerprint": "9e64d12635abf719624e0c696d7cd0f8b3fa194941ed0166b2b23348e2538557",
-          "observed_at": "2026-11-29T23:49:36+08:00"
+          "observed_at": "2026-11-29T23:49:36+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-02T14:48:51+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "待人工复核"
+          }
         }
       ]
     },
@@ -916,7 +944,47 @@
           "field_signals": {},
           "content_sha256": "073e3a85a141850943498034fd85da58305f7c17db0beb53d82732f896d6a64a",
           "fingerprint": "c50ba6c9f13d928079fb5d71ec345ac3ac11de547365121491d6eb1de08fe10d",
-          "observed_at": "2026-11-29T23:49:37+08:00"
+          "observed_at": "2026-11-29T23:49:37+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-02T14:48:47+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "Norway joins LUMI-AI, Europe's new AI supercomputer",
+                "evidence": "Norway joins LUMI-AI, Europe's new AI supercomputer"
+              },
+              "institution": {
+                "value": "EuroHPC Joint Undertaking (EuroHPC JU)",
+                "evidence": "EuroHPC Joint Undertaking (EuroHPC JU) has signed the contract"
+              },
+              "publication_date": {
+                "value": "01.09.2026",
+                "evidence": "01.09.2026 EuroHPC Joint Undertaking"
+              },
+              "instrument_type": {
+                "value": "supercomputer",
+                "evidence": "the new European supercomputer for artificial intelligence"
+              },
+              "target_group": {
+                "value": "Norwegian research, public administration and business",
+                "evidence": "Norwegian research, public administration and business will get access to considerably more computing power and storage than today"
+              },
+              "support_method": {
+                "value": "access to computing power",
+                "evidence": "we need access to computing power that sits in Europe"
+              },
+              "budget": {
+                "value": "€612 million",
+                "evidence": "The total budget for the LUMI AI Factory initiative is over €612 million"
+              },
+              "funding_source": {
+                "value": "EuroHPC and the partner countries each covering half",
+                "evidence": "with EuroHPC and the partner countries each covering half"
+              }
+            },
+            "status": "待人工复核"
+          }
         }
       ]
     },
@@ -944,7 +1012,27 @@
           "field_signals": {},
           "content_sha256": "d60845279dc6cf8c5d23910a3177c0ce06c4df7dd23ab1afbf9c8187aab7f181",
           "fingerprint": "e93d7346a3f10d8ccf16be15a93e6f0e6765a04417d310e36ad287a45f661fb3",
-          "observed_at": "2026-11-29T23:49:38+08:00"
+          "observed_at": "2026-11-29T23:49:38+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-02T14:48:44+08:00",
+            "relevant": true,
+            "fields": {
+              "institution": {
+                "value": "Sigma2",
+                "evidence": "Sigma2 provides the compute behind Borealis"
+              },
+              "target_group": {
+                "value": "public administration and industry",
+                "evidence": "Sigma2 opens the capability that Borealis was built on to public administration and industry"
+              },
+              "support_method": {
+                "value": "opens the capability that Borealis was built on",
+                "evidence": "Through it, Sigma2 opens the capability that Borealis was built on to public administration and industry"
+              }
+            },
+            "status": "待人工复核"
+          }
         }
       ]
     },
@@ -3814,6 +3902,304 @@
           }
         }
       ]
+    },
+    "9eda48c83ccfcdadc5d17c9f": {
+      "source_url": "https://news.qq.com/rain/a/20261126A09JY700",
+      "source_id": "global-discovery",
+      "category": "cn-university",
+      "institution": "news.qq.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-02T14:47:14+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "多所高校向学生发放免费算力，1亿Token能干什么？",
+          "publication_date": "2026-11-26",
+          "format": "HTML",
+          "keywords": [
+            "算力券",
+            "免费Token"
+          ],
+          "excerpt": "学、湖南大学、华东师范大学在内，至少有8所高校陆续通过发放Token、算力券、开通算力账户等方式，向师生免费提供AI算力。 今年5月，中国科学技术大学推出面向全校师生的“词元计划”，每人每天可免费使用1亿Tok",
+          "attachments": [],
+          "field_signals": {
+            "词元额度": [
+              "免费使用1亿Token"
+            ]
+          },
+          "content_sha256": "544b05009377909f4c4ddf30a632bf9f85bac79a7e181e4ecf16f3021e7441e4",
+          "fingerprint": "4f5176342fe40159dd60b6968cb1a860d61bf9f48d30a5ec44d99b9bd66ca759",
+          "observed_at": "2026-12-02T14:47:14+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-02T14:48:12+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "多所高校向学生发放免费算力",
+                "evidence": "多所高校向学生发放免费算力，1亿Token能干什么？"
+              },
+              "institution": {
+                "value": "上海财经大学",
+                "evidence": "上海财经大学面向每位师生提供个人每周最高1亿Token的使用额度"
+              },
+              "publication_date": {
+                "value": "2026-11-26",
+                "evidence": "上游新闻 2026-11-26 13:57 发布于 重庆"
+              },
+              "target_group": {
+                "value": "每位师生",
+                "evidence": "上海财经大学面向每位师生提供个人每周最高1亿Token的使用额度"
+              },
+              "support_method": {
+                "value": "免费提供Token使用额度",
+                "evidence": "上海财经大学 向每位师生免费提供Token使用额度"
+              },
+              "token_quota": {
+                "value": "1亿Token",
+                "evidence": "上海财经大学面向每位师生提供个人每周最高1亿Token的使用额度"
+              },
+              "quota_period": {
+                "value": "每周",
+                "evidence": "上海财经大学面向每位师生提供个人每周最高1亿Token的使用额度"
+              }
+            },
+            "status": "待人工复核"
+          }
+        }
+      ]
+    },
+    "29ee087938ef1f33a9da26ed": {
+      "source_url": "https://govmoney.ca/blog/ai-compute-access-fund-guide",
+      "source_id": "global-discovery",
+      "category": "world-government",
+      "institution": "govmoney.ca",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-02T14:47:19+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "AI Compute Access Fund 2026: Up to 80% of AI Compute Costs, Statement of Interest by December 17",
+          "publication_date": "2026-11-27",
+          "format": "HTML",
+          "keywords": [
+            "AI compute",
+            "AI tools",
+            "pilot",
+            "access"
+          ],
+          "excerpt": "ome · Blog · AI Funding AI Funding AI Compute Access Fund 2026: Up to 80% of AI Compute Costs, Statement ",
+          "attachments": [],
+          "field_signals": {
+            "支持对象": [
+              "eligibility and fit",
+              "eligibility in the Grant Finder "
+            ]
+          },
+          "content_sha256": "b5e66108b2594748222502bfb2de7763f902efbb257fb52b51eabfe513acfd66",
+          "fingerprint": "bbe0dd76d3f09c921ad7d9acb4c71b093204398ce9a5d1ce868847f5e559604b",
+          "observed_at": "2026-12-02T14:47:19+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-02T14:48:09+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "AI Compute Access Fund 2026",
+                "evidence": "AI Compute Access Fund 2026: Up to 80% of AI Compute Costs, Statement of Interest by December 17"
+              },
+              "institution": {
+                "value": "Innovation, Science and Economic Development Canada (ISED)",
+                "evidence": "Innovation, Science and Economic Development Canada (ISED) now covers up to 80% of eligible cloud AI compute costs"
+              },
+              "publication_date": {
+                "value": "Updated Nov 27, 2026",
+                "evidence": "AM Aisha Mensah SR&ED, Grants and Startup Funding Advisor Updated Nov 27, 2026"
+              },
+              "instrument_type": {
+                "value": "Fund",
+                "evidence": "AI Compute Access Fund 2026: Up to 80% of AI Compute Costs"
+              },
+              "target_group": {
+                "value": "Canadian-registered for-profits, not-for-profits and charities developing AI, under 500 FTE",
+                "evidence": "Who Canadian-registered for-profits, not-for-profits and charities developing AI, under 500 FTE"
+              },
+              "support_method": {
+                "value": "covers up to 80% of eligible cloud AI compute costs",
+                "evidence": "Innovation, Science and Economic Development Canada (ISED) now covers up to 80% of eligible cloud AI compute costs when you use a sovereign Canadian compute provider, or up to 50% with a Canadian-based provider"
+              },
+              "subsidy_ratio": {
+                "value": "up to 80%",
+                "evidence": "Innovation, Science and Economic Development Canada (ISED) now covers up to 80% of eligible cloud AI compute costs"
+              },
+              "budget": {
+                "value": "up to $300 million",
+                "evidence": "The fund was announced on December 5, 2024 under the Canadian Sovereign AI Compute Strategy with up to $300 million"
+              },
+              "funding_source": {
+                "value": "Canadian Sovereign AI Compute Strategy",
+                "evidence": "The fund was announced on December 5, 2024 under the Canadian Sovereign AI Compute Strategy with up to $300 million"
+              }
+            },
+            "status": "待人工复核"
+          }
+        }
+      ]
+    },
+    "be98b1f35db3d183d0ce79e1": {
+      "source_url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html",
+      "source_id": "global-discovery",
+      "category": "world-government",
+      "institution": "www.canada.ca",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-02T14:47:20+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Government of Canada boosts AI innovation from Canadian SMEs with $700 million expansion of the AI Compute Access Fund",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "AI compute",
+            "artificial intelligence",
+            "access to",
+            "access"
+          ],
+          "excerpt": "with $700 million expansion of the AI Compute Access Fund From: Innovation, Science and Economic Developm",
+          "attachments": [],
+          "field_signals": {
+            "资金额度": [
+              "funding commitments to more than $118"
+            ],
+            "支持对象": [
+              "eligibility and to apply",
+              "eligibility and updating cost-sharing levels"
+            ]
+          },
+          "content_sha256": "82e421ec25a002cf021ee2bed0e4144415f3ebab795009e28912fd593c705a74",
+          "fingerprint": "e9a4587e5a2474d180af6dfa47f5c8e02be89abf104376b6c2495ee6dfcaea8e",
+          "observed_at": "2026-12-02T14:47:20+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-02T14:48:05+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "Government of Canada boosts AI innovation from Canadian SMEs with $700 million expansion of the AI Compute Access Fund",
+                "evidence": "Government of Canada boosts AI innovation from Canadian SMEs with $700 million expansion of the AI Compute Access Fund From: Innovation, Science and Economic Development Canada"
+              },
+              "institution": {
+                "value": "Innovation, Science and Economic Development Canada",
+                "evidence": "From: Innovation, Science and Economic Development Canada News release"
+              },
+              "publication_date": {
+                "value": "November 26, 2026",
+                "evidence": "November 26, 2026 – Toronto, Ontario"
+              },
+              "instrument_type": {
+                "value": "fund",
+                "evidence": "the Government of Canada is providing support to offset the cost of the computing power they need"
+              },
+              "target_group": {
+                "value": "Canadian SMEs",
+                "evidence": "Government of Canada boosts AI innovation from Canadian SMEs"
+              },
+              "support_method": {
+                "value": "offset the cost of the computing power they need",
+                "evidence": "providing support to offset the cost of the computing power they need"
+              },
+              "budget": {
+                "value": "$700 million",
+                "evidence": "supported by a $700 million investment through Canada’s National AI Strategy"
+              },
+              "funding_source": {
+                "value": "Canada’s National AI Strategy: AI for All",
+                "evidence": "supported by a $700 million investment through Canada’s National AI Strategy: AI for All"
+              }
+            },
+            "status": "待人工复核"
+          }
+        }
+      ]
+    },
+    "5b82c0a8912a7ec8b2bf6bac": {
+      "source_url": "https://casrai.org/guides/google-research-grant",
+      "source_id": "global-discovery",
+      "category": "world-government",
+      "institution": "casrai.org",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-02T14:47:27+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Google Research Grant: Eligibility, Funding Mechanisms, and Application Rules",
+          "publication_date": "2026-11-20",
+          "format": "HTML",
+          "keywords": [
+            "AI credits"
+          ],
+          "excerpt": "in free cloud computing and Vertex AI credits to support dissertation experiments, while faculty can rece",
+          "attachments": [],
+          "field_signals": {
+            "支持对象": [
+              "Eligibility, Funding Mechanisms, and Application Rules Google research grants award un",
+              "eligibility rules, 0% overhead policies, and application steps",
+              "Eligibility requirements Eligibility for Google research grants depends on the specific"
+            ]
+          },
+          "content_sha256": "5a272aa24297daa2587b016802278bd924c458cf6f22b45617f0ab82885c01e2",
+          "fingerprint": "453dbc1cd63f21aa8a57525ee510559190614ddd9f26dd3cf46a88453fac5e61",
+          "observed_at": "2026-12-02T14:47:27+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-02T14:48:01+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "Google Research Grant: Eligibility, Funding Mechanisms, and Application Rules",
+                "evidence": "Google Research Grant: Eligibility, Funding Mechanisms, and Application Rules"
+              },
+              "institution": {
+                "value": "Google Research",
+                "evidence": "operated by Google Research, the Google.org foundation, and Google Cloud Academic Programs"
+              },
+              "publication_date": {
+                "value": "20 November 2026",
+                "evidence": "Published 20 November 2026"
+              },
+              "instrument_type": {
+                "value": "unrestricted corporate funding award",
+                "evidence": "A Google research grant is an unrestricted corporate funding award disbursed directly to accredited universities"
+              },
+              "target_group": {
+                "value": "university faculty",
+                "evidence": "Google research grants award unrestricted gifts up to $60,000 to university faculty"
+              },
+              "support_method": {
+                "value": "Google Cloud credits",
+                "evidence": "paired with computational resources through Google Cloud credits"
+              },
+              "subsidy_cap": {
+                "value": "up to $5,000 USD",
+                "evidence": "Faculty investigators can receive up to $5,000 USD in credits"
+              },
+              "budget": {
+                "value": "up to $60,000 to $100,000 USD",
+                "evidence": "these awards provide up to $60,000 to $100,000 USD in direct research support"
+              },
+              "funding_source": {
+                "value": "Google Cloud",
+                "evidence": "Google Cloud Research Credits provide computational resources"
+              }
+            },
+            "status": "待人工复核"
+          }
+        }
+      ]
     }
   },
   "search_hits": {
@@ -4095,7 +4481,7 @@
       "discovery_channel": "Tavily",
       "query": "智算券 数据券 语料券 实施",
       "category_hint": "cn-government",
-      "last_processed_at": "2026-12-01T03:05:44+08:00",
+      "last_processed_at": "2026-12-02T14:47:06+08:00",
       "processing_status": "failed"
     },
     "f46f62a037f968a3c67d0c2e": {
@@ -4134,7 +4520,7 @@
       "discovery_channel": "Tavily",
       "query": "智算券 数据券 语料券 实施",
       "category_hint": "cn-government",
-      "last_processed_at": "2026-12-01T03:05:49+08:00",
+      "last_processed_at": "2026-12-02T14:47:06+08:00",
       "processing_status": "failed"
     },
     "ba607956e0b235902d547163": {
@@ -4225,7 +4611,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 师生 免费 大模型 API Token 额度",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-01T03:05:57+08:00",
+      "last_processed_at": "2026-12-02T14:47:06+08:00",
       "processing_status": "failed"
     },
     "5c0c87c0cf11e2b9ee031f77": {
@@ -4238,7 +4624,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 师生 免费 大模型 API Token 额度",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-01T03:05:57+08:00",
+      "last_processed_at": "2026-12-02T14:47:06+08:00",
       "processing_status": "failed"
     },
     "0f4fdd250cd64c97553d6e36": {
@@ -4290,7 +4676,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 师生 免费 大模型 API Token 额度",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-01T03:06:00+08:00",
+      "last_processed_at": "2026-12-02T14:47:06+08:00",
       "processing_status": "failed"
     },
     "e00496f94527b4cec6ba2ade": {
@@ -4316,7 +4702,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 师生 免费 大模型 API Token 额度",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-01T03:06:05+08:00",
+      "last_processed_at": "2026-12-02T14:47:11+08:00",
       "processing_status": "ok"
     },
     "0f87c5a31872a84f7e62e561": {
@@ -4342,7 +4728,7 @@
       "discovery_channel": "Tavily",
       "query": "大学 信息化 大模型 每周 词元 配额",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-01T03:06:07+08:00",
+      "last_processed_at": "2026-12-02T14:47:12+08:00",
       "processing_status": "partial"
     },
     "654977924d9226bd0316356e": {
@@ -4497,7 +4883,9 @@
       "first_seen_at": "2026-11-30T11:16:07+08:00",
       "discovery_channel": "Tavily",
       "query": "高校 免费 算力账户 模型服务 师生",
-      "category_hint": "cn-university"
+      "category_hint": "cn-university",
+      "last_processed_at": "2026-12-02T14:47:14+08:00",
+      "processing_status": "ok"
     },
     "842cd7ff216f8fd84ff4c4ab": {
       "url": "https://mt.sohu.com/a/1103278766_203914",
@@ -4508,7 +4896,9 @@
       "first_seen_at": "2026-11-30T11:16:07+08:00",
       "discovery_channel": "Tavily",
       "query": "高校 免费 算力账户 模型服务 师生",
-      "category_hint": "cn-university"
+      "category_hint": "cn-university",
+      "last_processed_at": "2026-12-02T14:47:14+08:00",
+      "processing_status": "failed"
     },
     "de395cbd7e391efa8813375e": {
       "url": "https://m.36kr.com/p/4053607272387457",
@@ -4519,7 +4909,9 @@
       "first_seen_at": "2026-11-30T11:16:07+08:00",
       "discovery_channel": "Tavily",
       "query": "高校 免费 算力账户 模型服务 师生",
-      "category_hint": "cn-university"
+      "category_hint": "cn-university",
+      "last_processed_at": "2026-12-02T14:47:15+08:00",
+      "processing_status": "failed"
     },
     "5cb19daefd0c55dae0a8add8": {
       "url": "https://www.foundationlist.org/new-york-empire-ai-research-fellowships-70-million",
@@ -4530,7 +4922,9 @@
       "first_seen_at": "2026-11-30T11:16:08+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits public research grant",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-02T14:47:17+08:00",
+      "processing_status": "ok"
     },
     "29ee087938ef1f33a9da26ed": {
       "url": "https://govmoney.ca/blog/ai-compute-access-fund-guide",
@@ -4541,7 +4935,9 @@
       "first_seen_at": "2026-11-30T11:16:08+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits public research grant",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-02T14:47:19+08:00",
+      "processing_status": "ok"
     },
     "be98b1f35db3d183d0ce79e1": {
       "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html",
@@ -4552,7 +4948,9 @@
       "first_seen_at": "2026-11-30T11:16:08+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits public research grant",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-02T14:47:20+08:00",
+      "processing_status": "ok"
     },
     "d6355f53dc5e30486d9ca2bd": {
       "url": "https://grantedai.com/grants/community-is-everything-fund-mission-fed-credit-union-87e5cb17",
@@ -4563,7 +4961,9 @@
       "first_seen_at": "2026-11-30T11:16:08+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits public research grant",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-02T14:47:21+08:00",
+      "processing_status": "ok"
     },
     "65dfd0f81c9be6ffedb53e8a": {
       "url": "https://www.suny.edu/suny-news/press-releases/11-26/11-19-26-2/empire-ai.html",
@@ -4575,7 +4975,7 @@
       "discovery_channel": "Tavily",
       "query": "government AI compute credits public research grant",
       "category_hint": "world-government",
-      "last_processed_at": "2026-11-30T13:40:08+08:00",
+      "last_processed_at": "2026-12-02T14:47:21+08:00",
       "processing_status": "failed"
     },
     "26f2d38065196113f002d45d": {
@@ -4598,7 +4998,9 @@
       "first_seen_at": "2026-11-30T11:16:08+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits public research grant",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-02T14:47:26+08:00",
+      "processing_status": "failed"
     },
     "5b82c0a8912a7ec8b2bf6bac": {
       "url": "https://casrai.org/guides/google-research-grant",
@@ -4609,7 +5011,9 @@
       "first_seen_at": "2026-11-30T11:16:08+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits public research grant",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-02T14:47:27+08:00",
+      "processing_status": "ok"
     },
     "d6200a5755701a65371e7528": {
       "url": "https://dealroom.co/news/176855-procogia-lands-c-1-35m-federal-grant-to-scale-enterprise-ai-agents",
@@ -4620,7 +5024,9 @@
       "first_seen_at": "2026-11-30T11:16:08+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits public research grant",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-02T14:47:31+08:00",
+      "processing_status": "ok"
     },
     "f31809822719031d78031d17": {
       "url": "https://www.facebook.com/104FMWIKY/posts/85-million-grant-will-fund-artificial-intelligence-training/1631130692363343",
@@ -4631,7 +5037,9 @@
       "first_seen_at": "2026-11-30T11:16:08+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits public research grant",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-02T14:47:31+08:00",
+      "processing_status": "failed"
     },
     "bcbb5ac30ef5f04682a6fca8": {
       "url": "https://newmarketpitch.com/blogs/news/ai-infrastructure-top-startups-valuation",
@@ -4642,7 +5050,9 @@
       "first_seen_at": "2026-11-30T11:16:08+08:00",
       "discovery_channel": "Tavily",
       "query": "public AI infrastructure compute funding startups research",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-02T14:47:33+08:00",
+      "processing_status": "ok"
     },
     "76b05ab847aa7401d989a971": {
       "url": "https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy",
@@ -6024,6 +6434,149 @@
       "publisher_country": null,
       "language": null,
       "first_seen_at": "2026-12-02T00:01:54+08:00"
+    },
+    "37ac300fff55b4bb77a2466b": {
+      "url": "https://m.sohu.com/a/1108503191_121106832",
+      "title": "321，上TOKEN！常州市首批一千万“词元券（算力券）”来了_搜狐网",
+      "publisher_domain": "m.sohu.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-02T14:47:01+08:00",
+      "discovery_channel": "Tavily",
+      "query": "算力券 模型券 词元券 政策 申报",
+      "category_hint": "cn-government"
+    },
+    "a0b45c0d204bfc4b2d245dd8": {
+      "url": "https://www.deo.org.cn/article/hybg_gfbg/detail3799.html",
+      "title": "地方动态 | 湖北省数据局关于印发《关于促进词元经济发展的若干措施》的通知",
+      "publisher_domain": "www.deo.org.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-02T14:47:01+08:00",
+      "discovery_channel": "Tavily",
+      "query": "算力券 模型券 词元券 政策 申报",
+      "category_hint": "cn-government"
+    },
+    "963a23dc7c991f1233afca0a": {
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bj3ph.html",
+      "title": "多地竞速发展词元经济|数字规划",
+      "publisher_domain": "k.sina.com.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-02T14:47:01+08:00",
+      "discovery_channel": "Tavily",
+      "query": "算力券 模型券 词元券 政策 申报",
+      "category_hint": "cn-government"
+    },
+    "140ae936b4b8abf6454db619": {
+      "url": "https://mt.sohu.com/a/1103319004_120109837",
+      "title": "促进平台经济创新规范发展，江苏出台33条措施_人工智能_企业_建设",
+      "publisher_domain": "mt.sohu.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-02T14:47:01+08:00",
+      "discovery_channel": "Tavily",
+      "query": "算力券 模型券 词元券 政策 申报",
+      "category_hint": "cn-government"
+    },
+    "bd8a63a5624e0d0b92e7a61c": {
+      "url": "https://www.sohu.com/a/1107384549_121347613?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "title": "多所高校向师生提供免费词元：额度有高低，路径各不同_服务_科研_模型",
+      "publisher_domain": "www.sohu.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-02T14:47:02+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 师生 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "8a113bfdc08d11b8bea8228c": {
+      "url": "https://cloud.baidu.com/article/9683154",
+      "title": "高校免费发Token：学生如何用好大模型API",
+      "publisher_domain": "cloud.baidu.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-02T14:47:02+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 师生 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "c24c1293b6cf4a7533813ff2": {
+      "url": "https://www.gamersky.com/news/202611/2251508.shtml",
+      "title": "各大名校开始给学生发Token了！每人每周最高1亿 _ 游民星空 GamerSky.com",
+      "publisher_domain": "www.gamersky.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-02T14:47:02+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 师生 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "ed2903910203ea8f71d4640c": {
+      "url": "https://kuku.baidu.com/landing/tscp_doc/7f2d5a30955745e8528b73fceeb01f75",
+      "title": "大学发了多少token？2026高校AI额度发放标准与查询方式汇总",
+      "publisher_domain": "kuku.baidu.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-02T14:47:02+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 师生 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "f45bec411f947b155127487d": {
+      "url": "https://www.facebook.com/PresidencyZA/posts/expanding-access-to-ai-computing-venture-capital-and-mentorship-could-unlock-new/1624732359683794",
+      "title": "The Presidency of the Republic of South Africa on Facebook: \"Expanding access to AI computing, venture capital and mentorship could unlock new opportunities for …\"",
+      "publisher_domain": "www.facebook.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-02T14:47:04+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits public research grant",
+      "category_hint": "world-government"
+    },
+    "1a817fbcff9d13f8ca313ad6": {
+      "url": "https://about.bnef.com/insights/data-centers/financing-compute-the-1-8-trillion-bet-on-ai-data-centers",
+      "title": "Financing Compute: The $1.8 Trillion Bet on AI Data Centers | BloombergNEF",
+      "publisher_domain": "about.bnef.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-02T14:47:04+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits public research grant",
+      "category_hint": "world-government"
+    },
+    "99c411850b36df62a0ada802": {
+      "url": "https://its.hku.hk/news/new-ai-models-and-hku-genai-staff-top-up-pack-now-available",
+      "title": "New AI Models and HKU GenAI Staff Top-up Pack Now Available » Information Technology Services",
+      "publisher_domain": "its.hku.hk",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-02T14:47:05+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university free AI model access faculty students API credits",
+      "category_hint": "world-university"
+    },
+    "25022491c3e291af5b7b6446": {
+      "url": "https://www.it.tamu.edu/ai/tools/developer-ai.html",
+      "title": "Developer AI | Technology Services",
+      "publisher_domain": "www.it.tamu.edu",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-02T14:47:05+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university free AI model access faculty students API credits",
+      "category_hint": "world-university"
+    },
+    "b8625b00c4c14c95abdb2bce": {
+      "url": "https://eulist.university/2026/11/06/eulist-codex-community-build-at-tu-wien-a-hands-on-day-of-building-with-ai",
+      "title": "EULiST – EULiST Codex Community Build at TU Wien: a hands-on day of building with AI",
+      "publisher_domain": "eulist.university",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-02T14:47:05+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university free AI model access faculty students API credits",
+      "category_hint": "world-university"
     }
   },
   "source_candidates": {}
