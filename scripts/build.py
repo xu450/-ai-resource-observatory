@@ -35,11 +35,13 @@ def package(output, report_path, run_url, previous_site=None):
     report = read(report_path) if report_path and report_path.is_file() else None
     if previous_site and previous_site.is_file():
         try:
-            previous_report = read(previous_site).get("report") or {}
+            previous = read(previous_site)
+            previous_report = previous.get("report") or {}
         except (ValueError, OSError, AttributeError):
             previous_report = {}
-        if report is None:
-            report = previous_report or None
+        if report is None and previous_report:
+            report = previous_report
+            run_url = previous.get("run_url") or run_url
         elif report["status"] in {"all_failed", "validation_failed"}:
             report["last_success_at"] = (previous_report.get("finished_at")
                                          if previous_report.get("status") in {"ok", "partial"}

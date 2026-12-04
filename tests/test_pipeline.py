@@ -227,6 +227,11 @@ class DataTests(unittest.TestCase):
         self.assertIn("免费额度", body)
         self.assertGreater(len(body), 200)
 
+    def test_ai_error_diagnostics_only_log_known_reasons(self):
+        truncated = ValueError("模型回答未完整结束 (length)")
+        self.assertEqual(enrich.safe_error(truncated), str(truncated))
+        self.assertEqual(enrich.safe_error(ValueError("provider response")), "ValueError")
+
     def test_backup_uses_last_effective_crawl_even_without_new_records(self):
         previous = "2026-12-04T08:15:00+08:00"
         self.assertFalse(due("2026-12-04T11:45:00+08:00", previous))

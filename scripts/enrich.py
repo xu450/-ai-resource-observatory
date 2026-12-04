@@ -70,6 +70,16 @@ def parse_result(body, content):
     return result["relevant"], accepted
 
 
+def safe_error(exc):
+    reason = str(exc)
+    if reason in {"模型输出结构错误", "未找到有原文依据的字段"} or re.fullmatch(
+        r"(?:(?:DeepSeek|Gemini) HTTP \d{3}|模型回答未完整结束 \((?:length|content_filter|tool_calls|unknown)\))",
+        reason,
+    ):
+        return reason
+    return type(exc).__name__
+
+
 def extract_chat(body, base, model, key, provider, extra):
     response = requests.post(
         base + "/chat/completions",
@@ -87,8 +97,10 @@ def extract_chat(body, base, model, key, provider, extra):
     tokens = usage.get("total_tokens")
     print("API 用量", provider, tokens if isinstance(tokens, int) else "未返回")
     choice = data["choices"][0]
-    if choice.get("finish_reason") != "stop":
-        raise ValueError("模型回答未完整结束")
+    finish = choice.get("finish_reason")
+    if finish != "stop":
+        reason = finish if finish in ("length", "content_filter", "tool_calls") else "unknown"
+        raise ValueError(f"模型回答未完整结束 ({reason})")
     relevant, accepted = parse_result(body, choice["message"]["content"])
     return relevant, accepted, usage
 
@@ -154,8 +166,7 @@ def main():
                     if alternative[0] and (primary_error or quality(alternative[:2]) > quality((relevant, fields))):
                         return (*alternative, f"Gemini:{gemini[1]}")
                 except (ValueError, requests.RequestException, KeyError, IndexError, TypeError) as exc:
-                    reason = str(exc) if re.fullmatch(r"Gemini HTTP \d{3}", str(exc)) else type(exc).__name__
-                    print("Gemini 兜底未采用", reason)
+                    print("Gemini 兜底未采用", safe_error(exc))
             if primary_error:
                 raise primary_error
             return relevant, fields, usage, used
@@ -196,9 +207,7 @@ def main():
                 print("AI 分析已保存", host, "相关", relevant, "依据字段", len(fields),
                       "tokens", usage.get("total_tokens") or usage.get("totalTokenCount") or "未返回")
             except (CrawlError, ValueError, OSError, requests.RequestException, KeyError, IndexError, TypeError) as exc:
-                known = {"模型回答未完整结束", "模型输出结构错误", "未找到有原文依据的字段"}
-                reason = str(exc) if str(exc) in known or re.fullmatch(r"DeepSeek HTTP \d{3}", str(exc)) else type(exc).__name__
-                print("AI 分析未保存", host, reason)
+                print("AI 分析未保存", host, safe_error(exc))
                 if isinstance(exc, requests.RequestException):
                     break
         if state != previous:
