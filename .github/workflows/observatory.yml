@@ -13,6 +13,7 @@ on:
       - '.github/workflows/observatory.yml'
   schedule:
     - cron: '15 0,6,12,18 * * *'
+    - cron: '45 3,9,15,21 * * *'
   workflow_dispatch:
     inputs:
       crawl:
@@ -35,7 +36,9 @@ jobs:
   build:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
+    outputs:
+      publish: ${{ steps.due.outputs.publish }}
     permissions:
       contents: write
       pages: read
@@ -55,25 +58,39 @@ jobs:
         run: |
           python scripts/validate.py
           python -m unittest discover -s tests -v
+      - name: 判断是否到达抓取间隔
+        id: due
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          due=true
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            due=$(python scripts/monitor_status.py due)
+          fi
+          echo "due=$due" >> "$GITHUB_OUTPUT"
+          echo "publish=$due" >> "$GITHUB_OUTPUT"
       - name: 联网抓取和记录结果
         id: crawl
-        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl)
+        if: steps.due.outputs.due == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl))
         env:
           OBSERVATORY_BACKFILL: ${{ inputs.backfill }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
         run: python scripts/crawl.py --allow-unavailable
       - name: AI 提取公开资料字段
-        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl)
+        if: steps.due.outputs.due == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl))
         env:
           MICU_API_KEY: ${{ secrets.MICU_API_KEY }}
           MICU_BASE_URL: ${{ vars.MICU_BASE_URL }}
           MICU_MODEL: ${{ vars.MICU_MODEL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_BASE_URL: ${{ vars.GEMINI_BASE_URL }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: python scripts/enrich.py
       - name: 自动收录有依据的官方资料
-        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl)
+        if: steps.due.outputs.due == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl))
         run: python scripts/auto_publish.py
       - name: 保存抓取报告
-        if: always() && steps.crawl.outcome != 'skipped'
+        if: always() && steps.crawl.outcome != 'skipped' && steps.crawl.outcome != ''
         uses: actions/upload-artifact@v4
         with:
           name: crawl-report
@@ -82,16 +99,25 @@ jobs:
           if-no-files-found: ignore
           retention-days: 30
       - name: 持久化数据库
+        if: steps.crawl.outcome == 'success'
         run: |
           python scripts/validate.py
-          if ! git diff --quiet -- data/pending.json data/policies.json data/practices.json; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -- data/pending.json data/policies.json data/practices.json
+          python scripts/monitor_status.py record
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/pending.json data/policies.json data/practices.json
+          if [ -f data/monitor-status.json ]; then git add -- data/monitor-status.json; fi
+          if ! git diff --cached --quiet; then
             git commit -m "更新公开政策监测数据"
+            if ! git pull --rebase origin main; then
+              git rebase --abort
+              exit 1
+            fi
+            python scripts/validate.py
             git push origin HEAD:main
           fi
       - name: 构建网站及下载文件
+        if: steps.due.outputs.publish == 'true'
         env:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
@@ -100,13 +126,16 @@ jobs:
             --output .local/previous-site.json || true
           python scripts/build.py --run-url "$RUN_URL" --previous-site .local/previous-site.json
       - name: 配置 Pages
+        if: steps.due.outputs.publish == 'true'
         uses: actions/configure-pages@v5
       - name: 上传 Pages 产物
+        if: steps.due.outputs.publish == 'true'
         uses: actions/upload-pages-artifact@v4
         with:
           path: dist
   deploy:
     needs: build
+    if: needs.build.outputs.publish == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

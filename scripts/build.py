@@ -11,6 +11,7 @@ from openpyxl import Workbook
 
 from db import CATEGORIES, DATA, LOCAL, ROOT, fields, normalize_url, now, read, records, safe_csv_cell, write
 from validate import validate
+from monitor_status import STATUS
 
 
 def package(output, report_path, run_url, previous_site=None):
@@ -59,6 +60,11 @@ def package(output, report_path, run_url, previous_site=None):
             "sources": sources, "coverage": coverage, "report": report,
             "search_hits": list(monitoring.get("search_hits", {}).values()), "run_url": run_url, "built_at": now(),
             "last_database_update": last_update,
+        })
+        monitor = read(STATUS) if STATUS.is_file() else {}
+        write(stage / "status.json", {
+            "last_database_update": last_update,
+            "last_successful_check": monitor.get("last_finished_at"),
         })
         write(downloads / "records.json", rows)
         write(downloads / "coverage.json", coverage)

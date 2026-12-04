@@ -226,7 +226,7 @@ function updates() {
     <section class="panel"><h2>政策更新与执行文件</h2>${recordList(recent.filter(isUpdate).slice(0, 10))}</section>
     <section class="panel"><h2>最近收录</h2>${recordList(added.filter(row => !historical.includes(row)).slice(0, 10), true)}</section>
     <section class="panel"><h2>历史资料补录</h2>${recordList(historical.slice(0, 10), true)}</section>
-    <section class="panel full"><h2>更新信息</h2><p>数据库最近更新：${safe(formatTime(db.last_database_update))}；计划每天北京时间 02:15、08:15、14:15、20:15 更新。</p>
+    <section class="panel full"><h2>更新信息</h2><p>数据库最近更新：${safe(formatTime(db.last_database_update))}；计划每6小时更新，GitHub Actions定时任务可能延迟，系统设置备用触发以减少遗漏。</p>
     <p><a href="https://github.com/xu450/-ai-resource-observatory/actions/workflows/observatory.yml">查看或手动运行更新</a></p></section></div>`;
 }
 

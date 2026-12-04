@@ -15,6 +15,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import crawl
 import enrich
 import review
+import auto_publish
+from monitor_status import due, effective
 from build import package
 from db import DATA, ROOT, digest, normalize_url, read, records, safe_csv_cell, write
 from import_seed import import_seed
@@ -194,6 +196,105 @@ class DataTests(unittest.TestCase):
         self.assertTrue(relevant)
         self.assertEqual(set(fields), {"token_quota"})
         self.assertEqual(usage["total_tokens"], 50)
+
+    def test_article_uses_readable_fallback_and_metadata(self):
+        class Fixture:
+            def get(self, url, allowed_hosts):
+                page = ('<html><head><title>服务说明</title></head><body>'
+                        '<div>简</div><p>短</p></body></html>')
+                return url, "text/html", page.encode()
+
+        class Readability:
+            @staticmethod
+            def extract(raw, **options):
+                assert options["include_tables"] is True
+                assert options["favor_recall"] is True
+                return "校级算力服务向师生提供免费额度。 " * 12
+
+            @staticmethod
+            def load_html(raw):
+                return raw
+
+            @staticmethod
+            def extract_metadata(text, **options):
+                return type("Metadata", (), {"date": "2026-11-17"})()
+
+        with patch.object(crawl, "trafilatura", Readability):
+            resolved, title, published, body, _, _ = crawl.article(
+                Fixture(), "https://example.edu/service", {"example.edu"}, "备用标题")
+        self.assertEqual(title, "服务说明")
+        self.assertEqual(published, "2026-11-17")
+        self.assertIn("免费额度", body)
+        self.assertGreater(len(body), 200)
+
+    def test_backup_uses_last_effective_crawl_even_without_new_records(self):
+        previous = "2026-12-04T08:15:00+08:00"
+        self.assertFalse(due("2026-12-04T11:45:00+08:00", previous))
+        self.assertTrue(due("2026-12-04T14:15:00+08:00", previous))
+        report = {"status": "partial", "new_candidates": 0,
+                  "sources": [{"status": "ok"}], "history": []}
+        self.assertTrue(effective(report))
+        report["sources"][0]["status"] = "failed"
+        self.assertFalse(effective(report))
+
+    def test_global_discovery_requires_independent_identity_and_context(self):
+        evidence = "Example State University provides a free token quota to every student."
+        item = {
+            "source_url": "https://www.example.edu/ai-access",
+            "source_id": "global-discovery",
+            "category": "world-university",
+            "country": "美国",
+            "related_record_ids": [],
+            "first_seen_at": "2026-12-04T08:00:00+08:00",
+            "versions": [{
+                "publication_date": "2026-11-20",
+                "ai_analysis": {"relevant": True, "fields": {
+                    "title": {"value": "Free token quota for students",
+                              "evidence": "Free token quota for students"},
+                    "institution": {"value": "Example State University",
+                                    "evidence": "Example State University"},
+                    "target_group": {"value": "student", "evidence": "every student"},
+                    "support_method": {"value": "free token quota",
+                                       "evidence": "free token quota"},
+                    "instrument_type": {"value": "token quota",
+                                        "evidence": "token quota"},
+                }},
+            }],
+        }
+        self.assertIsNone(auto_publish.build_record(item, {}, []))
+        verified = {"institution": "Example State University", "country": "美国",
+                    "category": "world-university", "source_type": "官方原文",
+                    "verification_status": auto_publish.VERIFIED,
+                    "title": "Prior verified service", "reference_urls": [],
+                    "source_url": "https://www.example.edu/old"}
+        row = auto_publish.build_record(item, {}, [verified])
+        self.assertEqual(row["verification_status"], "自动提取")
+        self.assertEqual(row["category"], "world-university")
+        self.assertEqual(row["country"], "美国")
+        self.assertEqual(row["evidence_excerpt"], "free token quota")
+        mismatch = copy.deepcopy(item)
+        mismatch["category"] = "cn-government"
+        self.assertIsNone(auto_publish.build_record(mismatch, {}, records()))
+
+    def test_gemini_extraction_requires_verbatim_evidence(self):
+        body = "学校每周向师生免费提供100万Token。"
+
+        class Response:
+            status_code = 200
+            def json(self):
+                return {"choices": [{"finish_reason": "stop", "message": {"content": json.dumps({
+                    "relevant": True, "fields": {
+                        "token_quota": {"value": "100万", "evidence": "每周向师生免费提供100万Token"},
+                        "budget": {"value": "500万元", "evidence": "财政预算500万元"},
+                    }})}}], "usage": {"total_tokens": 42}}
+
+        with patch("enrich.requests.post", return_value=Response()) as post:
+            relevant, fields, usage = enrich.extract_gemini(body, "https://api.oairoute.com/v1", "gemini-2.5-flash", "test-key")
+        self.assertTrue(relevant)
+        self.assertEqual(set(fields), {"token_quota"})
+        self.assertEqual(usage["total_tokens"], 42)
+        self.assertTrue(post.call_args.args[0].startswith(
+            "https://api.oairoute.com/v1/chat/completions"))
 
     def test_manual_revision_retains_first_seen_and_backup(self):
         with tempfile.TemporaryDirectory() as directory:

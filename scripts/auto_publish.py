@@ -3,7 +3,7 @@ import re
 from difflib import SequenceMatcher
 from urllib.parse import urlsplit
 
-from db import DATA, ROOT, digest, normalize_url, now, ordered_record, read, records, update_lock, write
+from db import DATA, ROOT, digest, normalize_url, now, ordered_record, read, records, update_lock, write, VERIFIED
 from validate import validate
 
 
@@ -27,7 +27,21 @@ def build_record(item, sources, existing):
     if item['source_id'] == 'global-discovery':
         source = next((row for row in sources.values() if host in row['hosts']
                        and row['category'] == item['category']), None)
-    if not source or host not in source['hosts']:
+        if not source:
+            verified = {
+                (row['institution'], row['country'], row.get('province'))
+                for row in existing
+                if row['category'] == item['category'] and row['source_url']
+                and row['source_type'] == '官方原文' and row['institution']
+                and row['verification_status'] == VERIFIED
+                and urlsplit(row['source_url']).hostname == host
+            }
+            if len(verified) != 1:
+                return None
+            institution, country, province = next(iter(verified))
+            source = {'institution': institution, 'country': country,
+                      'province': province, 'hosts': [host]}
+    if not source or host not in source['hosts'] or source.get('category', item['category']) != item['category']:
         return None
     version = item['versions'][-1]
     analysis = version.get('ai_analysis') or {}
@@ -41,11 +55,15 @@ def build_record(item, sources, existing):
     instrument = literal(fields, 'instrument_type')
     if not all((title, institution, target, method, instrument)):
         return None
-    if source['institution'] == host:
+    registered = compact(source['institution'])
+    claimed = compact(institution)
+    if not registered or not claimed or not (claimed == registered or (len(claimed) >= 4 and claimed in registered)):
         return None
-    if compact(institution) not in compact(source['institution']) and compact(source['institution']) not in compact(institution):
-        return None
-    if not re.search(r'算力|智算|模型|词元|token|\bai\b|artificial intelligence|compute|credit', instrument + ' ' + method, re.I):
+    resource = r'算力|智算|模型|词元|tokens?\b|\bai\b|artificial intelligence|compute|credits?'
+    provision = (r'提供|开放|支持|发放|补贴|资助|免[费收]|配额|获得|赠送|可申领|可申请|'
+                 r'provid(?:e|es|ing)|offer|grant|access|free|fund|subsid|allocat|eligible|available')
+    method_evidence = fields['support_method']['evidence']
+    if not re.search(resource, instrument + ' ' + method_evidence, re.I) or not re.search(provision, method_evidence, re.I):
         return None
     url = normalize_url(item['source_url'])
     for row in existing:
@@ -65,9 +83,21 @@ def build_record(item, sources, existing):
               'evidence_excerpt': fields['support_method']['evidence'], 'source_url': url,
               'source_type': '官方原文', 'verification_status': '自动提取',
               'first_seen_at': item['first_seen_at'][:10], 'last_checked_at': stamp}
-    # Amounts and dates are not inferred or normalized by the model.
-    for field in ('subsidy_ratio', 'subsidy_cap', 'budget', 'token_quota', 'quota_period', 'funding_source'):
-        values[field] = literal(fields, field)
+    # Amounts must retain their own units and an explicit context in the supporting sentence.
+    money = r'(?:[￥¥$€£]\s*\d|\d[\d,.]*\s*(?:万|亿)?元|\d[\d,.]*\s*(?:USD|EUR|GBP|CNY|dollars?|euros?)\b)'
+    checks = {
+        'subsidy_ratio': (r'\d[\d., ]*[%％]', r'补贴|资助|报销|subsid|reimburse|eligible costs'),
+        'subsidy_cap': (money, r'上限|最高|不超过|up to|cap|maximum'),
+        'budget': (money, r'预算|资金总额|总预算|budget|total funding'),
+        'token_quota': (r'\d[\d,. ]*\s*(?:万|亿|million|billion)?\s*(?:tokens?\b|词元)', r'额度|配额|每|免费|quota|limit|per |free'),
+        'quota_period': (r'每(?:日|天|周|月|季|年)|per (?:day|week|month|quarter|year)|(?:daily|weekly|monthly|annual)', r'额度|配额|词元|token|quota|credit'),
+        'funding_source': (r'.', r'经费来源|预算来源|由.{1,35}(?:出资|资助)|funded by|funding from'),
+    }
+    for field, (unit, context) in checks.items():
+        value = literal(fields, field)
+        evidence = fields.get(field, {}).get('evidence', '')
+        if value and re.search(unit, value, re.I) and re.search(context, evidence, re.I):
+            values[field] = value
     return ordered_record(values)
 
 

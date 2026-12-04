@@ -21,6 +21,7 @@
 !/data/policies.json
 !/data/practices.json
 !/data/pending.json
+!/data/monitor-status.json
 !/data/dictionary.csv
 !/data/coverage.json
 /sources/*

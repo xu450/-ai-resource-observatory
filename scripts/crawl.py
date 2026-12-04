@@ -18,6 +18,11 @@ import requests
 from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
+try:  # Optional fallback; the site still works when the extra is not installed.
+    import trafilatura
+except ImportError:  # pragma: no cover - deployment installs requirements.txt
+    trafilatura = None
+
 from db import DATA, LOCAL, ROOT, clip, digest, normalize_url, now, read, records, update_lock, write
 from discovery import GDELT, HN, checked_url, official_class, require_public_host, rotated, search, search_hn
 from tavily_search import search as tavily_search
@@ -50,7 +55,7 @@ class Fetcher:
                 time.sleep(pause)
             self.last_request[host] = time.monotonic()
             try:
-                timeout = (6, 18) if host == "api.gdeltproject.org" else TIMEOUT
+                timeout = (6, 18) if host == "api.gdeltproject.org" else (8, 27) if attempt else TIMEOUT
                 response = self.session.get(url, timeout=timeout, allow_redirects=False, stream=True)
                 if response.status_code not in {500, 502, 503, 504} or attempt:
                     return response
@@ -189,6 +194,30 @@ def feed_links(raw, base, kind):
         yield urljoin(base, href), title or "", timestamp
 
 
+def trafilatura_body(raw, url):
+    """Best-effort readable text for pages whose main container is not marked up."""
+    if trafilatura is None:
+        return ""
+    try:
+        text = trafilatura.extract(raw, url=url, include_tables=True, include_comments=False, favor_recall=True)
+    except Exception:
+        return ""
+    return clean(text or "")
+
+
+def trafilatura_date(raw):
+    if trafilatura is None:
+        return None
+    try:
+        metadata = trafilatura.extract_metadata(
+            trafilatura.load_html(raw), date_config={"original_date": True, "extensive_search": False},
+            extensive=False,
+        )
+    except Exception:
+        return None
+    return parse_date(getattr(metadata, "date", None))
+
+
 def article(fetcher, url, hosts, fallback, listing_date=None):
     resolved, kind, raw = fetcher.get(url, hosts)
     if "pdf" in kind.casefold() or raw.startswith(b"%PDF-"):
@@ -206,6 +235,10 @@ def article(fetcher, url, hosts, fallback, listing_date=None):
     title = clean(title.get_text(" ", strip=True)) if title else fallback
     area = soup.select_one("#zoom, #UCAP-CONTENT, .TRS_Editor, .article-content, article, main") or soup.body or soup
     body = clean(area.get_text(" ", strip=True))
+    if len(body) < 200:
+        readable = trafilatura_body(raw, resolved)
+        if len(readable) > len(body):
+            body = readable
     if len(body) < 50:
         raise CrawlError("正文过短，可能需要人工检查动态页面")
     published = soup.select_one('meta[property="article:published_time"], meta[name="publishdate" i], meta[name="pubdate" i], time[datetime]')
@@ -213,6 +246,8 @@ def article(fetcher, url, hosts, fallback, listing_date=None):
     visible_date = re.search(r"(?:发布日期|发布时间|发表时间|时间)\s*[:：]?\s*(20\d{2}[-/.年]\d{1,2}[-/.月]\d{1,2})", body[:1100])
     if visible_date and not stamp:
         stamp = visible_date[1]
+    if not stamp and not listing_date:
+        stamp = trafilatura_date(raw)
     attachments = [(u, t) for u, t, _ in html_links(area, resolved)
                    if urlsplit(u).path.lower().endswith(".pdf")][:2]
     return resolved, title, parse_date(stamp or listing_date), body, attachments, "HTML"
@@ -239,6 +274,10 @@ def collect_source(source, fetcher, rules, formal, result, max_articles):
         if not links:
             raise CrawlError("栏目可访问，但没有解析到条目")
 
+    body_first = kind == "feed" and source.get("prefilter") == "body"
+    if body_first:
+        links.sort(key=lambda link: parse_date(link[2]) or "", reverse=True)
+        max_articles = min(max_articles, 5)
     inspected, fetched, changes, errors = 0, 0, 0, []
     before = len(result)
     seen = set()
@@ -255,7 +294,7 @@ def collect_source(source, fetcher, rules, formal, result, max_articles):
         seen.add(url)
         if kind == "sitemap" and (not parse_date(stamp) or parse_date(stamp) < cutoff):
             continue
-        if kind not in {"sitemap", "document"} and not keyword_matches(label, "", rules) and not (
+        if not body_first and kind not in {"sitemap", "document"} and not keyword_matches(label, "", rules) and not (
             len(label) >= 8 and any(term.casefold() in label.casefold() for term in rules["resource"])
         ):
             continue

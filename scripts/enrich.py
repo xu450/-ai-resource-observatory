@@ -37,27 +37,18 @@ def config():
     return base, model, key
 
 
-def extract(body, base, model, key):
-    response = requests.post(
-        base + "/chat/completions",
-        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json",
-                 "User-Agent": "AI-Resource-Accessibility-Observatory/1.0"},
-        json={"model": model, "messages": [{"role": "user", "content": PROMPT + body}],
-              "max_tokens": 1024, "temperature": 0, "thinking": {"type": "disabled"},
-              "response_format": {"type": "json_object"}},
-        timeout=(10, 90), allow_redirects=False,
-    )
-    if response.status_code != 200:
-        raise ValueError(f"模型 HTTP {response.status_code}")
-    data = response.json()
-    choice = data["choices"][0]
-    if choice.get("finish_reason") != "stop":
-        raise ValueError("模型回答未完整结束")
-    result = json.loads(choice["message"]["content"])
-    if type(result.get("relevant")) is not bool or not isinstance(result.get("fields"), dict):
-        raise ValueError("模型输出结构错误")
+def gemini_config():
+    key = os.environ.get("GEMINI_API_KEY", "")
+    model = os.environ.get("GEMINI_MODEL", "")
+    base = os.environ.get("GEMINI_BASE_URL", "").rstrip("/")
+    if base != "https://api.oairoute.com/v1" or not key or not re.fullmatch(r"gemini-[A-Za-z0-9._-]{1,73}", model):
+        return None
+    return base, model, key
+
+
+def accepted_fields(body, result):
     accepted = {}
-    for name, candidate in result["fields"].items():
+    for name, candidate in result.get("fields", {}).items():
         if name not in FIELDS or not isinstance(candidate, dict) or candidate.get("value") is None:
             continue
         evidence = candidate.get("evidence")
@@ -66,10 +57,48 @@ def extract(body, base, model, key):
             and isinstance(value, (str, int, float, list)) and not isinstance(value, bool)
             and len(json.dumps(value, ensure_ascii=False)) <= 500):
             accepted[name] = {"value": value, "evidence": evidence}
+    return accepted
+
+
+def parse_result(body, content):
+    result = json.loads(content)
+    if type(result.get("relevant")) is not bool or not isinstance(result.get("fields"), dict):
+        raise ValueError("模型输出结构错误")
+    accepted = accepted_fields(body, result)
     if result["relevant"] and not accepted:
         raise ValueError("未找到有原文依据的字段")
-    return result["relevant"], accepted, data.get("usage", {})
+    return result["relevant"], accepted
 
+
+def extract_chat(body, base, model, key, provider, extra):
+    response = requests.post(
+        base + "/chat/completions",
+        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json",
+                 "User-Agent": "AI-Resource-Accessibility-Observatory/1.0"},
+        json={"model": model, "messages": [{"role": "user", "content": PROMPT + body}],
+              "max_tokens": 1024, "temperature": 0,
+              "response_format": {"type": "json_object"}, **extra},
+        timeout=(10, 90), allow_redirects=False,
+    )
+    if response.status_code != 200:
+        raise ValueError(f"{provider} HTTP {response.status_code}")
+    data = response.json()
+    usage = data.get("usage") or {}
+    tokens = usage.get("total_tokens")
+    print("API 用量", provider, tokens if isinstance(tokens, int) else "未返回")
+    choice = data["choices"][0]
+    if choice.get("finish_reason") != "stop":
+        raise ValueError("模型回答未完整结束")
+    relevant, accepted = parse_result(body, choice["message"]["content"])
+    return relevant, accepted, usage
+
+
+def extract(body, base, model, key):
+    return extract_chat(body, base, model, key, "DeepSeek", {"thinking": {"type": "disabled"}})
+
+
+def extract_gemini(body, base, model, key):
+    return extract_chat(body, base, model, key, "Gemini", {})
 
 def main():
     try:
@@ -77,6 +106,9 @@ def main():
     except ValueError as exc:
         print(str(exc))
         return
+    gemini = gemini_config()
+    if gemini is None:
+        print("Gemini 配置不可用，继续使用 DeepSeek")
     with update_lock():
         validate()
         previous = read(DATA / "pending.json")
@@ -93,10 +125,41 @@ def main():
                                   bool(item["versions"][-1].get("field_signals")),
                                   item["versions"][-1].get("publication_date") or item["first_seen_at"][:10],
                               ), reverse=True)
-        deadline = time.monotonic() + 420
+        deadline = time.monotonic() + 480
         cached = {v["content_sha256"]: v["ai_analysis"] for item in observations for v in item["versions"]
                   if v.get("ai_analysis")}
         attempted = 0
+        gemini_attempts = 0
+        core = {"institution", "target_group", "support_method", "instrument_type"}
+
+        def quality(result):
+            relevant, fields = result
+            return int(relevant), len(core & fields.keys()), len(fields)
+
+        def analyse(body, strong_signals, complex_source):
+            nonlocal gemini_attempts
+            try:
+                relevant, fields, usage = extract(body, base, model, key)
+                used, primary_error = model, None
+            except (ValueError, requests.RequestException, KeyError, IndexError, TypeError) as exc:
+                relevant, fields, usage, used, primary_error = False, {}, {}, None, exc
+            needs_fallback = bool(primary_error and strong_signals) or (
+                relevant and (len(core & fields.keys()) < len(core)
+                              or (complex_source and strong_signals and len(fields) <= len(core) + 1))
+            )
+            if gemini and gemini_attempts < 4 and needs_fallback and time.monotonic() < deadline:
+                gemini_attempts += 1
+                try:
+                    alternative = extract_gemini(body, *gemini)
+                    if alternative[0] and (primary_error or quality(alternative[:2]) > quality((relevant, fields))):
+                        return (*alternative, f"Gemini:{gemini[1]}")
+                except (ValueError, requests.RequestException, KeyError, IndexError, TypeError) as exc:
+                    reason = str(exc) if re.fullmatch(r"Gemini HTTP \d{3}", str(exc)) else type(exc).__name__
+                    print("Gemini 兜底未采用", reason)
+            if primary_error:
+                raise primary_error
+            return relevant, fields, usage, used
+
         for item in observations:
             if attempted >= 24 or time.monotonic() >= deadline:
                 break
@@ -119,8 +182,11 @@ def main():
                     continue
                 body = body[:8000]
                 attempted += 1
-                relevant, fields, usage = extract(body, base, model, key)
-                version["ai_analysis"] = {"model": model, "analyzed_at": now(), "relevant": relevant,
+                relevant, fields, usage, used = analyse(
+                    body, bool(version.get("field_signals") or len(version.get("keywords", [])) >= 3),
+                    item["country"] not in {"中国", "美国", "英国", "加拿大", "澳大利亚"},
+                )
+                version["ai_analysis"] = {"model": used, "analyzed_at": now(), "relevant": relevant,
                                           "fields": fields, "status": "待人工复核"}
                 cached[version["content_sha256"]] = version["ai_analysis"]
                 validate(pending=state)
@@ -128,17 +194,17 @@ def main():
                 write(DATA / "pending.json", state)
                 previous = read(DATA / "pending.json")
                 print("AI 分析已保存", host, "相关", relevant, "依据字段", len(fields),
-                      "tokens", usage.get("total_tokens", "未返回"))
+                      "tokens", usage.get("total_tokens") or usage.get("totalTokenCount") or "未返回")
             except (CrawlError, ValueError, OSError, requests.RequestException, KeyError, IndexError, TypeError) as exc:
                 known = {"模型回答未完整结束", "模型输出结构错误", "未找到有原文依据的字段"}
-                reason = str(exc) if str(exc) in known or re.fullmatch(r"模型 HTTP \d{3}", str(exc)) else type(exc).__name__
+                reason = str(exc) if str(exc) in known or re.fullmatch(r"DeepSeek HTTP \d{3}", str(exc)) else type(exc).__name__
                 print("AI 分析未保存", host, reason)
                 if isinstance(exc, requests.RequestException):
                     break
         if state != previous:
             validate(pending=state)
             write(DATA / "pending.json", state)
-        print("本次 AI 请求次数", attempted)
+        print("本次 AI 请求次数", attempted, "Gemini 兜底次数", gemini_attempts)
 
 
 if __name__ == "__main__":
