@@ -65,6 +65,9 @@ def build_record(item, sources, existing):
     method_evidence = fields['support_method']['evidence']
     if not re.search(resource, instrument + ' ' + method_evidence, re.I) or not re.search(provision, method_evidence, re.I):
         return None
+    umbrella = r'\b(?:strategy|action plan|roadmap)\b|战略|行动计划|总体规划'
+    if re.fullmatch(umbrella, instrument, re.I) and not re.search(umbrella, method_evidence, re.I):
+        return None
     url = normalize_url(item['source_url'])
     for row in existing:
         links = [row['source_url'], *(row['reference_urls'] or [])]
@@ -96,7 +99,8 @@ def build_record(item, sources, existing):
     for field, (unit, context) in checks.items():
         value = literal(fields, field)
         evidence = fields.get(field, {}).get('evidence', '')
-        if value and re.search(unit, value, re.I) and re.search(context, evidence, re.I):
+        same_scope = field == 'funding_source' or method in evidence or (value and value in method_evidence)
+        if value and same_scope and re.search(unit, value, re.I) and re.search(context, evidence, re.I):
             values[field] = value
     return ordered_record(values)
 

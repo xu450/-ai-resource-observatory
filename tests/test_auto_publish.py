@@ -29,6 +29,13 @@ class AutoPublishTests(unittest.TestCase):
         self.assertEqual(row['verification_status'], '自动提取')
         self.assertIsNone(build_record(self.item, {'sample': self.source}, [row]))
 
+    def test_rejects_cross_program_amounts_and_umbrella_scope(self):
+        fields = self.item['versions'][-1]['ai_analysis']['fields']
+        fields['budget'] = {'value': '$2 billion', 'evidence': 'The national budget allocated $2 billion.'}
+        self.assertIsNone(build_record(self.item, {'sample': self.source}, [])['budget'])
+        fields['instrument_type'] = {'value': 'Strategy', 'evidence': 'National Strategy'}
+        self.assertIsNone(build_record(self.item, {'sample': self.source}, []))
+
     def test_requires_core_literal_evidence_and_known_source(self):
         item = copy.deepcopy(self.item)
         item['versions'][-1]['ai_analysis']['fields']['target_group']['evidence'] = 'teachers'
