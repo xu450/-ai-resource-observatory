@@ -2493,6 +2493,49 @@
             },
             "status": "待人工复核"
           }
+        },
+        {
+          "title": "Free ChatGPT Plus for Academic Researchers: Applications Open November 23",
+          "publication_date": "2026-11-18",
+          "format": "HTML",
+          "keywords": [
+            "API credits"
+          ],
+          "excerpt": "pient and up to two collaborators. API credits are not included. Training and data: Participants receive ",
+          "attachments": [],
+          "field_signals": {
+            "支持对象": [
+              "eligibility requirements",
+              "eligibility details , then follow OpenAI’s application instructions when the next round"
+            ]
+          },
+          "content_sha256": "cf53baa7a78de9cdbca21f679c7b57f7f272fd65a2fe245be209e869b9935e82",
+          "fingerprint": "084048a6bb7e9be93e7c38626781e3179e9da4212884f4d1ef3d6e53d9569478",
+          "observed_at": "2026-12-05T08:58:10+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-11-30T13:41:59+08:00",
+            "relevant": true,
+            "fields": {
+              "institution": {
+                "value": "OpenAI",
+                "evidence": "through OpenAI’s expanded ChatGPT for Academic Researchers program"
+              },
+              "target_group": {
+                "value": "Research faculty and postdoctoral researchers in eligible regions, with the program focused on science, mathematics, and engineering",
+                "evidence": "Research faculty and postdoctoral researchers in eligible regions, with the program focused on science, mathematics, and engineering"
+              },
+              "support_method": {
+                "value": "free ChatGPT Plus access / 50,000 new grants",
+                "evidence": "may be eligible for free ChatGPT Plus access"
+              },
+              "quota_period": {
+                "value": "12 months",
+                "evidence": "12 months of free ChatGPT Plus access"
+              }
+            },
+            "status": "待人工复核"
+          }
         }
       ]
     },
@@ -4147,6 +4190,52 @@
             },
             "status": "待人工复核"
           }
+        },
+        {
+          "title": "NUS powers education, research and administration to new heights with AI through a strategic collaboration with OpenAI",
+          "publication_date": "2026-08-11",
+          "format": "HTML",
+          "keywords": [
+            "ChatGPT Edu"
+          ],
+          "excerpt": "ulty and staff will have access to ChatGPT Edu by OpenAI, further strengthening NUS’ growing portfolio of",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "1d566b205179c6810274368c5492a8e2b8965b8b49958f01a1a1bff2a0e40786",
+          "fingerprint": "fc3e74881ec1fe340da13abfe31b4bd7d73d206d09b12cc36fbfe77413b85865",
+          "observed_at": "2026-12-05T08:58:27+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-05T08:59:45+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "NUS powers education, research and administration to new heights with AI through a strategic collaboration with OpenAI",
+                "evidence": "NUS powers education, research and administration to new heights with AI through a strategic collaboration with OpenAI"
+              },
+              "institution": {
+                "value": "The National University of Singapore (NUS)",
+                "evidence": "The National University of Singapore (NUS) is supercharging its artificial intelligence (AI) ecosystem"
+              },
+              "publication_date": {
+                "value": "11 August 2026",
+                "evidence": "11 August 2026 | 11:00 Asia/Singapore NUS powers education"
+              },
+              "instrument_type": {
+                "value": "Memorandum of Understanding (MOU)",
+                "evidence": "signed a Memorandum of Understanding (MOU) on 6 August 2026 at NUS"
+              },
+              "target_group": {
+                "value": "all NUS students, faculty and staff",
+                "evidence": "all NUS students, faculty and staff will have access to ChatGPT Edu by OpenAI"
+              },
+              "support_method": {
+                "value": "access to ChatGPT Edu by OpenAI",
+                "evidence": "all NUS students, faculty and staff will have access to ChatGPT Edu by OpenAI"
+              }
+            },
+            "status": "待人工复核"
+          }
         }
       ]
     },
@@ -4175,6 +4264,60 @@
           "content_sha256": "e8300292d08e1a2a4a781a61568dd0ec621ee02a78f9bb346f90c41742572818",
           "fingerprint": "b32c55920da14cb5e934c80ddaf00c8e3cf8362a02b81a0df98fe5457fc88941",
           "observed_at": "2026-12-01T03:06:37+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-01T03:06:44+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "Parley API now available to the MIT community",
+                "evidence": "Parley API now available to the MIT community (undergraduate students)"
+              },
+              "institution": {
+                "value": "MIT",
+                "evidence": "Parley API now available to the MIT community (undergraduate students)"
+              },
+              "publication_date": {
+                "value": "July 8, 2026",
+                "evidence": "July 8, 2026 Gaspare LoDuca , Vice President for Information Systems and Technology and Chief Information Officer"
+              },
+              "instrument_type": {
+                "value": "Parley API",
+                "evidence": "the Parley API (Application Programming Interface) is now available to all MIT faculty, staff, postdocs, graduate students, and undergraduate students"
+              },
+              "target_group": {
+                "value": "all undergraduate students",
+                "evidence": "IS&T is providing $10 in complimentary monthly API credits to all undergraduate students"
+              },
+              "support_method": {
+                "value": "complimentary monthly API credits",
+                "evidence": "IS&T is providing $10 in complimentary monthly API credits to all undergraduate students"
+              },
+              "subsidy_cap": {
+                "value": "$10",
+                "evidence": "IS&T is providing $10 in complimentary monthly API credits to all undergraduate students"
+              },
+              "quota_period": {
+                "value": "monthly",
+                "evidence": "IS&T is providing $10 in complimentary monthly API credits to all undergraduate students"
+              }
+            },
+            "status": "待人工复核"
+          }
+        },
+        {
+          "title": "Parley API now available to the MIT community (undergraduate students)",
+          "publication_date": "2026-07-08",
+          "format": "HTML",
+          "keywords": [
+            "API credits"
+          ],
+          "excerpt": "iding $10 in complimentary monthly API credits to all undergraduate students. These API credits are provi",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "e8300292d08e1a2a4a781a61568dd0ec621ee02a78f9bb346f90c41742572818",
+          "fingerprint": "52753869dd8dbe7f0f356d3252b9bfe025c03b1dd644569f3161bca98b142794",
+          "observed_at": "2026-12-05T08:58:31+08:00",
           "ai_analysis": {
             "model": "deepseek-v4.1-flash",
             "analyzed_at": "2026-12-01T03:06:44+08:00",
@@ -4254,6 +4397,31 @@
           "content_sha256": "1cbcd8ecc273fd8fa2214a8495330b6f6336d59e69eabe94b6240f959064e58f",
           "fingerprint": "537788dc153dadb6350b9403e4646b91882da469cd78b6678eaf70aa2ceff4ce",
           "observed_at": "2026-12-01T03:06:38+08:00"
+        },
+        {
+          "title": "亿元级补贴！中关村科学城模型券政策，以“真金白银”赋能AI创新",
+          "publication_date": "2026-04-10",
+          "format": "HTML",
+          "keywords": [
+            "模型券"
+          ],
+          "excerpt": "亿元级补贴！中关村科学城模型券政策，以“真金白银”赋能AI创新 2026-04-10 21:36 来源: 北京号 关注 4月10日 以“AI重构生产力：定义超级个体时代”为主题的 2026中关村人工智能OPC生",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "补贴比例不超过50%"
+            ],
+            "资金额度": [
+              "补贴（不超过1亿元",
+              "补贴比例不超过50%、对每家用户企业每年补贴上限不超过200万元"
+            ],
+            "支持对象": [
+              "支持对象为在海淀区规范经营的实体，财务管理制度健全、经营稳定"
+            ]
+          },
+          "content_sha256": "1cbcd8ecc273fd8fa2214a8495330b6f6336d59e69eabe94b6240f959064e58f",
+          "fingerprint": "957753f123dd53082e1d9b550e22a86291d2942ce95fcbe3ebe800a2a03ac7c4",
+          "observed_at": "2026-12-05T08:58:32+08:00"
         }
       ]
     },
@@ -9414,6 +9582,370 @@
           }
         }
       ]
+    },
+    "15d94b62e8d6d116485ae3d0": {
+      "source_url": "https://www.teda.gov.cn/contents/29/118079.html",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "www.teda.gov.cn",
+      "country": "中国",
+      "province": null,
+      "first_seen_at": "2026-12-05T08:56:41+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "关于开展天津经济技术开发区算力调度交易服务平台“揭榜挂帅”工作的通知",
+          "publication_date": "2026-12-01",
+          "format": "HTML",
+          "keywords": [
+            "算力",
+            "大模型",
+            "额度"
+          ],
+          "excerpt": "前位置： 首页 > 政务公开 > 通知公告 关于开展天津经济技术开发区算力调度交易服务平台“揭榜挂帅”工作的通知 发布日期：2026-12-01 14:36 来源：泰达政务服务平台 字号： 大 中 小 | 为贯",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "f7d95c13b2aa4e38a3be5b9d824ecbca9ae493d5a9e1b86a045d554c1e04ba79",
+          "fingerprint": "8036b80fe0fa0f6f504eb0f341895185afef3f857c9aaa7a76392a7a54e068ce",
+          "observed_at": "2026-12-05T08:56:41+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-05T08:59:35+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "待人工复核"
+          }
+        }
+      ]
+    },
+    "d46760bcc82765ddf62be9cb": {
+      "source_url": "https://its.hku.hk/news/new-ai-models-and-hku-genai-staff-top-up-pack-now-available/",
+      "source_id": "global-discovery",
+      "category": "world-university",
+      "institution": "its.hku.hk",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-05T08:57:00+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "New AI Models and HKU GenAI Staff Top-up Pack Now Available",
+          "publication_date": "2026-12-03",
+          "format": "HTML",
+          "keywords": [
+            "AI credits"
+          ],
+          "excerpt": "December 2026 , and a free monthly AI Credits quota will be introduced for staff accounts. New Models and",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "c6e823f2ae0d345ed0e2f1cee19de39eddc80e5c9f52b2d2a1ecb6ca7bc13b8c",
+          "fingerprint": "632754f969a06ff9875597b6a56e428227f2d71280775b282a19b2ef827977e5",
+          "observed_at": "2026-12-05T08:57:00+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-05T08:59:18+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "New AI Models and HKU GenAI Staff Top-up Pack Now Available",
+                "evidence": "New AI Models and HKU GenAI Staff Top-up Pack Now Available"
+              },
+              "institution": {
+                "value": "HKU",
+                "evidence": "updates to the HKU GenAI App and APIs"
+              },
+              "instrument_type": {
+                "value": "Top-up Pack",
+                "evidence": "the HKU GenAI Staff Top-up Pack"
+              },
+              "target_group": {
+                "value": "staff",
+                "evidence": "a free monthly AI Credits quota will be introduced for staff accounts"
+              },
+              "support_method": {
+                "value": "free monthly AI Credits",
+                "evidence": "Staff accounts will receive free monthly AI Credits for regular teaching, learning, research, and development activities."
+              },
+              "token_quota": {
+                "value": "AI Credits",
+                "evidence": "a monthly allocation of AI Credits"
+              },
+              "quota_period": {
+                "value": "monthly",
+                "evidence": "a monthly allocation of AI Credits"
+              }
+            },
+            "status": "待人工复核"
+          }
+        }
+      ]
+    },
+    "422220b006cbb63d4f96a031": {
+      "source_url": "https://eulist.university/2026/11/06/eulist-codex-community-build-at-tu-wien-a-hands-on-day-of-building-with-ai/",
+      "source_id": "global-discovery",
+      "category": "world-university",
+      "institution": "eulist.university",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-05T08:57:13+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "EULiST Codex Community Build at TU Wien: a hands-on day of building with AI",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "API credits"
+          ],
+          "excerpt": "participants free Codex access and API credits for the event. Breakfast, lunch, coffee and drinks are pro",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "493723857848513f2b9483a984ae3a0669640fd1c067451c3461e01af633379e",
+          "fingerprint": "960f196dce9103edcdeef8622aae8295c1c76019af384f6b628cee5db6b5fb96",
+          "observed_at": "2026-12-05T08:57:13+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-05T08:59:13+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "EULiST Codex Community Build at TU Wien: a hands-on day of building with AI",
+                "evidence": "EULiST Codex Community Build at TU Wien: a hands-on day of building with AI"
+              },
+              "institution": {
+                "value": "TU Wien",
+                "evidence": "TU Wien welcomes students, researchers and builders to the EULiST Codex Community Build"
+              },
+              "instrument_type": {
+                "value": "free, hands-on day of building software and workflows with AI",
+                "evidence": "the EULiST Codex Community Build, a free, hands-on day of building software and workflows with AI"
+              },
+              "target_group": {
+                "value": "students, researchers and builders",
+                "evidence": "TU Wien welcomes students, researchers and builders to the EULiST Codex Community Build"
+              },
+              "support_method": {
+                "value": "free Codex access and API credits",
+                "evidence": "OpenAI grants all participants free Codex access and API credits for the event"
+              }
+            },
+            "status": "待人工复核"
+          }
+        }
+      ]
+    },
+    "0643c46714a8173fa8e2df79": {
+      "source_url": "http://m.qdxin.cn/detail/398142.html",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "m.qdxin.cn",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-05T08:57:57+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "首批10个入选 山东公布省级优秀级语料库名单",
+          "publication_date": "2026-12-02",
+          "format": "HTML",
+          "keywords": [
+            "语料券"
+          ],
+          "excerpt": "公布省级优秀级语料库名单 近期，山东省工业和信息化厅按照《山东省省级“语料券”奖补资金管理办法及实施细则》，组织了2025、2026年度省级“语料券”揭榜挂帅项目验收评审工作。经自主申报、厅评审大模型初审、现场",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "a2a4dec2a93079d06df832b98b2ab11ae5e8f06109ae5dae4a049f116d3e8fcd",
+          "fingerprint": "d83d77ad9fbc7257af360502c32c342ee9128503194cd86dc45c4db57b34c2d5",
+          "observed_at": "2026-12-05T08:57:57+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-05T08:59:27+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "待人工复核"
+          }
+        }
+      ]
+    },
+    "6adfe52c53a2a01d16086432": {
+      "source_url": "https://www.wiseom.com/news/daily/2026-11-25",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "www.wiseom.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-05T08:58:03+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "数据资产日报",
+          "publication_date": "2026-11-25",
+          "format": "HTML",
+          "keywords": [
+            "算力券",
+            "词元券",
+            "语料券"
+          ],
+          "excerpt": "w.cls.cn/detail/2543270 ） 重庆给出补贴上限：算力券单户年度最高1000万元，词元券100万元、语料券50万元 ：重庆市大数据发展局11月24日在《重庆市促进词元驱动的数据产业高质量发展",
+          "attachments": [],
+          "field_signals": {
+            "资金额度": [
+              "补贴上限：算力券单户年度最高1000万元",
+              "补贴、每家每年最高1000万元",
+              "补贴精确到算力券1000万元"
+            ]
+          },
+          "content_sha256": "28969efb5b283b07e7bf240a3aef0fc00a9f82a8ff739c513104650dcdd7059b",
+          "fingerprint": "e12771a5d9e0ce4ca083dcfff1b3f1745e40f03210056996c0fba83f9a77fbc9",
+          "observed_at": "2026-12-05T08:58:03+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-05T08:59:03+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "重庆市促进词元驱动的数据产业高质量发展行动计划（2026—2028年）",
+                "evidence": "《重庆市促进词元驱动的数据产业高质量发展行动计划（2026—2028年）》"
+              },
+              "institution": {
+                "value": "重庆市大数据发展局",
+                "evidence": "重庆市大数据发展局11月24日在《重庆市促进词元驱动的数据产业高质量发展行动计划（2026—2028年）》政策吹风会上披露配套补贴额度"
+              },
+              "publication_date": {
+                "value": "2026-11-24",
+                "evidence": "（来源：重庆市开州区人民政府（转市大数据发展局吹风会），2026-11-24"
+              },
+              "support_method": {
+                "value": "按研发投入一定比例补贴",
+                "evidence": "分别按研发投入一定比例补贴、每家每年最高1000万元／100万元／50万元"
+              },
+              "subsidy_cap": {
+                "value": "每家每年最高1000万元／100万元／50万元",
+                "evidence": "分别按研发投入一定比例补贴、每家每年最高1000万元／100万元／50万元"
+              },
+              "token_quota": {
+                "value": "100万元",
+                "evidence": "词元券100万元、语料券50万元"
+              },
+              "quota_period": {
+                "value": "每家每年",
+                "evidence": "每家每年最高1000万元／100万元／50万元"
+              }
+            },
+            "status": "待人工复核"
+          }
+        }
+      ]
+    },
+    "179f4ee3b5c5441ca7118ec3": {
+      "source_url": "https://iapp.dztv.tv/share/YS0xNzktNDU3MDgzODA.html",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "iapp.dztv.tv",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-05T08:58:06+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "从一场国家级大会读懂专精特新的山东路径",
+          "publication_date": "2026-11-29",
+          "format": "HTML",
+          "keywords": [
+            "模型券",
+            "语料券"
+          ],
+          "excerpt": "特新企业近560家；近五年，62家专精特新企业登陆A股；财政资金实施“模型券”“语料券”“场景券”奖补，科技创新债券发行规模居全国前列。 政策、服务、金融、创新要素的系统供给，让山东的专精特新培育，从“给政策”",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "3ba506457b7239469bdcda8c289360ab58898550fed52095223443484dc0b4a3",
+          "fingerprint": "e8f5b33cac18d351ec91b59f7259fd4bfa15594ced7c402a54934bf6e17354d5",
+          "observed_at": "2026-12-05T08:58:06+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-05T08:59:39+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "待人工复核"
+          }
+        }
+      ]
+    },
+    "c989c41116603a09e4dbe7c9": {
+      "source_url": "https://news.sufe.edu.cn/2f/ed/c17806a274413/page.htm",
+      "source_id": "history-rotation",
+      "category": "cn-university",
+      "institution": "上海财经大学",
+      "country": "中国",
+      "province": "上海市",
+      "first_seen_at": "2026-12-05T08:58:29+08:00",
+      "related_record_ids": [
+        "sufe-weekly-token"
+      ],
+      "versions": [
+        {
+          "title": "上海财大发Token，师生每人每周最高1亿！校企共建数智底座",
+          "publication_date": "2026-11-23",
+          "format": "HTML",
+          "keywords": [
+            "免费词元"
+          ],
+          "excerpt": "宏观经济年度论坛在上财举办 媒体聚焦 查看更多 2026.11.26 免费词元成校园新基建 高校把算力纳入公共供给能否让学生跟上AI变革？ 2026.11.26 曹东勃：把党的政治建设要求落在育人实效上 202",
+          "attachments": [],
+          "field_signals": {
+            "词元额度": [
+              "免费开放算力 每周最高1亿Token"
+            ]
+          },
+          "content_sha256": "ee90c3b666e47d8a5875a11825b60b125aea9d3416ab25061b8a577489b6338a",
+          "fingerprint": "824c716b3fbbd09757d1859b4d1489613665e3e9168a58f96e9a5e6604bc65de",
+          "observed_at": "2026-12-05T08:58:29+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-05T08:59:09+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "上海财大发Token，师生每人每周最高1亿！校企共建数智底座",
+                "evidence": "上海财大发Token，师生每人每周最高1亿！校企共建数智底座"
+              },
+              "institution": {
+                "value": "上海财经大学",
+                "evidence": "上海财经大学面向每位师生提供个人每周最高1亿Token的使用额度"
+              },
+              "publication_date": {
+                "value": "2026-11-23",
+                "evidence": "发布时间：2026-11-23"
+              },
+              "instrument_type": {
+                "value": "校企共建",
+                "evidence": "学校通过自主建设、校企共建和社会捐赠等方式"
+              },
+              "target_group": {
+                "value": "每位师生",
+                "evidence": "上海财经大学面向每位师生提供个人每周最高1亿Token的使用额度"
+              },
+              "support_method": {
+                "value": "提供个人每周最高1亿Token的使用额度",
+                "evidence": "上海财经大学面向每位师生提供个人每周最高1亿Token的使用额度"
+              },
+              "token_quota": {
+                "value": "每周最高1亿Token",
+                "evidence": "上海财经大学面向每位师生提供个人每周最高1亿Token的使用额度"
+              },
+              "quota_period": {
+                "value": "每周",
+                "evidence": "上海财经大学面向每位师生提供个人每周最高1亿Token的使用额度"
+              },
+              "funding_source": {
+                "value": "阿里巴巴捐赠",
+                "evidence": "日前，阿里巴巴捐赠给上海财经大学一批Token（词元）资源"
+              }
+            },
+            "status": "待人工复核"
+          }
+        }
+      ]
     }
   },
   "search_hits": {
@@ -10189,7 +10721,7 @@
       "discovery_channel": "Tavily",
       "query": "government AI compute credits public research grant",
       "category_hint": "world-government",
-      "last_processed_at": "2026-12-04T03:33:44+08:00",
+      "last_processed_at": "2026-12-05T08:58:10+08:00",
       "processing_status": "failed"
     },
     "26f2d38065196113f002d45d": {
@@ -10356,7 +10888,7 @@
       "discovery_channel": "Tavily",
       "query": "public AI infrastructure compute funding startups research",
       "category_hint": "world-government",
-      "last_processed_at": "2026-12-04T03:33:46+08:00",
+      "last_processed_at": "2026-12-05T08:58:12+08:00",
       "processing_status": "failed"
     },
     "12e2c5cf2a52ecb96744d39a": {
@@ -10991,7 +11523,7 @@
       "discovery_channel": "Tavily",
       "query": "university free AI model access faculty students API credits",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-04T03:33:40+08:00",
+      "last_processed_at": "2026-12-05T08:58:06+08:00",
       "processing_status": "failed"
     },
     "492127cbd070b2375546b404": {
@@ -11004,7 +11536,7 @@
       "discovery_channel": "Tavily",
       "query": "university free AI model access faculty students API credits",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-04T03:33:43+08:00",
+      "last_processed_at": "2026-12-05T08:58:10+08:00",
       "processing_status": "ok"
     },
     "44d0a05090ed40bdfc0fce71": {
@@ -11264,7 +11796,7 @@
       "discovery_channel": "Tavily",
       "query": "government AI compute credits public research grant",
       "category_hint": "world-government",
-      "last_processed_at": "2026-12-04T03:33:40+08:00",
+      "last_processed_at": "2026-12-05T08:58:04+08:00",
       "processing_status": "ok"
     },
     "febf7b04e527374ef4382a22": {
@@ -11719,7 +12251,7 @@
       "discovery_channel": "Tavily",
       "query": "government AI compute credits public research grant",
       "category_hint": "world-government",
-      "last_processed_at": "2026-12-04T03:33:39+08:00",
+      "last_processed_at": "2026-12-05T08:58:03+08:00",
       "processing_status": "failed"
     },
     "96a12650055774a3c82c548e": {
@@ -11963,7 +12495,9 @@
       "first_seen_at": "2026-12-02T14:47:02+08:00",
       "discovery_channel": "Tavily",
       "query": "高校 师生 免费 大模型 API Token 额度",
-      "category_hint": "cn-university"
+      "category_hint": "cn-university",
+      "last_processed_at": "2026-12-05T08:56:51+08:00",
+      "processing_status": "ok"
     },
     "f45bec411f947b155127487d": {
       "url": "https://www.facebook.com/PresidencyZA/posts/expanding-access-to-ai-computing-venture-capital-and-mentorship-could-unlock-new/1624732359683794",
@@ -11974,7 +12508,9 @@
       "first_seen_at": "2026-12-02T14:47:04+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits public research grant",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-05T08:56:51+08:00",
+      "processing_status": "failed"
     },
     "1a817fbcff9d13f8ca313ad6": {
       "url": "https://about.bnef.com/insights/data-centers/financing-compute-the-1-8-trillion-bet-on-ai-data-centers",
@@ -11985,7 +12521,9 @@
       "first_seen_at": "2026-12-02T14:47:04+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits public research grant",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-05T08:56:53+08:00",
+      "processing_status": "ok"
     },
     "99c411850b36df62a0ada802": {
       "url": "https://its.hku.hk/news/new-ai-models-and-hku-genai-staff-top-up-pack-now-available",
@@ -11996,7 +12534,9 @@
       "first_seen_at": "2026-12-02T14:47:05+08:00",
       "discovery_channel": "Tavily",
       "query": "university free AI model access faculty students API credits",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2026-12-05T08:57:00+08:00",
+      "processing_status": "ok"
     },
     "25022491c3e291af5b7b6446": {
       "url": "https://www.it.tamu.edu/ai/tools/developer-ai.html",
@@ -12008,7 +12548,7 @@
       "discovery_channel": "Tavily",
       "query": "university free AI model access faculty students API credits",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-04T03:33:39+08:00",
+      "last_processed_at": "2026-12-05T08:58:00+08:00",
       "processing_status": "failed"
     },
     "b8625b00c4c14c95abdb2bce": {
@@ -12020,7 +12560,9 @@
       "first_seen_at": "2026-12-02T14:47:05+08:00",
       "discovery_channel": "Tavily",
       "query": "university free AI model access faculty students API credits",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2026-12-05T08:57:13+08:00",
+      "processing_status": "ok"
     },
     "38b944c0a0a1847c9f9fc27f": {
       "url": "https://m.sohu.com/a/1108932172_121345914?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
@@ -12031,7 +12573,9 @@
       "first_seen_at": "2026-12-02T15:15:37+08:00",
       "discovery_channel": "Tavily",
       "query": "数据券 语料券 实施细则",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-12-05T08:57:27+08:00",
+      "processing_status": "failed"
     },
     "844b7e4da9a3c0e7fa3aead4": {
       "url": "https://www.sohu.com/a/1108784343_121345914?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
@@ -12042,7 +12586,9 @@
       "first_seen_at": "2026-12-02T15:15:37+08:00",
       "discovery_channel": "Tavily",
       "query": "数据券 语料券 实施细则",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-12-05T08:57:37+08:00",
+      "processing_status": "failed"
     },
     "0643c46714a8173fa8e2df79": {
       "url": "http://m.qdxin.cn/detail/398142.html",
@@ -12053,7 +12599,9 @@
       "first_seen_at": "2026-12-02T15:15:37+08:00",
       "discovery_channel": "Tavily",
       "query": "数据券 语料券 实施细则",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-12-05T08:57:57+08:00",
+      "processing_status": "ok"
     },
     "6adfe52c53a2a01d16086432": {
       "url": "https://www.wiseom.com/news/daily/2026-11-25",
@@ -12064,7 +12612,9 @@
       "first_seen_at": "2026-12-02T15:15:37+08:00",
       "discovery_channel": "Tavily",
       "query": "数据券 语料券 实施细则",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-12-05T08:58:03+08:00",
+      "processing_status": "ok"
     },
     "6c561558029d19ea24e16b5d": {
       "url": "http://xm.shandong.gov.cn/art/2026/11/30/art_24617_10378795.html",
@@ -12088,7 +12638,9 @@
       "first_seen_at": "2026-12-02T15:15:37+08:00",
       "discovery_channel": "Tavily",
       "query": "数据券 语料券 实施细则",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-12-05T08:58:06+08:00",
+      "processing_status": "ok"
     },
     "8e9cb9c3a6dfbadaec4ac44a": {
       "url": "https://wallstreetcn.com/articles/3786833",
@@ -12099,7 +12651,9 @@
       "first_seen_at": "2026-12-02T15:15:37+08:00",
       "discovery_channel": "Tavily",
       "query": "数据券 语料券 实施细则",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-12-05T08:58:07+08:00",
+      "processing_status": "failed"
     },
     "a19f2f3132f8f5b26e8c2bd0": {
       "url": "http://news.10jqka.com.cn/20261128/c682325644.shtml",
@@ -12403,7 +12957,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-04T03:33:32+08:00",
+      "last_processed_at": "2026-12-05T08:57:52+08:00",
       "processing_status": "ok"
     },
     "e3718ef6f08c18c1671b98b8": {
@@ -12427,7 +12981,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-04T03:33:34+08:00",
+      "last_processed_at": "2026-12-05T08:57:55+08:00",
       "processing_status": "ok"
     },
     "6ea04b679eea275d961bec8a": {
@@ -12440,7 +12994,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-04T03:33:36+08:00",
+      "last_processed_at": "2026-12-05T08:57:59+08:00",
       "processing_status": "ok"
     },
     "ad32a4b29310c254bd9fe33f": {
@@ -12640,7 +13194,7 @@
       "discovery_channel": "Tavily",
       "query": "政府 生成AI 計算資源 公募 AI 컴퓨팅 자원 지원",
       "category_hint": "world-government",
-      "last_processed_at": "2026-12-04T03:33:13+08:00",
+      "last_processed_at": "2026-12-05T08:57:34+08:00",
       "processing_status": "ok"
     },
     "c1e2e8c735fb3a9c5d941a6b": {
@@ -12664,7 +13218,7 @@
       "discovery_channel": "Tavily",
       "query": "政府 生成AI 計算資源 公募 AI 컴퓨팅 자원 지원",
       "category_hint": "world-government",
-      "last_processed_at": "2026-12-04T03:33:15+08:00",
+      "last_processed_at": "2026-12-05T08:57:37+08:00",
       "processing_status": "failed"
     },
     "de91514770967189219152b3": {
@@ -12688,7 +13242,7 @@
       "discovery_channel": "Tavily",
       "query": "政府 生成AI 計算資源 公募 AI 컴퓨팅 자원 지원",
       "category_hint": "world-government",
-      "last_processed_at": "2026-12-04T03:33:25+08:00",
+      "last_processed_at": "2026-12-05T08:57:48+08:00",
       "processing_status": "ok"
     },
     "a69a75aacd9b091e8e93b7a0": {
@@ -12723,7 +13277,7 @@
       "discovery_channel": "Tavily",
       "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-04T03:33:07+08:00",
+      "last_processed_at": "2026-12-05T08:57:27+08:00",
       "processing_status": "ok"
     },
     "44431e921ca3a3b5d151d0e9": {
@@ -12758,7 +13312,7 @@
       "discovery_channel": "Tavily",
       "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-04T03:33:08+08:00",
+      "last_processed_at": "2026-12-05T08:57:28+08:00",
       "processing_status": "failed"
     },
     "5e51b36caac78ad881d46c20": {
@@ -13013,7 +13567,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-04T03:32:29+08:00",
+      "last_processed_at": "2026-12-05T08:56:57+08:00",
       "processing_status": "ok"
     },
     "778cf9c1a42c21ba18e0c53c": {
@@ -13026,7 +13580,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-04T03:32:32+08:00",
+      "last_processed_at": "2026-12-05T08:57:03+08:00",
       "processing_status": "ok"
     },
     "4706bbc71a8d437321f052a0": {
@@ -13039,7 +13593,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-04T03:32:36+08:00",
+      "last_processed_at": "2026-12-05T08:57:07+08:00",
       "processing_status": "ok"
     },
     "9d984e47109dc2610750e84f": {
@@ -13052,8 +13606,8 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-04T03:32:55+08:00",
-      "processing_status": "failed"
+      "last_processed_at": "2026-12-05T08:57:10+08:00",
+      "processing_status": "ok"
     },
     "84ca4982c931ca6521730ff5": {
       "url": "https://www.jfdaily.com/sgh/detail?id=4104163",
@@ -13089,7 +13643,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-04T03:32:58+08:00",
+      "last_processed_at": "2026-12-05T08:57:18+08:00",
       "processing_status": "ok"
     },
     "dc6062b88c801794e0024912": {
@@ -13113,7 +13667,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-04T03:33:04+08:00",
+      "last_processed_at": "2026-12-05T08:57:25+08:00",
       "processing_status": "ok"
     },
     "2996d45a0c7ae02815fadedf": {
@@ -13898,7 +14452,7 @@
       "discovery_channel": "Tavily",
       "query": "数据券 语料券 实施细则",
       "category_hint": "cn-government",
-      "last_processed_at": "2026-12-04T03:32:21+08:00",
+      "last_processed_at": "2026-12-05T08:56:47+08:00",
       "processing_status": "failed"
     },
     "cfbfad7a77a49459116e7775": {
@@ -13911,7 +14465,7 @@
       "discovery_channel": "Tavily",
       "query": "数据券 语料券 实施细则",
       "category_hint": "cn-government",
-      "last_processed_at": "2026-12-04T03:32:22+08:00",
+      "last_processed_at": "2026-12-05T08:56:48+08:00",
       "processing_status": "failed"
     },
     "43b9e964a5819d5fdcfefd36": {
@@ -14007,7 +14561,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 智算中心 免费 科研算力 服务账户",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-04T03:32:20+08:00",
+      "last_processed_at": "2026-12-05T08:56:45+08:00",
       "processing_status": "ok"
     },
     "5fb2b7d6ce35ddff56187e2f": {
@@ -15276,6 +15830,206 @@
       "category_hint": "world-university",
       "last_processed_at": "2026-12-04T21:27:49+08:00",
       "processing_status": "failed"
+    },
+    "093b52e141aff74746b5a3a8": {
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkavyui0384655.shtml?froms=ggmp",
+      "title": "利好词元产业创新发展！我市制定实施细则 - 新浪财经",
+      "publisher_domain": "finance.sina.com.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:35+08:00",
+      "discovery_channel": "Tavily",
+      "query": "算力券 智算券 训力券 申报 兑付",
+      "category_hint": "cn-government"
+    },
+    "4f7939ca21fd26ce8cc3dd3d": {
+      "url": "https://caifuhao.eastmoney.com/news/20261204104837410756650?from=guba&gubaurl=aHR0cDovL2d1YmFwb3N0LmVhc3Rtb25leS5jb20vbGlzdC8sMzAwMjIzLmh0bWw%3D&name=5ZCb5q2j6IKh5Lu95ZCn",
+      "title": "英伟达紧急停止AI芯片、服务器全球出货！国内算力供需格局持续偏紧_财富号_东方财富网",
+      "publisher_domain": "caifuhao.eastmoney.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:35+08:00",
+      "discovery_channel": "Tavily",
+      "query": "算力券 智算券 训力券 申报 兑付",
+      "category_hint": "cn-government"
+    },
+    "3af6cc25a12f388fd2359c72": {
+      "url": "https://www.youtube.com/watch?v=PkKaOnrPcp4",
+      "title": "猴哥财经 | 亚马逊突放大招，AI业务重新洗牌 | 美股 | 投资 | 股票 | AI",
+      "publisher_domain": "www.youtube.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:35+08:00",
+      "discovery_channel": "Tavily",
+      "query": "算力券 智算券 训力券 申报 兑付",
+      "category_hint": "cn-government"
+    },
+    "d06f1a50f9baaff38e1432f9": {
+      "url": "https://m.sohu.com/a/1110199386_121925623?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "title": "高校给师生发“Token”，会改变什么_搜狐网",
+      "publisher_domain": "m.sohu.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:36+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 信息化 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "a9e7b1b7603ab2667465e87d": {
+      "url": "https://www.csdn.net/detail/weixin_29055699/150592",
+      "title": "Gemini免费额度关停背后的模型服务架构重构 - CSDN",
+      "publisher_domain": "www.csdn.net",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:36+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 信息化 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "15d94b62e8d6d116485ae3d0": {
+      "url": "https://www.teda.gov.cn/contents/29/118079.html",
+      "title": "关于开展天津经济技术开发区算力调度交易服务平台“揭榜挂帅”工作的通知",
+      "publisher_domain": "www.teda.gov.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:36+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 信息化 免费 大模型 API Token 额度",
+      "category_hint": "cn-university",
+      "last_processed_at": "2026-12-05T08:56:41+08:00",
+      "processing_status": "ok"
+    },
+    "4ef44064ef8dba5031f63fcd": {
+      "url": "https://opencsg.com/blogs/4ef05b1a-103f-48e5-8c11-076700fbedac",
+      "title": "OpenCSG 月度更新2026.11",
+      "publisher_domain": "opencsg.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:36+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 信息化 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "c5560effec82d3eb84c5bddc": {
+      "url": "https://www.gxevc.com/www/mbweb/detail.html?informationid=81339&typeid=zs0000&typeid0=zs00",
+      "title": "学校动态-广西经济职业学院",
+      "publisher_domain": "www.gxevc.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:36+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 信息化 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "9762819f75578a42924f604a": {
+      "url": "https://af.net/realtime/us-ai-chip-curbs-to-slow-southeast-asia-data-center-funding-maybank",
+      "title": "US AI Chip Curbs to Slow Southeast Asia Data Center Funding: Maybank",
+      "publisher_domain": "af.net",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:37+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits grants startups public research Asia Africa Middle East",
+      "category_hint": "world-government"
+    },
+    "c6c117d47d927e47e17aa3ae": {
+      "url": "https://www.imarcgroup.com/gcc-artificial-intelligence-market",
+      "title": "GCC Artificial Intelligence Market Size & Forecast 2034",
+      "publisher_domain": "www.imarcgroup.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:37+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits grants startups public research Asia Africa Middle East",
+      "category_hint": "world-government"
+    },
+    "f562fff24c8751111918ac24": {
+      "url": "https://gulfbusiness.com/en/2026/brand-view/500tbps-and-5000km-of-ai-infrastructure-inside-etisalats-ambitious-network-expansion",
+      "title": "500Tbps and 5,000km of AI infrastructure: Inside etisalat’s ambitious network expansion",
+      "publisher_domain": "gulfbusiness.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:37+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits grants startups public research Asia Africa Middle East",
+      "category_hint": "world-government"
+    },
+    "82ec1c0311867f954fcb81e1": {
+      "url": "https://www.facebook.com/eudebates.tv/posts/we-must-control-our-own-destiny-jim-hagemann-snabe-the-european-commissions-spec/1951732259132673",
+      "title": "EU debates - eudebates.tv on Facebook: \"We must control our own destiny! Jim Hagemann Snabe, the European Commission's Special Envoy for Ind…\"",
+      "publisher_domain": "www.facebook.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:37+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits grants startups public research Asia Africa Middle East",
+      "category_hint": "world-government"
+    },
+    "33821dfe3d9329c5e01a1b35": {
+      "url": "https://www.instagram.com/p/DgcZa_8Ci6R",
+      "title": "Dean Lynn on Instagram: \"Free AI you can use today. Five routes that cost nothing to start. No hacks, no dodgy codes. 1. Gemi…\"",
+      "publisher_domain": "www.instagram.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:39+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
+      "category_hint": "world-university"
+    },
+    "13d14981f7d2d5c876893ad9": {
+      "url": "https://felloai.com/ai-free-trials",
+      "title": "AI Free Trials 2026: Every Pro Tier You Can Test Free",
+      "publisher_domain": "felloai.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:39+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
+      "category_hint": "world-university"
+    },
+    "87ea9c4bcb919c7bda7ca01c": {
+      "url": "https://www.growthcab.com/claude-pricing",
+      "title": "Claude Pricing 2026: Pro, Max vs Ultra, Team and API",
+      "publisher_domain": "www.growthcab.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:39+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
+      "category_hint": "world-university"
+    },
+    "787fb372cdf716d53a89108b": {
+      "url": "https://www.youtube.com/watch?v=Gzc2DBpQ9SM",
+      "title": "Claude Pro vs ChatGPT Plus vs Google AI Pro: Don't Pay for the ...",
+      "publisher_domain": "www.youtube.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:39+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
+      "category_hint": "world-university"
+    },
+    "420a56e11023016fb0d2ad32": {
+      "url": "https://tech.yahoo.com/ai/deals/articles/ai-hub-puts-chatgpt-claude-220010025.html",
+      "title": "AI Hub puts ChatGPT, Claude, Gemini, and local models in one free Android app",
+      "publisher_domain": "tech.yahoo.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:39+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
+      "category_hint": "world-university"
+    },
+    "10e28dfe42528ddf67f899d0": {
+      "url": "https://www.facebook.com/RowanIRT/videos/brainstorming-hit-a-wall-try-asking-ai-whats-another-way-to-approach-this-visit/1186575383881257",
+      "title": "Information Resources & Technology at Rowan University on Facebook: \"Brainstorming hit a wall? Try asking AI, “What’s another way to approach this?” 💡 Visit go.rowan.edu…\"",
+      "publisher_domain": "www.facebook.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-05T08:56:39+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
+      "category_hint": "world-university"
     }
   },
   "source_candidates": {}
