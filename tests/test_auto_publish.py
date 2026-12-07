@@ -29,6 +29,26 @@ class AutoPublishTests(unittest.TestCase):
         self.assertEqual(row['verification_status'], '自动提取')
         self.assertIsNone(build_record(self.item, {'sample': self.source}, [row]))
 
+    def test_repost_is_duplicate_but_related_document_is_independent(self):
+        sources = {'sample': self.source}
+        fields = self.item['versions'][0]['ai_analysis']['fields']
+        title = 'University AI compute credits application rules for qualifying research groups'
+        fields['title'] = {'value': title, 'evidence': title}
+        row = build_record(self.item, sources, [])
+        related = copy.deepcopy(self.item)
+        related['source_url'] += '/details'
+        row['reference_urls'] = [related['source_url']]
+        related['related_record_ids'] = [row['record_id']]
+        self.assertIsNone(build_record(related, sources, [row]))
+
+        revised_title = title + ' supplementary notice'
+        related['versions'][0]['ai_analysis']['fields']['title'] = {
+            'value': revised_title, 'evidence': revised_title,
+        }
+        result = build_record(related, sources, [row])
+        self.assertIsNotNone(result)
+        self.assertNotEqual(result['record_id'], row['record_id'])
+
     def test_rejects_cross_program_amounts_and_umbrella_scope(self):
         fields = self.item['versions'][-1]['ai_analysis']['fields']
         fields['budget'] = {'value': '$2 billion', 'evidence': 'The national budget allocated $2 billion.'}

@@ -1,6 +1,5 @@
 """Conservatively publish evidence-backed observations from configured official sources."""
 import re
-from difflib import SequenceMatcher
 from urllib.parse import urlsplit
 
 from db import DATA, ROOT, digest, normalize_url, now, ordered_record, read, records, update_lock, write, VERIFIED
@@ -20,11 +19,9 @@ def compact(value):
 
 
 def build_record(item, sources, existing):
-    if item['related_record_ids']:
-        return None
     host = urlsplit(item['source_url']).hostname
     source = sources.get(item['source_id'])
-    if item['source_id'] == 'global-discovery':
+    if item['source_id'] in {'global-discovery', 'history-rotation'}:
         source = next((row for row in sources.values() if host in row['hosts']
                        and row['category'] == item['category']), None)
         if not source:
@@ -69,11 +66,15 @@ def build_record(item, sources, existing):
     if re.fullmatch(umbrella, instrument, re.I) and not re.search(umbrella, method_evidence, re.I):
         return None
     url = normalize_url(item['source_url'])
+    published = version.get('publication_date')
     for row in existing:
-        links = [row['source_url'], *(row['reference_urls'] or [])]
-        if url in [normalize_url(link) for link in links if link]:
+        if row['source_url'] and url == normalize_url(row['source_url']):
             return None
-        if compact(row['institution'] or '') == compact(institution) and SequenceMatcher(None, compact(row['title']), compact(title)).ratio() >= .80:
+        # An ancillary link can point to a different, independently published file.
+        # Recognize reposts by issuer and exact normalized title, allowing distinct dated editions.
+        previous_date = row.get('publication_date')
+        if (compact(row['institution'] or '') == claimed and compact(row['title']) == compact(title)
+                and (not published or not previous_date or published == previous_date)):
             return None
     key = 'auto-' + digest(url)[:20]
     stamp = now()[:10]

@@ -19,10 +19,10 @@ DATA = ROOT / "data"
 LOCAL = ROOT / ".local"
 CHINA = ZoneInfo("Asia/Shanghai")
 CATEGORIES = {
-    "cn-government": "国内政府政策",
+    "cn-government": "国内政府政策资料",
     "cn-university": "国内高校实践",
-    "world-government": "国外政府政策",
-    "world-university": "国外高校实践",
+    "world-government": "国外政府政策与实践",
+    "world-university": "国外高校及科研机构实践",
 }
 VERIFIED = "已核验"
 HISTORICAL = "历史政策"

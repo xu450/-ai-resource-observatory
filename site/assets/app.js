@@ -15,7 +15,6 @@ const isoDate = value => value?.slice(0, 10) || null;
 const formatTime = value => value ? value.slice(0, 19).replace("T", " ") : "暂无记录";
 const uniq = values => [...new Set(values.filter(Boolean))];
 const compare = (a, b) => String(a).localeCompare(String(b), "zh-Hans", {numeric:true});
-const allGroups = rows => new Set(rows.map(row => row.policy_id)).size;
 const count = (rows, value) => {
   const totals = new Map();
   for (const row of rows) for (const key of uniq([value(row)].flat())) totals.set(key, (totals.get(key) ?? 0) + 1);
@@ -45,30 +44,18 @@ function bars(title, note, pairs) {
     '<p class="empty">暂无符合该口径的记录。</p>'}</section>`;
 }
 
-function groupCounts(rows, label) {
-  const seen = new Set();
-  const pairs = [];
-  for (const row of rows) for (const name of uniq([label(row)].flat())) {
-    const key = JSON.stringify([row.policy_id, name]);
-    if (seen.has(key)) continue;
-    seen.add(key);
-    pairs.push(name);
-  }
-  return count(pairs, name => name);
-}
-
 function overview() {
   const rows = db.records, governments = rows.filter(row => row.category === "cn-government");
-  const universities = rows.filter(row => row.category.endsWith("-university") && row.institution_type === "高校");
+  const universities = rows.filter(row => row.category.endsWith("-university"));
   const from = new Date(Date.now() - 6 * 86400000);
   const last = db.report;
   const coverage = uniq(rows.map(row => row.country)).length;
   const todayCount = rows.filter(row => row.publication_date === today()).length;
   const seven = rows.filter(row => row.publication_date && row.publication_date >= bjt.format(from) && row.publication_date <= today()).length;
   const metrics = [
-    ["政策与实践记录", rows.length, `${rows.filter(row=>row.last_checked_at).length} 份本站核验 · ${allGroups(rows)} 组`],
-    ["国内政府政策", allGroups(governments), `${governments.length} 份关联文件`],
-    ["国内外高校", uniq(universities.map(row => row.institution)).length, "按高校去重"],
+    ["全部收录资料", rows.length, "条"],
+    ["国内政府政策资料", governments.length, "份"],
+    ["国内外高校及科研机构实践", universities.length, "条"],
     ["国家及地区", coverage, `今日发布 ${todayCount} · 近 7 日发布 ${seven}`]
   ];
   const additions = [...rows].sort((a,b) => compare(b.first_seen_at,a.first_seen_at) || compare(b.publication_date ?? "",a.publication_date ?? "")).slice(0,6);
@@ -78,7 +65,7 @@ function overview() {
     <div class="actions" style="margin-top:16px"><a class="primary" href="#cn-government">查阅政策</a><a class="button" href="#methods">查看研究方法</a></div></div>
     <div class="hero-aside"><span class="meta">数据库最近更新（北京时间）</span><strong>${safe(formatTime(db.last_database_update))}</strong><small>最近抓取 · ${safe(last ? statuses[last.status] ?? last.status : "暂无记录")}</small><br><a class="meta" href="#updates">查看运行与来源</a></div></section>
     <div class="metrics">${metrics.map(([title,value,caption]) => `<section class="metric"><span>${safe(title)}</span><strong>${value}</strong><small>${safe(caption)}</small></section>`).join("")}</div>
-    <div class="grid">${bars("政策工具分布", "按政策组去重，同一组可使用多种工具。", groupCounts(rows, row => row.instrument_type).slice(0,8))}
+    <div class="grid">${bars("政策工具分布", "每份资料在适用工具下各计一次，各工具数量不可相加作为资料总数。", count(rows, row => row.instrument_type).slice(0,8))}
     ${bars("发布年度趋势", "按记录中明确到日的资料发布日期统计。", count(rows, row => row.publication_date?.slice(0,4)).sort(([a],[b])=>compare(a,b)))}</div>
     <section class="panel"><div class="section-head"><h2>最近收录</h2><a href="#updates">查询更新记录</a></div>${recordList(additions)}</section>`;
 }
@@ -132,7 +119,8 @@ function topic(category) {
       return sortDirection * compare(a[sortField], b[sortField]) || compare(a.title,b.title);
     };
     filtered.sort(f.get("group") ? (a,b) => compare(geography(a),geography(b)) || sort(a,b) : sort);
-    document.querySelector("#result-count").textContent = `${filtered.length} 份记录 · ${allGroups(filtered)} 个政策或实践`;
+    document.querySelector("#result-count").textContent = category === "cn-government"
+      ? `${filtered.length} 份政策资料` : `${filtered.length} 条资料`;
     document.querySelector("#results").innerHTML = filtered.length ? renderTables(filtered, Boolean(f.get("group")), geography, category.endsWith("-government")) :
       '<p class="empty">没有符合筛选条件的记录。</p>';
   };
@@ -191,18 +179,18 @@ function stats() {
   const rows = db.records;
   const cn = rows.filter(row=>row.category==="cn-government");
   const universities = rows.filter(row=>row.category.endsWith("-university"));
-  const byLevel = groupCounts(cn, row=>row.instrument_type.map(value=>`${row.level} · ${value}`));
-  const categories = Object.values(db.categories).map(name=>[name,allGroups(rows.filter(row=>db.categories[row.category]===name))]);
+  const byLevel = count(cn, row=>row.instrument_type.map(value=>`${row.level} · ${value}`));
+  const categories = Object.entries(db.categories).map(([key, name]) => [name, rows.filter(row => row.category === key).length]);
   const unknownDates = rows.filter(row=>!row.publication_date).length;
   return `<header class="intro"><h1>统计分析</h1><p>使用正式数据库，按实际收录范围计算。</p></header>
     <div class="grid">
     ${bars("发布年度趋势", `按文件发布日期统计，${unknownDates} 份未公布日期的记录未分配年度。`, count(rows, row=>row.publication_date?.slice(0,4)).sort(([a],[b])=>compare(a,b)))}
-    ${bars("政策工具结构", "按政策组及工具去重。一组可使用多种工具。", groupCounts(rows,row=>row.instrument_type))}
-    ${bars("省际政策覆盖", "仅展示正式收录的省区市，按政策组去重。", groupCounts(cn,row=>row.province))}
+    ${bars("政策工具结构", "每份资料在适用工具下各计一次，各工具数量不可相加作为资料总数。", count(rows,row=>row.instrument_type))}
+    ${bars("省际政策覆盖", "按所标注的省区市统计国内政府政策资料。", count(cn,row=>row.province))}
     ${bars("行政层级与工具", "国内政府政策按层级与工具组合计数。", byLevel)}
-    ${bars("支持对象", "按政策组和受益对象去重，允许多选。", groupCounts(rows,row=>row.target_group))}
-    ${bars("高校资源供给模式", "包括高校与教育科研组织，按实践组去重。", groupCounts(universities,row=>row.support_method))}
-    ${bars("四大专题", "按独立政策或实践组计数。", categories)}
+    ${bars("支持对象", "每份资料在适用对象下各计一次。", count(rows,row=>row.target_group))}
+    ${bars("高校资源供给模式", "按高校及教育科研组织的实践记录计数。", count(universities,row=>row.support_method))}
+    ${bars("四大专题", "按各专题实际收录的资料条数统计。", categories)}
     ${bars("来源与核验状态", "按正式记录计数。监测线索见最新动态。", count(rows,row=>`${row.source_type} · ${status(row)}`))}
     </div><p class="note">资金规模、单主体上限、实际兑付和词元额度各保留原始单位、适用对象和周期。现有资料没有统一的财政汇总口径。</p>`;
 }
@@ -232,7 +220,7 @@ function updates() {
 
 function downloads() {
   const formats = [["csv","CSV","UTF-8 带 BOM，可用于常用统计工具。"],["xlsx","Excel","包含政策与实践工作表及数据字典。"],["json","JSON","保留空值、数值类型、数组和分项明细。"]];
-  return `<header class="intro"><h1>数据下载</h1><p>当前数据库包含 ${db.records.length} 份政策与实践记录。</p></header>
+  return `<header class="intro"><h1>数据下载</h1><p>全部收录资料 ${db.records.length} 条。</p></header>
    <div class="grid">${formats.map(([ext,label,caption])=>`<section class="panel"><h2>${label}</h2><p>${caption}</p><p><a class="button" href="./downloads/records.${ext}" download>下载 ${label}</a></p></section>`).join("")}
    <section class="panel"><h2>数据字典</h2><p>字段定义、类型与统计口径。</p><p><a class="button" href="./downloads/dictionary.csv" download>下载数据字典</a></p></section></div>
    <section class="panel"><h2>地区覆盖记录</h2><p>原汇编中单独保存的 ${db.coverage.length} 条检索覆盖记录。</p><p><a class="button" href="./downloads/coverage.json" download>下载覆盖记录 JSON</a></p></section>
@@ -249,7 +237,7 @@ function methods() {
     <div class="docs">
     <section class="panel"><h2>收录范围</h2><p>收录国内外政府、高校和教育科研组织降低算力、模型和词元使用成本的政策与实践。一般课程发布、商业产品宣传及缺少直接资源供给内容的新闻不计入。</p><p>数据库覆盖 ${countries} 个国家和地区，已具名政府机构 ${government} 家、高校 ${universities} 所。监测入口分布为 ${safe(monitor.map(([label,n])=>`${label} ${n}`).join(" · "))}。</p></section>
     <section class="panel"><h2>如何核验</h2><p>以政府正式文件、公告和机构服务说明为依据核查政策实际提供的资源。原文未披露的字段保留为空。财务额度保留币种、周期及预算性质。已明示失效、替代的记录保留历史状态。</p><p>自动抓取只生成待核验线索和版本观察。只出现关键词、官方域名或可访问链接，尚不足以确认资料中的政策事实。</p></section>
-    <section class="panel"><h2>统计口径</h2><p>文件与政策组使用独立编号。年度申报和实施通知与原政策并列保存，同组政策在政策数量中去重。工具和对象可多选，类别之和可能超过政策组数。</p>
+    <section class="panel"><h2>统计口径</h2><p>每份独立资料按记录编号计一次。原文、实施细则、申报通知、补充说明及正式修订分别统计。政策分组编号仅用于关联。每份资料可计入多个适用工具或对象，各类别数量之和可能超过资料总数。</p>
     <p>发布日期、首次收录日期、数据更新时间和网站构建时间分别记录。今日及近 7 日发布指标使用明确到日的资料发布日期。历史资料补录日期单列。</p></section>
     <section class="panel"><h2>原始材料审计</h2><p>第三方原始汇编有 95 行，覆盖 31 个省区市。其中 85 行是政策线索，10 行用于记录原汇编的检索覆盖。全部政策线索可追溯到记录编号。专题同时展示已有资料导入和本站核验记录。导入资料的来源类型基于汇编链接，关键条款仍可复核。</p><p>原汇编综合金额缺乏一致的财政基数和可复算明细。本站保留来源中的年度预算、计划发放额度、资金性质及其他金额口径。</p></section>
     <section class="panel"><h2>监测与更新</h2><p>每天同时检索未限定域名的全球新闻索引、复查已配置的官方栏目或订阅源，并分批轮查历史公开链接。开放索引覆盖取决于收录与语言处理。GDELT 不可用时使用偏英语技术社区的备用索引。官方来源候选需有可访问且相关的栏目或订阅源才自动启用。抓取状态见最新动态。GitHub Actions 定时可能延迟，故障时保留历史库。</p>

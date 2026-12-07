@@ -1,4 +1,5 @@
 import re
+from collections import Counter
 import json
 import tempfile
 import sys
@@ -23,6 +24,35 @@ with sync_playwright() as playwright, tempfile.TemporaryDirectory() as folder:
     for route in ("cn-government","cn-university","world-government","world-university","updates","statistics","downloads","methods"):
         page.goto(f"{base}#{route}")
         expect(page.locator("main h1")).to_be_visible()
+    records = page.request.get(f"{base}downloads/records.json").json()
+    categories = page.request.get(f"{base}observatory.json").json()["categories"]
+    for category, name in categories.items():
+        page.goto(f"{base}#{category}")
+        expected = sum(row["category"] == category for row in records)
+        expect(page.locator("#results tbody tr")).to_have_count(expected)
+        unit = "份政策资料" if category == "cn-government" else "条资料"
+        expect(page.locator("#result-count")).to_have_text(f"{expected} {unit}")
+    page.goto(f"{base}#home")
+    expect(page.locator(".metric").filter(has_text="全部收录资料").locator("strong")).to_have_text(str(len(records)))
+    page.goto(f"{base}#statistics")
+    chart = page.locator("section.panel").filter(has=page.get_by_role("heading", name="四大专题", exact=True))
+    for category, name in categories.items():
+        expected = sum(row["category"] == category for row in records)
+        expect(chart.locator("li").filter(has_text=name).locator(".value")).to_have_text(str(expected))
+    domestic = [row for row in records if row["category"] == "cn-government"]
+    for title, expected in (
+        ("省际政策覆盖", Counter(row["province"] for row in domestic if row["province"])),
+        ("政策工具结构", Counter(tool for row in records for tool in set(row["instrument_type"]))),
+    ):
+        panel = page.locator("section.panel").filter(has=page.get_by_role("heading", name=title, exact=True))
+        actual = dict(zip(panel.locator("li > span:first-child").all_text_contents(),
+                          map(int, panel.locator(".value").all_text_contents())))
+        assert actual == expected, title
+    page.goto(f"{base}#cn-government")
+    for level, expected in Counter(row["level"] for row in domestic).items():
+        page.locator("select[name=level]").select_option(level)
+        expect(page.locator("#result-count")).to_have_text(f"{expected} 份政策资料")
+    page.locator("select[name=level]").select_option("")
     page.get_by_role("link", name="国内政府政策").click()
     expect(page.locator("#results tbody tr").first).to_be_visible()
     page.locator("select[name=region]").select_option("上海市")

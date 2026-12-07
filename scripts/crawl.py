@@ -570,7 +570,7 @@ def scan_tavily(state):
     return result
 
 
-def scan_tavily_official_hits(state, sources, fetcher, rules, formal, limit=36):
+def scan_tavily_official_hits(state, sources, fetcher, rules, formal, primary_urls, limit=36):
     """Prioritize new official evidence while reserving capacity for older leads."""
     count = 0
     hits = list(state.get("search_hits", {}).values())
@@ -597,7 +597,7 @@ def scan_tavily_official_hits(state, sources, fetcher, rules, formal, limit=36):
         last_attempt = hit.get("last_processed_at")
         if last_attempt and datetime.fromisoformat(now()) - datetime.fromisoformat(last_attempt) < timedelta(days=1):
             continue
-        if digest(url)[:24] in state["candidates"] or url in formal:
+        if digest(url)[:24] in state["candidates"] or url in primary_urls:
             continue
         source = next((s for s in sources if s.get("enabled", True)
                        and hit["publisher_domain"] in s["hosts"]), None)
@@ -659,7 +659,8 @@ def crawl(source_ids=None, max_articles=5, probe=False, fetcher=None):
         if tavily:
             print("tavily-discovery", tavily["status"], tavily["queries"], tavily["new"], flush=True)
         if source_ids is None:
-            scan_tavily_official_hits(result, available, fetcher, rules, formal)
+            primary_urls = {normalize_url(row["source_url"]) for row in rows if row["source_url"]}
+            scan_tavily_official_hits(result, available, fetcher, rules, formal, primary_urls)
         discovery = scan_global(fetcher, available, rules, formal, result, ordinal) if source_ids is None else None
         if discovery:
             print("global-discovery", discovery["status"], discovery["results"], flush=True)
