@@ -53,7 +53,9 @@ function overview() {
   const todayCount = rows.filter(row => row.publication_date === today()).length;
   const seven = rows.filter(row => row.publication_date && row.publication_date >= bjt.format(from) && row.publication_date <= today()).length;
   const metrics = [
-    ["全部收录资料", rows.length, "条"],
+    ["正式收录", rows.length, "条独立资料"],
+    ["监测线索", db.triage.monitored, "搜索与正文按链接去重，含已归档"],
+    ["待人工复核", db.triage.counts["待人工复核"], "监测线索中的疑难项"],
     ["国内政府政策资料", governments.length, "份"],
     ["国内外高校及科研机构实践", universities.length, "条"],
     ["国家及地区", coverage, `今日发布 ${todayCount} · 近 7 日发布 ${seven}`]
@@ -166,7 +168,7 @@ function openRecord(key) {
   dialog.querySelector("#detail-body").innerHTML = `<h2 id="detail-title">${safe(row.title)}</h2>
     <p class="meta">${safe(row.institution ?? row.city ?? row.province)} · ${tag(status(row),row.last_checked_at ? "verified" : "pending")} · ${row.source_url ? source(row.source_url,row.source_type) : safe(row.source_type)}</p><p>${safe(row.summary)}</p>
     ${row.evidence_excerpt ? `<h3>原文依据</h3><blockquote>${safe(row.evidence_excerpt)}</blockquote>` : ""}
-    ${row.reference_urls?.length ? `<p>汇编附链接，关联条款待核 · ${row.reference_urls.map(link=>source(link,"查看链接")).join(" · ")}</p>` : ""}
+    ${row.reference_urls?.length ? `<p>补充来源 · ${row.reference_urls.map(link=>source(link,"查看链接")).join(" · ")}</p>` : ""}
     <dl class="details">${fields.map(field=>`<dt>${safe(field.label)}</dt><dd>${displayValue(row[field.field])}</dd>`).join("")}</dl>
     <h3>同一政策的文件与版本</h3>${recordList(relation.map(other=>db.records.find(item=>item.record_id===other)))}
     ${row.supersedes ? `<p>替代记录 · ${safe(row.supersedes.join("、"))}</p>` : ""}`;
@@ -191,15 +193,8 @@ function stats() {
     ${bars("支持对象", "每份资料在适用对象下各计一次。", count(rows,row=>row.target_group))}
     ${bars("高校资源供给模式", "按高校及教育科研组织的实践记录计数。", count(universities,row=>row.support_method))}
     ${bars("四大专题", "按各专题实际收录的资料条数统计。", categories)}
-    ${bars("来源与核验状态", "按正式记录计数。监测线索见最新动态。", count(rows,row=>`${row.source_type} · ${status(row)}`))}
+    ${bars("来源与核验状态", "按正式记录计数。分流记录见数据下载。", count(rows,row=>`${row.source_type} · ${status(row)}`))}
     </div><p class="note">资金规模、单主体上限、实际兑付和词元额度各保留原始单位、适用对象和周期。现有资料没有统一的财政汇总口径。</p>`;
-}
-
-function candidateStatus(item) {
-  if (!item.related_record_ids.length) return "待核验";
-  const official = item.related_record_ids.map(id=>db.records.find(row=>row.record_id===id)).filter(Boolean);
-  const reviewed = official.some(row=>row.last_checked_at >= isoDate(item.versions.at(-1).observed_at));
-  return item.versions.length === 1 || reviewed ? "原文监测" : "版本变动待核验";
 }
 
 function updates() {
@@ -236,7 +231,7 @@ function methods() {
   return `<header class="intro"><h1>关于平台与研究方法</h1><p>AI Resource Accessibility Observatory</p></header>
     <div class="docs">
     <section class="panel"><h2>收录范围</h2><p>收录国内外政府、高校和教育科研组织降低算力、模型和词元使用成本的政策与实践。一般课程发布、商业产品宣传及缺少直接资源供给内容的新闻不计入。</p><p>数据库覆盖 ${countries} 个国家和地区，已具名政府机构 ${government} 家、高校 ${universities} 所。监测入口分布为 ${safe(monitor.map(([label,n])=>`${label} ${n}`).join(" · "))}。</p></section>
-    <section class="panel"><h2>如何核验</h2><p>以政府正式文件、公告和机构服务说明为依据核查政策实际提供的资源。原文未披露的字段保留为空。财务额度保留币种、周期及预算性质。已明示失效、替代的记录保留历史状态。</p><p>自动抓取只生成待核验线索和版本观察。只出现关键词、官方域名或可访问链接，尚不足以确认资料中的政策事实。</p></section>
+    <section class="panel"><h2>如何核验</h2><p>以政府正式文件、公告和机构服务说明为依据核查政策实际提供的资源。原文未披露的字段保留为空。财务额度保留币种、周期及预算性质。已明示失效、替代的记录保留历史状态。</p><p>自动收录须有可追溯的提供方和资源措施或项目进度。机构公告及可核对发文机关的全文转发分别标记，转载只关联一次。只出现关键词、官方域名或可访问链接，尚不足以确认资料中的政策事实。</p></section>
     <section class="panel"><h2>统计口径</h2><p>每份独立资料按记录编号计一次。原文、实施细则、申报通知、补充说明及正式修订分别统计。政策分组编号仅用于关联。每份资料可计入多个适用工具或对象，各类别数量之和可能超过资料总数。</p>
     <p>发布日期、首次收录日期、数据更新时间和网站构建时间分别记录。今日及近 7 日发布指标使用明确到日的资料发布日期。历史资料补录日期单列。</p></section>
     <section class="panel"><h2>原始材料审计</h2><p>第三方原始汇编有 95 行，覆盖 31 个省区市。其中 85 行是政策线索，10 行用于记录原汇编的检索覆盖。全部政策线索可追溯到记录编号。专题同时展示已有资料导入和本站核验记录。导入资料的来源类型基于汇编链接，关键条款仍可复核。</p><p>原汇编综合金额缺乏一致的财政基数和可复算明细。本站保留来源中的年度预算、计划发放额度、资金性质及其他金额口径。</p></section>

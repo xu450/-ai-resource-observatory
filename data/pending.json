@@ -458,7 +458,12 @@
             "status": "待人工复核"
           }
         }
-      ]
+      ],
+      "resolution": {
+        "record_id": "us-nsf-nairr",
+        "reason": "科研征集函引用已有 NAIRR Pilot 算力入口。保留为项目参考，未见新的独立配置条款。",
+        "hash": "988b0eb65b38dff46861553230455147a978dbcb2eefe375f312f8bb9b524c80"
+      }
     },
     "4ef0f52cdbb4597a01555208": {
       "source_url": "https://www.nsf.gov/funding/opportunities/nairr-oc-foundations-operating-national-artificial-intelligence/506437/nsf25-546",
@@ -8756,7 +8761,12 @@
             "status": "待人工复核"
           }
         }
-      ]
+      ],
+      "resolution": {
+        "record_id": "legacy-009",
+        "reason": "与亦庄词元十条的地区、费用基数和 50% 比例一致。即时兑现平台最高 65% 另有适用条件，未见同口径冲突。关联动态，不覆盖既有比例。",
+        "hash": "f72bd97acb01b7e002ad5ce243a54e835cd13fbd28aa6e00f742dabe3e681e3f"
+      }
     },
     "43bb48895dfa3729f6ee1e80": {
       "source_url": "https://it.rutgers.edu/ai/",
@@ -9719,7 +9729,12 @@
           "fingerprint": "e5930f744d44082ea4db12c14e890a00fb20081e6c79cdb67362b86e9e5409c6",
           "observed_at": "2026-12-04T21:28:26+08:00"
         }
-      ]
+      ],
+      "resolution": {
+        "record_id": "hubei-token-2026-28",
+        "reason": "转载页抽取日期 2026-08-27 异常。同标题、同条款摘录，官方落款 11 月 20 日、发布 11 月 25 日。保留日期异常，不据此新增版本或改写日期。",
+        "hash": "6c243cf2ce87672bd11230d0e7151240aa1a01b919865469c50142a69967f343"
+      }
     },
     "6e1aab031ddc06f125d6a49e": {
       "source_url": "https://cloud.baidu.com/article/11238852",
@@ -12222,7 +12237,12 @@
             "status": "待人工复核"
           }
         }
-      ]
+      ],
+      "resolution": {
+        "record_id": "miit-ai-software-2026-209",
+        "reason": "已定位对应文件，原线索仅作关联",
+        "hash": "ccf0592cc95657a1d432ec584f9afe9a7b9e65168577feb0cbb3cdca8bf5676b"
+      }
     },
     "2608c7ab0cc57a48831174df": {
       "source_url": "https://cloud.baidu.com/article/11288454",
@@ -13641,7 +13661,12 @@
             "status": "待人工复核"
           }
         }
-      ]
+      ],
+      "resolution": {
+        "record_id": "shantou-token-rules-2026",
+        "reason": "已定位对应文件，原线索仅作关联",
+        "hash": "7a17ddcd4947588717817e8adaeb016a04870ab6cc4f0ceee7c2b5453edf8ded"
+      }
     },
     "50db28d52601776c9786579c": {
       "source_url": "https://www.zhaozhengce.cn/Policy/Detail/24883",
@@ -13697,7 +13722,12 @@
           "fingerprint": "2b5d6e777680a9a11b03d16edf703f28575d0efc501334192967f990125af7b2",
           "observed_at": "2026-12-11T19:13:01+08:00"
         }
-      ]
+      ],
+      "resolution": {
+        "record_id": "songjiang-compute-2026-third",
+        "reason": "原摘录误取下一篇，已另据松江区数据局通知收录",
+        "hash": "0825d5d708a57b6b3956e9ca4a31bc156e77b4d2ebccd41c8273d077a882680a"
+      }
     },
     "d2cb93908ecbb46d8887ec5e": {
       "source_url": "https://paper.people.com.cn/zgcsb/pc/content/202609/07/content_30179605.html",
@@ -14523,7 +14553,12 @@
       "query": "算力券 模型券 词元券 政策 申报",
       "category_hint": "cn-government",
       "last_processed_at": "2026-12-02T00:01:16+08:00",
-      "processing_status": "failed"
+      "processing_status": "failed",
+      "resolution": {
+        "record_id": "jiangsu-2026-vouchers",
+        "reason": "仅按附件题名关联。库内五部门通知含三项方案，另有存档摘录列明词元券附件名。未核实该转载全文相同，不将其作为独立文件或新增证据。",
+        "hash": null
+      }
     },
     "23d196fb0c4d772cb3f15411": {
       "url": "https://feng.ifeng.com/c/8y02GytH5G8",
@@ -24086,7 +24121,12 @@
       "first_seen_at": "2026-12-11T19:10:57+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 智算券 训力券 申报 兑付",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "resolution": {
+        "record_id": "qingyang-2026-49",
+        "reason": "同一发文转载",
+        "hash": null
+      }
     },
     "11e18414cd5226e3e507d0d4": {
       "url": "https://www.sohu.com/a/1110447996_120684009",
@@ -24152,7 +24192,12 @@
       "first_seen_at": "2026-12-11T19:10:57+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 智算券 训力券 申报 兑付",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "resolution": {
+        "record_id": "qingyang-2026-49",
+        "reason": "同一发文转载",
+        "hash": null
+      }
     },
     "34d0649927f25c8a7db83d0b": {
       "url": "https://www.aigc.cn/120563.html",

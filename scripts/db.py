@@ -27,7 +27,7 @@ CATEGORIES = {
 VERIFIED = "已核验"
 HISTORICAL = "历史政策"
 IMPORTED = "已有资料导入"
-SOURCE_TYPES = {"官方原文", "权威媒体报道", "其他公开来源", "来源待补充"}
+SOURCE_TYPES = {"官方原文", "全文转发", "机构公告", "权威媒体报道", "其他公开来源", "来源待补充"}
 
 
 def now():

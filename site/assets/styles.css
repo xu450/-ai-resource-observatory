@@ -55,7 +55,7 @@ main.shell { padding-block: 28px 52px; min-height: 75vh; }
 .hero-aside { border-left: 1px solid #bccddd; padding-left: 20px; }
 .hero-aside strong { display: block; font-size: .96rem; margin-top: 5px; }
 .eyebrow { color: var(--teal); font-size: .88rem; font-weight: 700; letter-spacing: .08em; margin-bottom: 10px; }
-.metrics { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; margin-bottom: 20px; }
+.metrics { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin-bottom: 20px; }
 .metric, .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 7px; padding: 18px; }
 .metric span { color: var(--muted); font-size: .88rem; }
 .metric strong { color: var(--navy); display: block; font-size: 2rem; line-height: 1.25; font-variant-numeric: tabular-nums; margin: 4px 0; }

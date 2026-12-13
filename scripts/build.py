@@ -11,17 +11,22 @@ from openpyxl import Workbook
 
 from db import CATEGORIES, DATA, LOCAL, ROOT, fields, normalize_url, now, read, records, safe_csv_cell, write
 from validate import validate
-from monitor_status import STATUS
+from triage import preview
 
 
-def package(output, report_path, run_url, previous_site=None):
-    validate()
+def package(output, report_path, run_url, previous_site=None, snapshot=None):
+    folder = snapshot or DATA
+    monitoring = read(folder / "pending.json")
+    rows = (read(folder / "policies.json") + read(folder / "practices.json")) if snapshot else records()
+    if snapshot:
+        validate(official=rows, pending=monitoring)
+    else:
+        validate()
+    routing = preview(monitoring, rows)
     if output.exists() and (not output.is_dir() or not (output / ".observatory-build").is_file()):
         raise ValueError("输出目录已存在且不是本项目生成的构建产物")
-    rows = records()
     dictionary = fields()
     columns = [field["field"] for field in dictionary]
-    monitoring = read(DATA / "pending.json")
     pending = list(monitoring["candidates"].values())
     coverage_path = DATA / "coverage.json"
     coverage = read(coverage_path) if coverage_path.exists() else []
@@ -58,12 +63,14 @@ def package(output, report_path, run_url, previous_site=None):
         downloads = stage / "downloads"
         downloads.mkdir()
         write(stage / "observatory.json", {
+            "triage": {"monitored": routing["monitored"], "counts": routing["counts"]},
             "records": rows, "pending": pending, "dictionary": dictionary, "categories": CATEGORIES,
             "sources": sources, "coverage": coverage, "report": report,
             "search_hits": list(monitoring.get("search_hits", {}).values()), "run_url": run_url, "built_at": now(),
             "last_database_update": last_update,
         })
-        monitor = read(STATUS) if STATUS.is_file() else {}
+        status_path = folder / "monitor-status.json"
+        monitor = read(status_path) if status_path.is_file() else {}
         write(stage / "status.json", {
             "last_database_update": last_update,
             "last_successful_check": monitor.get("last_finished_at"),
@@ -71,6 +78,7 @@ def package(output, report_path, run_url, previous_site=None):
         write(downloads / "records.json", rows)
         write(downloads / "coverage.json", coverage)
         write(downloads / "monitoring.json", {
+            "routing": routing["decisions"],
             "observations": pending, "search_hits": list(monitoring.get("search_hits", {}).values()),
             "source_candidates": list(monitoring.get("source_candidates", {}).values()),
         })
@@ -111,5 +119,6 @@ if __name__ == "__main__":
     parser.add_argument("--report", type=Path, default=LOCAL / "crawl-report.json")
     parser.add_argument("--run-url")
     parser.add_argument("--previous-site", type=Path)
+    parser.add_argument("--snapshot", type=Path, help="只读预览目录，需包含正式库和监测数据")
     args = parser.parse_args()
-    package(args.output.resolve(), args.report, args.run_url, args.previous_site)
+    package(args.output.resolve(), None if args.snapshot else args.report, args.run_url, args.previous_site, args.snapshot)

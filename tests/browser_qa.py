@@ -19,7 +19,7 @@ with sync_playwright() as playwright, tempfile.TemporaryDirectory() as folder:
     page.on("console", lambda message: errors.append(message.text) if message.type == "error" else None)
     page.on("response", lambda response: http_errors.append(response.url) if response.status >= 400 else None)
     page.goto(base, wait_until="networkidle")
-    expect(page.locator(".metric")).to_have_count(4)
+    expect(page.locator(".metric")).to_have_count(6)
     page.screenshot(path=".local/desktop-preview.png", full_page=True)
     for route in ("cn-government","cn-university","world-government","world-university","updates","statistics","downloads","methods"):
         page.goto(f"{base}#{route}")
@@ -33,7 +33,12 @@ with sync_playwright() as playwright, tempfile.TemporaryDirectory() as folder:
         unit = "份政策资料" if category == "cn-government" else "条资料"
         expect(page.locator("#result-count")).to_have_text(f"{expected} {unit}")
     page.goto(f"{base}#home")
-    expect(page.locator(".metric").filter(has_text="全部收录资料").locator("strong")).to_have_text(str(len(records)))
+    expect(page.locator(".metric").filter(has_text="正式收录").locator("strong")).to_have_text(str(len(records)))
+    routing = page.request.get(f"{base}downloads/monitoring.json").json()["routing"]
+    for label, value in [("监测线索", len({d["url"] for d in routing})),
+                         ("待人工复核", sum(d["route"] == "待人工复核" for d in routing))]:
+        card = page.locator(".metric").filter(has=page.get_by_text(label, exact=True))
+        expect(card.locator("strong")).to_have_text(str(value))
     page.goto(f"{base}#statistics")
     chart = page.locator("section.panel").filter(has=page.get_by_role("heading", name="四大专题", exact=True))
     for category, name in categories.items():
@@ -91,7 +96,7 @@ with sync_playwright() as playwright, tempfile.TemporaryDirectory() as folder:
     mobile = browser.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
     mobile.on("pageerror", lambda error: errors.append(str(error)))
     mobile.goto(base, wait_until="networkidle")
-    expect(mobile.locator(".metric")).to_have_count(4)
+    expect(mobile.locator(".metric")).to_have_count(6)
     mobile.screenshot(path=".local/mobile-preview.png", full_page=True)
     for route in ("home", "cn-government", "updates", "statistics"):
         mobile.goto(f"{base}#{route}")

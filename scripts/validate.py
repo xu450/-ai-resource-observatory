@@ -63,9 +63,9 @@ def validate(official=None, pending=None):
                    f"{key} 汇编导入需有追溯编号并保留空核验日期")
             ensure(bool(row["source_url"]) == (row["source_type"] != "来源待补充"), f"{key} 来源链接与类型不一致")
         else:
-            additional = ("institution", "target_group", "evidence_excerpt", "source_url", "last_checked_at")
-            ensure(all(row[name] for name in additional) and (row["source_type"] == "官方原文" and row["verification_status"] in {VERIFIED, HISTORICAL, "自动提取"}
-                        or row["source_type"] == "权威媒体报道" and row["verification_status"] == "权威媒体核验"), f"{key} 缺少人工官方原文核验")
+            additional = ("institution", "evidence_excerpt", "source_url", "last_checked_at")
+            ensure(all(row[name] for name in additional) and (row["source_type"] in {"官方原文", "全文转发", "机构公告"} and row["verification_status"] in {VERIFIED, HISTORICAL, "自动提取"}
+                        or row["source_type"] == "权威媒体报道" and row["verification_status"] == "权威媒体核验"), f"{key} 缺少来源、证据或核验状态")
         if row["source_url"]:
             url = normalize_url(row["source_url"])
             # A compilation can cite one article for several distinct jurisdictions.
@@ -127,6 +127,11 @@ def validate(official=None, pending=None):
     state_keys = {"candidates", "search_hits", "source_candidates"}
     ensure("candidates" in pending and pending.keys() <= state_keys
            and all(isinstance(value, dict) for value in pending.values()), "待核验数据结构无效")
+    for entry in [*pending['candidates'].values(), *pending.get('search_hits', {}).values()]:
+        if 'resolution' in entry:
+            decision = entry['resolution']
+            ensure(decision['record_id'] in ids and decision['reason'] and
+                   (decision['hash'] is None or SHA256.fullmatch(decision['hash'])), '无效的线索归档依据')
     for key, value in pending.get("search_hits", {}).items():
         link = normalize_url(value["url"])
         ensure(key == digest(link)[:24] and urlsplit(link).hostname == value["publisher_domain"]
