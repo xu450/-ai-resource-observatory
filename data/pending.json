@@ -17350,6 +17350,644 @@
           }
         }
       ]
+    },
+    "d3374717f49853ecb0a7098d": {
+      "source_url": "https://thegrantindex.com/guides/ai-grants-for-startups/",
+      "source_id": "global-discovery",
+      "category": "world-government",
+      "institution": "thegrantindex.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-19T19:59:55+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "AI grants for startups in late 2026: cash grants, adoption subsidies and free public compute",
+          "publication_date": "2026-12-01",
+          "format": "HTML",
+          "keywords": [
+            "AI credits",
+            "API credits"
+          ],
+          "excerpt": " Vendor credits are covered in our AI credits guide and our LLM API credits guide . Robotics hardware cal",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "reimburses up to 50%"
+            ],
+            "资金额度": [
+              "funding request must be between £100,000",
+              "budget is €1"
+            ],
+            "支持对象": [
+              "eligibility and ownership rules",
+              "Eligibility follows the Terms of Reference and the EuroHPC Access Policy",
+              "eligibility checker , browse government grants and cash grants and prizes , or compare "
+            ]
+          },
+          "content_sha256": "e96bd38704cae5f2dfc0c6d18003d0099e692f93a13c6e1893d7819ba4f600ef",
+          "fingerprint": "8cce674332ce8048c0c62a3f802e9e9109022faad049771e2b18ceaaa12acc39",
+          "observed_at": "2026-12-19T19:59:55+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-19T20:05:52+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "AI grants for startups in late 2026: cash grants, adoption subsidies and free public compute",
+                "evidence": "AI grants for startups in late 2026: cash grants, adoption subsidies and free public compute"
+              },
+              "institution": {
+                "value": "EuroHPC AI Factories",
+                "evidence": "Free public compute from EuroHPC AI Factories in the EU and NAIRR Pilot start-up projects in the US is the closest thing to a compute grant."
+              },
+              "publication_date": {
+                "value": "2026-12-01",
+                "evidence": "Last updated 2026-12-01"
+              },
+              "instrument_type": {
+                "value": "free public compute",
+                "evidence": "Free public compute from EuroHPC AI Factories in the EU and NAIRR Pilot start-up projects in the US is the closest thing to a compute grant."
+              },
+              "target_group": {
+                "value": "AI companies",
+                "evidence": "This guide covers official non-dilutive cash grants, adoption subsidies and free public compute that The Grant Index lists as open for AI companies."
+              },
+              "support_method": {
+                "value": "Free public compute",
+                "evidence": "Free public compute from EuroHPC AI Factories in the EU and NAIRR Pilot start-up projects in the US is the closest thing to a compute grant."
+              }
+            },
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "ea98afc367db3239be8189e5": {
+      "source_url": "https://www.falak.qa/blogs/knowledge-hub/compute-on-the-table-how-qatar-startups-can-tap-qai-through-qia-and-qdb",
+      "source_id": "global-discovery",
+      "category": "world-government",
+      "institution": "www.falak.qa",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-19T19:59:56+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Compute on the Table: How Qatar Startups Can Tap Qai Through QIA and QDB",
+          "publication_date": "2026-12-03",
+          "format": "HTML",
+          "keywords": [
+            "compute credits",
+            "AI credits"
+          ],
+          "excerpt": "r founders is the Startup Qatar AI Compute Credits programme, run under Invest Qatar's Startup Qatar init",
+          "attachments": [],
+          "field_signals": {
+            "支持对象": [
+              "eligibility criteria are: A registered startup or incorporated company with current or ",
+              "eligibility criteria and check each one honestly, especially local development operatio"
+            ]
+          },
+          "content_sha256": "efcb1ba5e7fb3f3fae1ff65347c1a7d3a9b14af4fae7981070f9cdcf92f64eb4",
+          "fingerprint": "096b1aa55e93a712340b1eec723bb2b4ef299ee01d54c3a23775a39804c21a37",
+          "observed_at": "2026-12-19T19:59:56+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-19T20:04:31+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "Compute on the Table: How Qatar Startups Can Tap Qai Through QIA and QDB",
+                "evidence": "Compute on the Table: How Qatar Startups Can Tap Qai Through QIA and QDB"
+              },
+              "institution": {
+                "value": "Qatar Development Bank",
+                "evidence": "QIA and Qatar Development Bank said they would partner to offer compute power provided by Qai"
+              },
+              "publication_date": {
+                "value": "Dec 03, 2026",
+                "evidence": "Dec 03, 2026 by Falak"
+              },
+              "instrument_type": {
+                "value": "Startup Qatar AI Compute Credits programme",
+                "evidence": "The practical route for founders is the Startup Qatar AI Compute Credits programme, run under Invest Qatar's Startup Qatar initiative, with applications taken through F6S."
+              },
+              "target_group": {
+                "value": "Qatar-based startups and those planning to relocate or expand to Qatar in the near term",
+                "evidence": "The programme page describes the scheme as supporting Qatar-based startups and those planning to relocate or expand to Qatar in the near term."
+              },
+              "support_method": {
+                "value": "Capped compute credits: subsidised access to GPU and AI-optimised cloud environments",
+                "evidence": "Capped compute credits: subsidised access to GPU and AI-optimised cloud environments."
+              }
+            },
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "d6f4d94580e43c02f261fb6d": {
+      "source_url": "https://af.net/realtime/brazils-gaidly-secures-pre-seed-funding-via-10m-google-monashees-fund/",
+      "source_id": "global-discovery",
+      "category": "world-government",
+      "institution": "af.net",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-19T20:00:00+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Brazil's Gaidly Secures Pre-Seed Funding via $10M Google-Monashees Fund",
+          "publication_date": "2026-12-03",
+          "format": "HTML",
+          "keywords": [
+            "compute voucher",
+            "compute credits"
+          ],
+          "excerpt": "ning fiat capital with proprietary compute vouchers—that is rapidly becoming the de facto prerequisite fo",
+          "attachments": [],
+          "field_signals": {
+            "资金额度": [
+              "Funding via $10"
+            ]
+          },
+          "content_sha256": "301e1e253c3994ee6f411967ce2ada017a5a1a55363d3eec7e5d52cd790fcc5e",
+          "fingerprint": "c841b33d7dc934ebdcfcf8dfa34726c782fb592f3744f9bc8f2cf94e689ae553",
+          "observed_at": "2026-12-19T20:00:00+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-19T20:04:35+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "25d427f6e51ee36e43817cc7": {
+      "source_url": "https://thegrantindex.com/country/saudi-arabia/",
+      "source_id": "global-discovery",
+      "category": "world-government",
+      "institution": "thegrantindex.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-19T20:00:01+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "All 16 startup grants open in Saudi Arabia (2026)",
+          "publication_date": "2026-12-18",
+          "format": "HTML",
+          "keywords": [
+            "API credits"
+          ],
+          "excerpt": "p Program Isaacus US$5,000 in free API credits for the first four months plus 50% off model usage for 12 ",
+          "attachments": [],
+          "field_signals": {
+            "支持对象": [
+              "eligibility checker filters all of them for your company",
+              "eligibility and timeline · Startup grants in MENA (2026): Egypt to the UAE National and",
+              "eligibility) 17 countries Paused: next round TBA 2026-10-23 Google for Startups Growth"
+            ]
+          },
+          "content_sha256": "7fe5a5e62c29fb3dcb81fd2e983771028481b43c9749f574086e07b500a1d623",
+          "fingerprint": "9e0b8b6fe23b1d9fe72e77afc269951bd3c45c3f3af53ce4c4bfe8e5644f6549",
+          "observed_at": "2026-12-19T20:00:01+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-19T20:03:18+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "All 16 startup grants open in Saudi Arabia (2026)",
+                "evidence": "All 16 startup grants open in Saudi Arabia (2026)"
+              },
+              "institution": {
+                "value": "Research, Development and Innovation Authority (RDIA)",
+                "evidence": "2 of them come from Research, Development and Innovation Authority (RDIA)"
+              },
+              "publication_date": {
+                "value": "2026-12-18",
+                "evidence": "Updated 2026-12-18"
+              },
+              "instrument_type": {
+                "value": "AI Models & APIs",
+                "evidence": "AI Models & APIs (1)"
+              },
+              "target_group": {
+                "value": "startups in Saudi Arabia",
+                "evidence": "16 programs open to startups in Saudi Arabia"
+              },
+              "support_method": {
+                "value": "US$5,000 in free API credits for the first four months plus 50% off model usage for 12 months",
+                "evidence": "US$5,000 in free API credits for the first four months plus 50% off model usage for 12 months"
+              },
+              "subsidy_ratio": {
+                "value": "50% off model usage for 12 months",
+                "evidence": "plus 50% off model usage for 12 months"
+              },
+              "subsidy_cap": {
+                "value": "US$5,000",
+                "evidence": "US$5,000 in free API credits"
+              },
+              "quota_period": {
+                "value": "the first four months",
+                "evidence": "free API credits for the first four months"
+              },
+              "policy_status": {
+                "value": "Open",
+                "evidence": "23 countries Open 2026-12-04"
+              }
+            },
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "9fb72e002b31f4d0bb213b85": {
+      "source_url": "https://grantedai.com/grants/lingua-africa-microsoft-ai-for-good-lab-masakhane-afri-898b32ac",
+      "source_id": "global-discovery",
+      "category": "world-government",
+      "institution": "grantedai.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-19T20:00:04+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "LINGUA Africa",
+          "publication_date": "2026-12-05",
+          "format": "HTML",
+          "keywords": [
+            "compute credits"
+          ],
+          "excerpt": "reation (up to $50K cash plus $50K compute credits), model and tool development (up to $100K cash plus $1",
+          "attachments": [],
+          "field_signals": {
+            "资金额度": [
+              "funding (ranging from $50,000"
+            ],
+            "支持对象": [
+              "Eligible applicants include nonprofits, universities, research institutes, startups, and cultur",
+              "Eligibility Nonprofits, universities, and organizations focused on African languages",
+              "Eligibility Requirements Nonprofits, universities, and organizations focused on African"
+            ]
+          },
+          "content_sha256": "08153e8d9166a3084e2b5e7f474b147aee691c7db47e416e05ec314be09f1641",
+          "fingerprint": "158f14e9be2a5b11d692b8185fb6d286df5e49490a21404e6406a71324a9b4ae",
+          "observed_at": "2026-12-19T20:00:04+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-19T20:03:53+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "LINGUA Africa",
+                "evidence": "LINGUA Africa supports data creation (up to $50K cash plus $50K compute credits)"
+              },
+              "institution": {
+                "value": "Microsoft AI for Good Lab",
+                "evidence": "LINGUA Open Call is a grant from Microsoft AI for Good Lab that funds projects building inclusive AI language resources for underrepresented African languages."
+              },
+              "instrument_type": {
+                "value": "grant",
+                "evidence": "LINGUA Open Call is a grant from Microsoft AI for Good Lab"
+              },
+              "target_group": {
+                "value": "nonprofits, universities, research institutes, startups, and cultural organizations globally",
+                "evidence": "Eligible applicants include nonprofits, universities, research institutes, startups, and cultural organizations globally, provided projects meaningfully partner with Africa-based institutions."
+              },
+              "support_method": {
+                "value": "$50K cash plus $50K compute credits",
+                "evidence": "LINGUA Africa supports data creation (up to $50K cash plus $50K compute credits)"
+              },
+              "subsidy_cap": {
+                "value": "up to $250K cash plus $400K compute credits",
+                "evidence": "real-world sectoral applications (up to $250K cash plus $400K compute credits)"
+              },
+              "funding_source": {
+                "value": "Gates Foundation, Google.org, and the Masakhane African Languages Hub",
+                "evidence": "Launched in partnership with the Gates Foundation, Google.org, and the Masakhane African Languages Hub"
+              },
+              "policy_status": {
+                "value": "Not accepting applications",
+                "evidence": "Not accepting applications This opportunity is not accepting applications."
+              }
+            },
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "9b4d578940b2681de93b621e": {
+      "source_url": "https://www.femaleswitch.com/aiden_ai_app/tpost/ai-accelerators-asia",
+      "source_id": "global-discovery",
+      "category": "world-government",
+      "institution": "www.femaleswitch.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-19T20:00:08+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "AI Accelerators in Asia 2027: 16 Programmes for AI Startups in Singapore, India, Taiwan, China, Hong Kong, Korea and Japan",
+          "publication_date": "2026-12-05",
+          "format": "HTML",
+          "keywords": [
+            "AI credits"
+          ],
+          "excerpt": "cryptography, and offers cloud and AI credits from partners such as Google Cloud, AWS, Microsoft, Anthrop",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "e89fd856cb496d74c527b78cf9e0e67e8d8e8b5bb8ef8a4e1e930edb93483dfd",
+          "fingerprint": "12c5817bdb22ae46a5494ea16880fa23cd3433ee7c8e743411018455de7602b6",
+          "observed_at": "2026-12-19T20:00:08+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-19T20:07:04+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "c8fcac3e166c3cf9f93d22b0": {
+      "source_url": "https://felloai.com/chatgpt-for-academic-researchers/",
+      "source_id": "global-discovery",
+      "category": "world-university",
+      "institution": "felloai.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-19T20:00:12+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "ChatGPT for Academic Researchers: Who Qualifies and How to Apply",
+          "publication_date": "2026-08-02",
+          "format": "HTML",
+          "keywords": [
+            "API credits",
+            "ChatGPT Edu"
+          ],
+          "excerpt": "nt is $0 for its term but excludes API credits and extra seats, and it does not simply continue : OpenAI ",
+          "attachments": [],
+          "field_signals": {
+            "支持对象": [
+              "eligibility is far narrower than the headlines suggest, and the new grants are smaller ",
+              "eligibility list: ask ChatGPT to summarise a paper, then put the same question to Claud"
+            ]
+          },
+          "content_sha256": "fddfdf1c5cc8219673be98e67662c0e3257735fa2fd512b983e6f77b892ddf8e",
+          "fingerprint": "3bae0dfa3331b644b72f10f55506674aff4a016312a581e8f0962b04fa08ec6f",
+          "observed_at": "2026-12-19T20:00:12+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-19T20:06:29+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "c8c590d7fbe3d2df74e515e1": {
+      "source_url": "https://aiplandiff.com/ai-subscription-comparison",
+      "source_id": "global-discovery",
+      "category": "world-university",
+      "institution": "aiplandiff.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-19T20:00:21+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "AI subscription comparison: how much usage each plan buys",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "API credits"
+          ],
+          "excerpt": "ltra. At $100 and $200 they bundle API credits equal to the plan price, so the subscription can cost clos",
+          "attachments": [],
+          "field_signals": {
+            "资金额度": [
+              "budget Google Google AI Pro $19.99"
+            ]
+          },
+          "content_sha256": "5b8224f5c8f84cd6699bda5297811c756e006fdea17f9cd84abcf501861e2257",
+          "fingerprint": "d09f2a66be890b8858c17d30334924f800052d0aa3227cbace7f5a2626c1e812",
+          "observed_at": "2026-12-19T20:00:21+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-19T20:02:43+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "05fa55f3534143b89e4565ef": {
+      "source_url": "https://feng.ifeng.com/c/8yYW8eTxin8",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "feng.ifeng.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-19T20:00:36+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "给OPC发算力“口粮”，江苏“三张券”为青年AI创业托底_大风号_凤凰网",
+          "publication_date": "2026-12-03",
+          "format": "HTML",
+          "keywords": [
+            "模型券",
+            "词元券",
+            "Token券",
+            "语料券",
+            "算力补贴"
+          ],
+          "excerpt": "“对我们OPC创业者来说，Token券最核心的价值就是降本。”爱力（化名）是入驻南京FLOWARY・OPC国际青年社区的创业者，主打AI影片、动漫、商业广告制作，是一名AIGC个人创作者。他近期完成一人公司的注",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "支持标准上，省市支持总额原则上不超过实际支付费用的 50%",
+              "支持总额原则上不超过实际支付费用的 50%",
+              "支持标准为按实际研发投入支出的 30%"
+            ]
+          },
+          "content_sha256": "26ba88d47c947d5c18ce01e1f4eedeecb7f30b1ce27dfe532b59b7aa4948132b",
+          "fingerprint": "2b32193f27631661c8bdb83c4b4e52e128e787d8651c3c666e3780f4a8754021",
+          "observed_at": "2026-12-19T20:00:36+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-19T20:05:15+08:00",
+            "relevant": true,
+            "fields": {
+              "institution": {
+                "value": "江苏",
+                "evidence": "今年9月，江苏推出词元（Token）券、语料券、模型券，面向在省内经营的企业、高校院所及OPC。"
+              },
+              "instrument_type": {
+                "value": "词元（Token）券、语料券、模型券",
+                "evidence": "今年9月，江苏推出词元（Token）券、语料券、模型券，面向在省内经营的企业、高校院所及OPC。"
+              },
+              "target_group": {
+                "value": "在省内经营的企业、高校院所及OPC",
+                "evidence": "面向在省内经营的企业、高校院所及OPC。"
+              },
+              "support_method": {
+                "value": "省市支持总额原则上不超过实际支付费用的 50%",
+                "evidence": "在支持标准上，省市支持总额原则上不超过实际支付费用的 50% ，单个主体支持上限不超过 500万元"
+              },
+              "subsidy_ratio": {
+                "value": "50%",
+                "evidence": "省市支持总额原则上不超过实际支付费用的 50%"
+              },
+              "subsidy_cap": {
+                "value": "500万元",
+                "evidence": "单个主体支持上限不超过 500万元"
+              },
+              "budget": {
+                "value": "300余万元",
+                "evidence": "涉及补贴总金额 300余万元"
+              },
+              "funding_source": {
+                "value": "省级财政",
+                "evidence": "省级财政按不超过各设区市实际兑付总额的 50% 给予支持。"
+              },
+              "policy_status": {
+                "value": "目前还在申请阶段",
+                "evidence": "“目前还在申请阶段，如果能成功申领到这部分算力补贴，对我们这类小型OPC企业来说，能节省一笔不小的开支，是非常实在的扶持。”"
+              }
+            },
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "c04b9c600116c497b8db6fc4": {
+      "source_url": "https://news.qq.com/rain/a/20261202A04GDP00",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "news.qq.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-19T20:00:46+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "算力超市，让用户省钱又省心",
+          "publication_date": "2026-12-02",
+          "format": "HTML",
+          "keywords": [
+            "算力券"
+          ],
+          "excerpt": "成了最大开销。”他说，好在今年4月，他通过街道OPC社区评审，拿到了 算力券 和免费工位。 算力券 直接抵扣Token消耗，工位免去了场地租金。 “算力不算便宜。”对邵圣熙来说，能从“用不起”到“用得上”，已经",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "45a873d2bb84cbb2ceb8e4f86f42f5e827243adb4e6453b5cae0d44c8ccecc2e",
+          "fingerprint": "40b8b0fe9c3be14474fbfa76189d42f5617f1d9e1cd127aa0027671611f33ce9",
+          "observed_at": "2026-12-19T20:00:46+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-19T20:08:27+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "算力超市，让用户省钱又省心",
+                "evidence": "算力超市，让用户省钱又省心 人民网 2026-12-02 06:31 发布于 北京"
+              },
+              "institution": {
+                "value": "工业和信息化部办公厅",
+                "evidence": "今年3月，工业和信息化部办公厅印发通知，组织开展普惠算力赋能中小企业发展专项行动"
+              },
+              "publication_date": {
+                "value": "2026-12-02",
+                "evidence": "人民网 2026-12-02 06:31 发布于 北京"
+              },
+              "instrument_type": {
+                "value": "算力券",
+                "evidence": "拿到了 算力券 和免费工位。 算力券 直接抵扣Token消耗"
+              },
+              "target_group": {
+                "value": "中小企业",
+                "evidence": "组织开展普惠算力赋能中小企业发展专项行动"
+              },
+              "support_method": {
+                "value": "算力券",
+                "evidence": "以 算力券 、公共平台等方式降低中小企业使用门槛"
+              },
+              "policy_status": {
+                "value": "组织开展普惠算力赋能中小企业发展专项行动",
+                "evidence": "今年3月，工业和信息化部办公厅印发通知，组织开展普惠算力赋能中小企业发展专项行动"
+              }
+            },
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "c19c8387b443504b5d5e0151": {
+      "source_url": "http://www.zj.xinhuanet.com/20261203/c76462576a73489bbf2c313b9b781dc5/c.html",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "www.zj.xinhuanet.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-19T20:00:58+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "算力超市，让用户省钱又省心",
+          "publication_date": "2026-12-03",
+          "format": "HTML",
+          "keywords": [
+            "算力券"
+          ],
+          "excerpt": "而成了最大开销。”他说，好在今年4月，他通过街道OPC社区评审，拿到了算力券和免费工位。算力券直接抵扣Token消耗，工位免去了场地租金。 “算力不算便宜。”对邵圣熙来说，能从“用不起”到“用得上”，已经算往前",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "273afe57467aa0cfa414444a68003b8ee61128b67cb589027a77b51657f8bae1",
+          "fingerprint": "eed1ae2a2f8d21c6e25e50175dfc6c952ac045bc1142e4a91e5a975a80ef78bc",
+          "observed_at": "2026-12-19T20:00:58+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-19T20:07:44+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "算力超市，让用户省钱又省心",
+                "evidence": "算力超市，让用户省钱又省心"
+              },
+              "institution": {
+                "value": "杭州市算力资源调度服务平台",
+                "evidence": "杭州市算力资源调度服务平台，于2025年3月13日正式上线运行"
+              },
+              "publication_date": {
+                "value": "2026-12-03 09:20:16",
+                "evidence": "2026-12-03 09:20:16 来源：人民日报"
+              },
+              "instrument_type": {
+                "value": "算力券",
+                "evidence": "还有额外的杭州市算力券补贴，成本进一步降低"
+              },
+              "target_group": {
+                "value": "中小企业",
+                "evidence": "算力超市，让用户省钱又省心 字体： 小 中 大 分享到： 算力超市，让用户省钱又省心"
+              },
+              "support_method": {
+                "value": "算力券直接抵扣Token消耗",
+                "evidence": "拿到了算力券和免费工位。算力券直接抵扣Token消耗，工位免去了场地租金"
+              }
+            },
+            "status": "已提取"
+          }
+        }
+      ]
     }
   },
   "search_hits": {
@@ -25261,7 +25899,7 @@
       "discovery_channel": "Tavily",
       "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-18T13:18:21+08:00",
+      "last_processed_at": "2026-12-19T20:00:50+08:00",
       "processing_status": "ok"
     },
     "9656666f8bff61abdd7c457c": {
@@ -25300,7 +25938,7 @@
       "discovery_channel": "Tavily",
       "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-18T13:18:24+08:00",
+      "last_processed_at": "2026-12-19T20:00:53+08:00",
       "processing_status": "ok"
     },
     "aa5a0846b9a6d16e464e7221": {
@@ -25430,7 +26068,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-18T13:18:11+08:00",
+      "last_processed_at": "2026-12-19T20:00:44+08:00",
       "processing_status": "ok"
     },
     "83353d6cbde56efc26b347b1": {
@@ -25456,7 +26094,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-18T13:18:12+08:00",
+      "last_processed_at": "2026-12-19T20:00:45+08:00",
       "processing_status": "ok"
     },
     "3312afbaad558483097a9a10": {
@@ -25469,7 +26107,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-18T13:18:19+08:00",
+      "last_processed_at": "2026-12-19T20:00:49+08:00",
       "processing_status": "ok"
     },
     "26ba1af5118159a6493ac13a": {
@@ -25625,7 +26263,7 @@
       "discovery_channel": "Tavily",
       "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-18T13:18:04+08:00",
+      "last_processed_at": "2026-12-19T20:00:38+08:00",
       "processing_status": "partial"
     },
     "d78ddf28c1c1c45313c24795": {
@@ -25871,7 +26509,9 @@
       "first_seen_at": "2026-12-07T22:13:51+08:00",
       "discovery_channel": "Tavily",
       "query": "高校 信息化 免费 大模型 API Token 额度",
-      "category_hint": "cn-university"
+      "category_hint": "cn-university",
+      "last_processed_at": "2026-12-19T19:59:53+08:00",
+      "processing_status": "ok"
     },
     "be1d23e54c71ef9a8fb3a38b": {
       "url": "https://thegrantindex.com/guides/ai-grants-for-startups",
@@ -25882,7 +26522,9 @@
       "first_seen_at": "2026-12-07T22:13:52+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-19T19:59:55+08:00",
+      "processing_status": "ok"
     },
     "ea98afc367db3239be8189e5": {
       "url": "https://www.falak.qa/blogs/knowledge-hub/compute-on-the-table-how-qatar-startups-can-tap-qai-through-qia-and-qdb",
@@ -25893,7 +26535,9 @@
       "first_seen_at": "2026-12-07T22:13:52+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-19T19:59:56+08:00",
+      "processing_status": "ok"
     },
     "cf8a0514502ddfbc2241d58a": {
       "url": "https://thegrantindex.com/country/united-arab-emirates",
@@ -25904,7 +26548,9 @@
       "first_seen_at": "2026-12-07T22:13:52+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-19T19:59:57+08:00",
+      "processing_status": "ok"
     },
     "41ee0710f543358f68a31235": {
       "url": "https://af.net/realtime/brazils-gaidly-secures-pre-seed-funding-via-10m-google-monashees-fund",
@@ -25915,7 +26561,9 @@
       "first_seen_at": "2026-12-07T22:13:52+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-19T20:00:00+08:00",
+      "processing_status": "ok"
     },
     "e0212c8573b548e3988f3721": {
       "url": "https://thegrantindex.com/country/saudi-arabia",
@@ -25926,7 +26574,9 @@
       "first_seen_at": "2026-12-07T22:13:52+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-19T20:00:01+08:00",
+      "processing_status": "ok"
     },
     "9fb72e002b31f4d0bb213b85": {
       "url": "https://grantedai.com/grants/lingua-africa-microsoft-ai-for-good-lab-masakhane-afri-898b32ac",
@@ -25937,7 +26587,9 @@
       "first_seen_at": "2026-12-07T22:13:52+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-19T20:00:04+08:00",
+      "processing_status": "ok"
     },
     "f84293acb05c10efb45b5ea9": {
       "url": "https://1stop-connect.vip/blogs/blog-ai-company-formation",
@@ -25948,7 +26600,9 @@
       "first_seen_at": "2026-12-07T22:13:52+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-19T20:00:04+08:00",
+      "processing_status": "failed"
     },
     "8091563abb68da132f57aee6": {
       "url": "https://www.cscafrica.com/article/nvidias-admission-of-chip-tracking-failure-deepens-africas-ai-compute-lockout",
@@ -25959,7 +26613,9 @@
       "first_seen_at": "2026-12-07T22:13:52+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-19T20:00:06+08:00",
+      "processing_status": "ok"
     },
     "9b4d578940b2681de93b621e": {
       "url": "https://www.femaleswitch.com/aiden_ai_app/tpost/ai-accelerators-asia",
@@ -25970,7 +26626,9 @@
       "first_seen_at": "2026-12-07T22:13:52+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-19T20:00:08+08:00",
+      "processing_status": "ok"
     },
     "b123afcac58323990e49f5b6": {
       "url": "https://ceomiddleeastmagazine.com/emerging-uae-ai-startups-2026",
@@ -25981,7 +26639,9 @@
       "first_seen_at": "2026-12-07T22:13:52+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-19T20:00:10+08:00",
+      "processing_status": "ok"
     },
     "4bb90ef3793a8171e5d55f4d": {
       "url": "https://felloai.com/chatgpt-for-academic-researchers",
@@ -25992,7 +26652,9 @@
       "first_seen_at": "2026-12-07T22:13:53+08:00",
       "discovery_channel": "Tavily",
       "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2026-12-19T20:00:12+08:00",
+      "processing_status": "ok"
     },
     "701fe2d4f958bd313b7e3656": {
       "url": "https://coldiq.com/university/chatgpt/claude-vs-chatgpt-vs-gemini",
@@ -26003,7 +26665,9 @@
       "first_seen_at": "2026-12-07T22:13:53+08:00",
       "discovery_channel": "Tavily",
       "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2026-12-19T20:00:17+08:00",
+      "processing_status": "ok"
     },
     "c8c590d7fbe3d2df74e515e1": {
       "url": "https://aiplandiff.com/ai-subscription-comparison",
@@ -26014,7 +26678,9 @@
       "first_seen_at": "2026-12-07T22:13:53+08:00",
       "discovery_channel": "Tavily",
       "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2026-12-19T20:00:21+08:00",
+      "processing_status": "ok"
     },
     "914d8aaa7e9aedca40d986d2": {
       "url": "https://www.purdue.edu/ai/enterprise-ai-toolkit",
@@ -26026,7 +26692,7 @@
       "discovery_channel": "Tavily",
       "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-18T13:18:02+08:00",
+      "last_processed_at": "2026-12-19T20:00:34+08:00",
       "processing_status": "ok"
     },
     "05fa55f3534143b89e4565ef": {
@@ -26038,7 +26704,9 @@
       "first_seen_at": "2026-12-08T09:57:52+08:00",
       "discovery_channel": "Tavily",
       "query": "公共算力服务 人工智能应用补贴 创业 中小企业",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-12-19T20:00:36+08:00",
+      "processing_status": "ok"
     },
     "c04b9c600116c497b8db6fc4": {
       "url": "https://news.qq.com/rain/a/20261202A04GDP00",
@@ -26049,7 +26717,9 @@
       "first_seen_at": "2026-12-08T09:57:52+08:00",
       "discovery_channel": "Tavily",
       "query": "公共算力服务 人工智能应用补贴 创业 中小企业",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-12-19T20:00:46+08:00",
+      "processing_status": "ok"
     },
     "c19c8387b443504b5d5e0151": {
       "url": "http://www.zj.xinhuanet.com/20261203/c76462576a73489bbf2c313b9b781dc5/c.html",
@@ -26060,7 +26730,9 @@
       "first_seen_at": "2026-12-08T09:57:52+08:00",
       "discovery_channel": "Tavily",
       "query": "公共算力服务 人工智能应用补贴 创业 中小企业",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-12-19T20:00:58+08:00",
+      "processing_status": "ok"
     },
     "33a985878d8b28f2780a1482": {
       "url": "https://www.sohu.com/a/1111618183_211762",
@@ -26127,7 +26799,7 @@
       "discovery_channel": "Tavily",
       "query": "公共算力服务 人工智能应用补贴 创业 中小企业",
       "category_hint": "cn-government",
-      "last_processed_at": "2026-12-18T13:17:55+08:00",
+      "last_processed_at": "2026-12-19T20:00:28+08:00",
       "processing_status": "ok"
     },
     "2666366e01fae9cc60f01b06": {
@@ -26252,7 +26924,7 @@
       "discovery_channel": "Tavily",
       "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-18T13:17:38+08:00",
+      "last_processed_at": "2026-12-19T20:00:13+08:00",
       "processing_status": "ok"
     },
     "dacb8e0bc6aed16a0378c5ac": {
@@ -26265,7 +26937,7 @@
       "discovery_channel": "Tavily",
       "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-18T13:17:40+08:00",
+      "last_processed_at": "2026-12-19T20:00:14+08:00",
       "processing_status": "failed"
     },
     "16cfa76ec130b8405cd6bdfb": {
@@ -26278,7 +26950,7 @@
       "discovery_channel": "Tavily",
       "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-18T13:17:42+08:00",
+      "last_processed_at": "2026-12-19T20:00:15+08:00",
       "processing_status": "ok"
     },
     "1a4ef897faf14f484f12001e": {
@@ -26291,7 +26963,7 @@
       "discovery_channel": "Tavily",
       "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-18T13:17:43+08:00",
+      "last_processed_at": "2026-12-19T20:00:18+08:00",
       "processing_status": "ok"
     },
     "28387ab712d8d558c61cc22e": {
@@ -26304,7 +26976,7 @@
       "discovery_channel": "Tavily",
       "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-18T13:17:46+08:00",
+      "last_processed_at": "2026-12-19T20:00:18+08:00",
       "processing_status": "failed"
     },
     "ed7fac8cf198cefcdbdcfffe": {
@@ -26317,7 +26989,7 @@
       "discovery_channel": "Tavily",
       "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-18T13:17:47+08:00",
+      "last_processed_at": "2026-12-19T20:00:19+08:00",
       "processing_status": "ok"
     },
     "b225717d11ec35d768ed2193": {
@@ -26330,7 +27002,7 @@
       "discovery_channel": "Tavily",
       "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-18T13:17:49+08:00",
+      "last_processed_at": "2026-12-19T20:00:22+08:00",
       "processing_status": "ok"
     },
     "8041b7567521ff54d53093d8": {
@@ -31430,7 +32102,7 @@
       "discovery_channel": "Tavily",
       "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
       "category_hint": "world-government",
-      "last_processed_at": "2026-12-18T13:17:20+08:00",
+      "last_processed_at": "2026-12-19T19:59:49+08:00",
       "processing_status": "ok"
     },
     "b5771056030d5ca0826cc7af": {
@@ -31454,7 +32126,7 @@
       "discovery_channel": "Tavily",
       "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
       "category_hint": "world-government",
-      "last_processed_at": "2026-12-18T13:17:21+08:00",
+      "last_processed_at": "2026-12-19T19:59:50+08:00",
       "processing_status": "ok"
     },
     "0b435078c3bd48b265fa9306": {
@@ -31522,7 +32194,7 @@
       "discovery_channel": "Tavily",
       "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-18T13:17:18+08:00",
+      "last_processed_at": "2026-12-19T19:59:47+08:00",
       "processing_status": "failed"
     },
     "bc54906e0a0996ce21895cb4": {
@@ -31579,7 +32251,7 @@
       "discovery_channel": "Tavily",
       "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-18T13:17:18+08:00",
+      "last_processed_at": "2026-12-19T19:59:47+08:00",
       "processing_status": "failed"
     },
     "e51837a5350a7a0f5b3e3b28": {
@@ -32497,6 +33169,226 @@
       "category_hint": "world-university",
       "last_processed_at": "2026-12-19T13:06:01+08:00",
       "processing_status": "ok"
+    },
+    "fd876cb909185176d9106020": {
+      "url": "https://finance.sina.cn/2026-12-12/detail-inkcweqp4363407.d.html?cid=76729&node_id=76729&oid=%E7%88%B1%E9%A9%AC%E4%BB%95%E5%93%AA%E9%87%8C%E4%B9%B0%E5%A5%BD%E6%8B%BF%E5%8C%85%E4%BE%BF%E5%AE%9C%E3%80%8E%E5%BE%AE%E4%BF%A111582001%E3%80%8Fnp7b&vt=4",
+      "title": "海南推出算力券，单家企业年度最高补贴200万元|智能算力|海南省|财政资金|发改委|政策_手机新浪网",
+      "publisher_domain": "finance.sina.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:44+08:00",
+      "discovery_channel": "Tavily",
+      "query": "算力券 智算券 训力券 申报 兑付",
+      "category_hint": "cn-government"
+    },
+    "346734f272b1a71b4121404c": {
+      "url": "https://idcjifang.com/news/detail/policy-cn-qingyang-compute-token-voucher-upgrade-2026",
+      "title": "庆阳升级「东数西算」算力券词元券：每万 P 兑付 500 万元、不设上限，清洁能源占比须≥90% · IDC机房网",
+      "publisher_domain": "idcjifang.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:44+08:00",
+      "discovery_channel": "Tavily",
+      "query": "算力券 智算券 训力券 申报 兑付",
+      "category_hint": "cn-government"
+    },
+    "4c18243279fb6dc2841b77b1": {
+      "url": "https://www.sohu.com/a/1113966174_122033970",
+      "title": "高校每周发放1亿红包给师生_Token_资源_教育",
+      "publisher_domain": "www.sohu.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:45+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 信息化 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "8675259282ba5d74edd8dfc0": {
+      "url": "https://www.163.com/dy/article/LDUNBR3P0514BE2Q.html",
+      "title": "高校给师生发“红包”，每周1亿|学校|教育|全校|陈向东|新生开学典礼_网易订阅",
+      "publisher_domain": "www.163.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:45+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 信息化 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "02d41e6057cebe32b2a6c647": {
+      "url": "https://x.com/AlexUseAI/article/2132777967558484229",
+      "title": "2026 年 12 月免费大模型额度清单：官方 API + 中转站，一篇领明白",
+      "publisher_domain": "x.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:45+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 信息化 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "cb29f0b1ecff7615913b94be": {
+      "url": "https://www.csdn.net/detail/weixin_33508411/251227",
+      "title": "缓存命中率实战：大模型API省钱的核心参数 - CSDN",
+      "publisher_domain": "www.csdn.net",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:45+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 信息化 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "40b50b4f2966247333e3adf9": {
+      "url": "https://www.africa-newsroom.com/press/cassava-technologies-and-artificial-intelligence-ai-skills-and-compute-africa-foundation-launch-the-africa-aipreneur-prize-to-back-the-most-compelling-artificial-intelligence-ai-innovators-on-the-continent?lang=en",
+      "title": "APO Group - Africa Newsroom / Press release | Cassava Technologies and Artificial Intelligence (AI) Skills and Compute Africa Foundation launch the Africa AiPreneur Prize to back the most compelling Artificial Intelligence (AI) innovators on the cont",
+      "publisher_domain": "www.africa-newsroom.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:45+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits grants startups public research Asia Africa Middle East",
+      "category_hint": "world-government"
+    },
+    "987de46296d33bada97df8b2": {
+      "url": "https://www.news18.com/india/ai-compute-access-partnership-youth-training-startup-fund-pm-modi-pushes-3-new-initiatives-at-g20-10468847.html",
+      "title": "AI Compute Access Partnership, Youth Training & Startup Fund: PM Modi Pushes 3 New Initiatives At G20 | India News - News18",
+      "publisher_domain": "www.news18.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:45+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits grants startups public research Asia Africa Middle East",
+      "category_hint": "world-government"
+    },
+    "89bd3af20e34447b17d8353a": {
+      "url": "https://www.youtube.com/watch?v=X5fCSWMjef0",
+      "title": "BIG MOVE: PM Modi Asks the G20 to Fund AI Compute for the Global South - India Offers Its Own",
+      "publisher_domain": "www.youtube.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:45+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits grants startups public research Asia Africa Middle East",
+      "category_hint": "world-government"
+    },
+    "25903e74895ae73aee83544f": {
+      "url": "https://www.snsinsider.com/blogs/sovereign-ai-infrastructure-industry",
+      "title": "Sovereign AI Infrastructure Market Growth, Share and Trends",
+      "publisher_domain": "www.snsinsider.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:45+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits grants startups public research Asia Africa Middle East",
+      "category_hint": "world-government"
+    },
+    "209bf8dab73f81538233ad84": {
+      "url": "https://au-startups.com/news/south-africa-openai-ai-hub-bet",
+      "title": "South Africa Engages OpenAI on Public Sector AI and Infrastructure Hub Plans · AU-Startups",
+      "publisher_domain": "au-startups.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:45+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits grants startups public research Asia Africa Middle East",
+      "category_hint": "world-government"
+    },
+    "50a82b47f242ff128a0e6155": {
+      "url": "https://verifiedpakistan.com/gsma-opens-250000-ai-innovation-fund-for-pakistani-startups-deadline-17-december",
+      "title": "GSMA Innovation Fund for Pakistani Startups: £250,000",
+      "publisher_domain": "verifiedpakistan.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:45+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits grants startups public research Asia Africa Middle East",
+      "category_hint": "world-government"
+    },
+    "b6656d474b5daa33ad7d27f0": {
+      "url": "https://af.net/realtime/undp-starts-work-on-zambia-ai-unipod-one-of-three-in-africa",
+      "title": "UNDP Starts Work on Zambia AI UniPod, One of Three in Africa",
+      "publisher_domain": "af.net",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:45+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits grants startups public research Asia Africa Middle East",
+      "category_hint": "world-government"
+    },
+    "45a40131a3710edd7f4ae46a": {
+      "url": "https://www.ssdnodes.com/learn/lang/pcm/claude-for-students",
+      "title": "Claude for students: free tier, university, API · SSD Nodes",
+      "publisher_domain": "www.ssdnodes.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:46+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
+      "category_hint": "world-university"
+    },
+    "261d7835557051ce7f4c6bdf": {
+      "url": "https://aipricechart.com/",
+      "title": "AI Model Price Comparison: APIs & Credits — AIPriceChart",
+      "publisher_domain": "aipricechart.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:46+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
+      "category_hint": "world-university"
+    },
+    "b83cbb4985bb316785c7a6b1": {
+      "url": "https://straitly.ai/compare/claude-vs-gemini",
+      "title": "Claude vs Gemini: Plans, Price, Limits and API | Straitly",
+      "publisher_domain": "straitly.ai",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:46+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
+      "category_hint": "world-university"
+    },
+    "89175f4607ebfa68f18aa4f1": {
+      "url": "https://perq.sh/offers/claude-max-team-api-credits",
+      "title": "Anthropic (Claude) free credits: Monthly Claude API credits included with paid plans: $100 USD (Max), $200 USD (Ultra), up to $500 USD (Team, pooled) | Perq",
+      "publisher_domain": "perq.sh",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:46+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
+      "category_hint": "world-university"
+    },
+    "6b162c5a8b1be8e9bdddf3ca": {
+      "url": "https://perq.sh/offers/gemini-api-free-tier",
+      "title": "Google (Gemini API): Free of charge input/output on Free Tier models (rate-limited) | Perq",
+      "publisher_domain": "perq.sh",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:46+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
+      "category_hint": "world-university"
+    },
+    "21884f755547a233b03ac1ff": {
+      "url": "https://www.saastrials.com/guides/free-ai-pro-for-students",
+      "title": "Free AI Pro for Students (December 2026): Gemini, ChatGPT, Claude, Perplexity, Canva, Copilot Checked",
+      "publisher_domain": "www.saastrials.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:46+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
+      "category_hint": "world-university"
+    },
+    "794fab8b995f857799b52dda": {
+      "url": "https://chaen.ai/en/journal/2026-12-14-free-ai-apis-89-providers-claude-code-710309",
+      "title": "Free AI API List: 89 Providers, Claude Code Setup｜チャエン",
+      "publisher_domain": "chaen.ai",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-19T19:59:46+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
+      "category_hint": "world-university"
     }
   },
   "source_candidates": {}
