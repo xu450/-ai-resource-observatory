@@ -19056,6 +19056,281 @@
           }
         }
       ]
+    },
+    "1e5a4515f0bf14b8aa13adc5": {
+      "source_url": "https://www.hunnu.edu.cn/info/1026/34408.htm",
+      "source_id": "global-discovery",
+      "category": "cn-university",
+      "institution": "www.hunnu.edu.cn",
+      "country": "中国",
+      "province": null,
+      "first_seen_at": "2026-12-21T19:13:09+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "【长沙晚报】长沙高校发“Token红包”，这波福利怎么接？-湖南师范大学",
+          "publication_date": "2026-12-17",
+          "format": "HTML",
+          "keywords": [
+            "算力券",
+            "免费Token",
+            "Token额度"
+          ],
+          "excerpt": "油耗”。 今年下半年以来，从中科大到清华、复旦，给师生发Token、发算力券的高校多了起来，已不再是个别学校的尝试。连日来，长沙晚报记者走访长沙部分高校发现：湖南师范大学“开物AI”免费不限量，中南大学本地大模",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "2d844815f29f93908095b89e1af7d19cca348d3461b270dd55275fa12daeea67",
+          "fingerprint": "b43f7f455f49e1d82875e20a33616a1f1545c5ec4a51a32e83d32367e365ee1e",
+          "observed_at": "2026-12-21T19:13:09+08:00"
+        }
+      ]
+    },
+    "26e491d3824e67544099ce04": {
+      "source_url": "https://weidner-friends.com/ki-gigafactory/",
+      "source_id": "global-discovery",
+      "category": "world-government",
+      "institution": "weidner-friends.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-21T19:13:16+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "KI-Gigafactories in Europa: Stand und Nutzen für Unternehmen",
+          "publication_date": "2026-12-04",
+          "format": "HTML",
+          "keywords": [
+            "KI-Rechenzeit"
+          ],
+          "excerpt": "elständisches Unternehmen heute an KI-Rechenzeit? Über die AI Factories der EU, in Deutschland JAIF in Jü",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "c4548dbbfdf01b0f64a7014f751f22a92a11054a5c5e8ae97ec88080615e1aa3",
+          "fingerprint": "62b8e461ce27da41ff6684750c40e75f90fb8f6ca72df8352a320bfc00359e66",
+          "observed_at": "2026-12-21T19:13:16+08:00"
+        }
+      ]
+    },
+    "fe5f523be80ecfdddfbdbcfc": {
+      "source_url": "https://formationgratuite.org/formations-gratuites-intelligence-artificielle/",
+      "source_id": "global-discovery",
+      "category": "world-university",
+      "institution": "formationgratuite.org",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-21T19:13:23+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Les meilleures formations gratuites en intelligence artificielle",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "LLM",
+            "intelligence artificielle",
+            "access",
+            "gratuit"
+          ],
+          "excerpt": "Intelligence artificielle Les meilleures formations gratuites en intelligence artificielle Les meilleures",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "0a5dd531b5175cc835c344eb5472a2886667704aa539f8cd24fcd24707ef97fe",
+          "fingerprint": "eead714382380543e936c0daa554bf10f10728f5ba3d9dd1213424c7a104507b",
+          "observed_at": "2026-12-21T19:13:23+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-21T19:16:47+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "01df287fcbf2fa8727387d57": {
+      "source_url": "https://shattered.io/fr/claude-etudiant-chatgpt-etudiant-gemini-etudiant-offres-2026/",
+      "source_id": "global-discovery",
+      "category": "world-university",
+      "institution": "shattered.io",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-21T19:13:29+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Claude étudiant, ChatGPT, Gemini : 1 offre gratuite",
+          "publication_date": "2026-12-04",
+          "format": "HTML",
+          "keywords": [
+            "ChatGPT Edu"
+          ],
+          "excerpt": "mini 4 Neon Accès via l’université ChatGPT Edu Claude for Education Offre directe, comptes scolaires excl",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "028483184e6e21ee7cf6f52a2b3baa9a27716af98e4a2bbfb9ac98a07f508a90",
+          "fingerprint": "0a60c8b467e3a430b95ebf9cddf26194545ecf9c56da3c76a94a22fef051824a",
+          "observed_at": "2026-12-21T19:13:29+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-21T19:18:37+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "5482b3faf828feb27299966b": {
+      "source_url": "https://openai.com/de-DE/index/ai-education-opportunity/",
+      "source_id": "global-discovery",
+      "category": "world-university",
+      "institution": "openai.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-21T19:13:36+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Sicherstellen, dass der Einsatz von KI in der Bildung zu Chancen führt",
+          "publication_date": "2026-12-17",
+          "format": "HTML",
+          "keywords": [
+            "ChatGPT Edu"
+          ],
+          "excerpt": "eneren Anwendungen überzugehen. In ChatGPT Edu-Bereitstellungen haben wir beobachtet, dass Studierende im",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "5efc366595fccbb2cff0649293875a7f8d6bf899b5df7ea375a46e8ea01125c7",
+          "fingerprint": "8feabd967cdf02d6be8a41106579546a39c0fe9935a4a0e2d5711331a7551d61",
+          "observed_at": "2026-12-21T19:13:36+08:00"
+        }
+      ]
+    },
+    "50ff242c796e511d5ceab8e6": {
+      "source_url": "https://www.36kr.com/p/2877087245489028",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "www.36kr.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-21T19:13:52+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "科创企业算力降本需求迫切 多地算力券真金白银给予支持-36氪",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "算力券"
+          ],
+          "excerpt": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "63f490b0d69e5c3e82ce4251e9363c4b67689394db681ba5bbd4b7510b476de9",
+          "fingerprint": "43105f075ae9c4e26fa46961e486db16a73255893d27a3742561904abb2e262e",
+          "observed_at": "2026-12-21T19:13:52+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-21T03:39:56+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "b0da53cd5d4b2d6e7fb9e0eb": {
+      "source_url": "https://www.36kr.com/p/3719347815560582",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "www.36kr.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-21T19:13:52+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "“龙虾”带火地方政府算力券-36氪",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "算力券"
+          ],
+          "excerpt": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "63f490b0d69e5c3e82ce4251e9363c4b67689394db681ba5bbd4b7510b476de9",
+          "fingerprint": "90a45c339c3d2901368e682b9f03a6379de2f4aea532c33c872ca7d7526657d5",
+          "observed_at": "2026-12-21T19:13:52+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-21T03:39:56+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "dd9bd08e53d1cb06c5090f50": {
+      "source_url": "https://www.36kr.com/p/2819389369534720",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "www.36kr.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-21T19:13:53+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "多地规划发放算力券 助力中小企业数字化发展-36氪",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "算力券"
+          ],
+          "excerpt": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "63f490b0d69e5c3e82ce4251e9363c4b67689394db681ba5bbd4b7510b476de9",
+          "fingerprint": "6393dabf4363449c66e0dbbc36a0fdcf97d8debbac37125c73351db0b4274113",
+          "observed_at": "2026-12-21T19:13:53+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-21T03:39:56+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "0457ba9316456bf279f67022": {
+      "source_url": "https://feng.ifeng.com/c/8yaJOMNQxVU",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "feng.ifeng.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-21T19:14:04+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "庆阳市人民政府办公室关于印发庆阳市2026年度“东数西算”算力券词元券实施方案（试行）的通知_大风号_凤凰网",
+          "publication_date": "2026-12-04",
+          "format": "HTML",
+          "keywords": [
+            "算力券",
+            "词元券"
+          ],
+          "excerpt": "（集中区）管委会，中、省驻庆各单位： 《庆阳市2026年度“东数西算”算力券词元券实施方案（试行）》已经五届市政府第171次常务会议审议通过，现印发你们，请遵照执行。 庆阳市人民政府办公室 2026年11月28",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "8d437a38b784545f1bdc8b337c3f1b6e8f1c1958a58ac099ff4f4e8a2d044124",
+          "fingerprint": "12daafcfa371a33a92ce21f6c8adc1ec308b34fdd495fb3d360a4f71b318dd54",
+          "observed_at": "2026-12-21T19:14:04+08:00"
+        }
+      ]
     }
   },
   "search_hits": {
@@ -26109,8 +26384,8 @@
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-20T03:20:57+08:00",
-      "processing_status": "ok"
+      "last_processed_at": "2026-12-21T19:14:35+08:00",
+      "processing_status": "failed"
     },
     "2f738e66d5fdaeb108eb7830": {
       "url": "https://www.studera.ai/app/studyset",
@@ -26226,7 +26501,7 @@
       "discovery_channel": "Tavily",
       "query": "数据券 语料券 实施细则",
       "category_hint": "cn-government",
-      "last_processed_at": "2026-12-20T03:20:55+08:00",
+      "last_processed_at": "2026-12-21T19:14:34+08:00",
       "processing_status": "ok"
     },
     "dc1a29ea028fe105ceafd63d": {
@@ -26239,7 +26514,7 @@
       "discovery_channel": "Tavily",
       "query": "数据券 语料券 实施细则",
       "category_hint": "cn-government",
-      "last_processed_at": "2026-12-20T03:20:56+08:00",
+      "last_processed_at": "2026-12-21T19:14:35+08:00",
       "processing_status": "failed"
     },
     "bcaf73c8bef6cf013c22c2ae": {
@@ -26629,7 +26904,7 @@
       "discovery_channel": "Tavily",
       "query": "大学 网络中心 词元 资源积分 追加配额",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-20T03:20:54+08:00",
+      "last_processed_at": "2026-12-21T19:14:31+08:00",
       "processing_status": "failed"
     },
     "ae138d76c96023c0b1c5b572": {
@@ -26967,8 +27242,8 @@
       "discovery_channel": "Tavily",
       "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-19T20:00:50+08:00",
-      "processing_status": "ok"
+      "last_processed_at": "2026-12-21T19:14:16+08:00",
+      "processing_status": "failed"
     },
     "9656666f8bff61abdd7c457c": {
       "url": "https://www.instagram.com/p/DfnJhhtJt-4",
@@ -27006,8 +27281,8 @@
       "discovery_channel": "Tavily",
       "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-19T20:00:53+08:00",
-      "processing_status": "ok"
+      "last_processed_at": "2026-12-21T19:14:28+08:00",
+      "processing_status": "failed"
     },
     "aa5a0846b9a6d16e464e7221": {
       "url": "https://uca.universitasxxi.cloud/portal/home",
@@ -27136,7 +27411,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-19T20:00:44+08:00",
+      "last_processed_at": "2026-12-21T19:13:57+08:00",
       "processing_status": "ok"
     },
     "83353d6cbde56efc26b347b1": {
@@ -27162,7 +27437,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-19T20:00:45+08:00",
+      "last_processed_at": "2026-12-21T19:13:58+08:00",
       "processing_status": "ok"
     },
     "3312afbaad558483097a9a10": {
@@ -27175,7 +27450,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-19T20:00:49+08:00",
+      "last_processed_at": "2026-12-21T19:14:02+08:00",
       "processing_status": "ok"
     },
     "26ba1af5118159a6493ac13a": {
@@ -28176,7 +28451,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-20T12:57:52+08:00",
+      "last_processed_at": "2026-12-21T19:13:45+08:00",
       "processing_status": "ok"
     },
     "b56ecb385ad814cf924b3f7e": {
@@ -28189,7 +28464,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-20T12:57:56+08:00",
+      "last_processed_at": "2026-12-21T19:13:47+08:00",
       "processing_status": "partial"
     },
     "ae8b5225ba7c73d6248687bf": {
@@ -28202,7 +28477,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-20T12:57:58+08:00",
+      "last_processed_at": "2026-12-21T19:13:50+08:00",
       "processing_status": "ok"
     },
     "a7a34b0c0ffa465b93e6e4b2": {
@@ -29046,7 +29321,9 @@
       "first_seen_at": "2026-12-11T02:56:19+08:00",
       "discovery_channel": "Tavily",
       "query": "France Allemagne accès calcul IA financement public KI Rechenleistung Förderung",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-21T19:13:13+08:00",
+      "processing_status": "ok"
     },
     "e4ad384d68de7b80a60cb260": {
       "url": "https://weidner-friends.com/ki-gigafactory",
@@ -29057,7 +29334,9 @@
       "first_seen_at": "2026-12-11T02:56:19+08:00",
       "discovery_channel": "Tavily",
       "query": "France Allemagne accès calcul IA financement public KI Rechenleistung Förderung",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-21T19:13:16+08:00",
+      "processing_status": "ok"
     },
     "02f6598b84bcd4518c1494ec": {
       "url": "https://echosplus.com/2026/12/03/airbus-mistral-ai-asml-huit-groupes-europeens-sallient-dans-lia-industrielle",
@@ -29068,7 +29347,9 @@
       "first_seen_at": "2026-12-11T02:56:19+08:00",
       "discovery_channel": "Tavily",
       "query": "France Allemagne accès calcul IA financement public KI Rechenleistung Förderung",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-21T19:13:20+08:00",
+      "processing_status": "ok"
     },
     "0351a5022780991e5fe5f1ed": {
       "url": "https://ai-first.fr/en/blog/subvention-ia-tpe-qui-y-a-droit-vraiment",
@@ -29079,7 +29360,9 @@
       "first_seen_at": "2026-12-11T02:56:19+08:00",
       "discovery_channel": "Tavily",
       "query": "France Allemagne accès calcul IA financement public KI Rechenleistung Förderung",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-21T19:13:21+08:00",
+      "processing_status": "ok"
     },
     "2df892ea4a0a1cadabef58f6": {
       "url": "https://www.mydealz.de/deals/unidays-x-chatgpt-50eur-1400-chatgpt-credits-kostenlos-fur-studenten-2891273",
@@ -29090,7 +29373,9 @@
       "first_seen_at": "2026-12-11T02:56:20+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2026-12-21T19:13:26+08:00",
+      "processing_status": "ok"
     },
     "c8e791e090217061d0420166": {
       "url": "https://shattered.io/fr/claude-etudiant-chatgpt-etudiant-gemini-etudiant-offres-2026",
@@ -29101,7 +29386,9 @@
       "first_seen_at": "2026-12-11T02:56:20+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2026-12-21T19:13:29+08:00",
+      "processing_status": "ok"
     },
     "d198997609a5d26c6bf4601a": {
       "url": "https://llmperks.com/de/claude",
@@ -29112,7 +29399,9 @@
       "first_seen_at": "2026-12-11T02:56:20+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2026-12-21T19:13:30+08:00",
+      "processing_status": "ok"
     },
     "ded2469016cc70026bc3eb70": {
       "url": "https://maccus.fr/coree-abonnements-ia-etudiants",
@@ -29123,7 +29412,9 @@
       "first_seen_at": "2026-12-11T02:56:20+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2026-12-21T19:13:33+08:00",
+      "processing_status": "ok"
     },
     "14adfdce4a2e23adee580475": {
       "url": "https://openai.com/de-DE/index/ai-education-opportunity",
@@ -29134,7 +29425,9 @@
       "first_seen_at": "2026-12-11T02:56:20+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2026-12-21T19:13:36+08:00",
+      "processing_status": "ok"
     },
     "451b8a557aaa5bcc6aaa0bf4": {
       "url": "https://uni-tuebingen.de/universitaet/aktuelles-und-publikationen/pressemitteilung/ki-schule-des-jahres-2026-ausgezeichnet",
@@ -29145,7 +29438,9 @@
       "first_seen_at": "2026-12-11T02:56:20+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2026-12-21T19:13:37+08:00",
+      "processing_status": "ok"
     },
     "6b4277ad4ebc9edc6765cd04": {
       "url": "https://www.oth-regensburg.de/studiengang/kuenstliche-intelligenz-und-data-science-studieren-bachelor",
@@ -29156,7 +29451,9 @@
       "first_seen_at": "2026-12-11T02:56:20+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2026-12-21T19:13:39+08:00",
+      "processing_status": "ok"
     },
     "9a4c2b182e1f0163775af763": {
       "url": "https://formationgratuite.org/formations-gratuites-intelligence-artificielle",
@@ -29167,7 +29464,9 @@
       "first_seen_at": "2026-12-11T02:56:20+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2026-12-21T19:13:23+08:00",
+      "processing_status": "ok"
     },
     "9ea5f35f9c2f9e159734ce59": {
       "url": "https://www.bluedothq.com/fr/blog/ai-note-takers-for-students-and-lectures",
@@ -29178,7 +29477,9 @@
       "first_seen_at": "2026-12-11T02:56:20+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2026-12-21T19:13:41+08:00",
+      "processing_status": "ok"
     },
     "f75c434c7d53bd5aea8be832": {
       "url": "https://uni-tuebingen.de/universitaet/aktuelles-und-publikationen/pressemitteilung/ki-schule-des-jahres-2025-ausgezeichnet",
@@ -29189,7 +29490,9 @@
       "first_seen_at": "2026-12-11T02:56:20+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2026-12-21T19:13:41+08:00",
+      "processing_status": "ok"
     },
     "9b865b521ce071f59d4a5b43": {
       "url": "https://m.sohu.com/a/1111974602_121106875",
@@ -29200,7 +29503,9 @@
       "first_seen_at": "2026-12-11T19:10:57+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 智算券 训力券 申报 兑付",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-12-21T19:14:32+08:00",
+      "processing_status": "failed"
     },
     "ed3dae4494b63ae9fede917c": {
       "url": "https://feng.ifeng.com/c/8yZobjIvbAh",
@@ -29240,7 +29545,9 @@
         "record_id": "qingyang-2026-49",
         "reason": "同一发文转载",
         "hash": null
-      }
+      },
+      "last_processed_at": "2026-12-21T19:13:48+08:00",
+      "processing_status": "failed"
     },
     "11e18414cd5226e3e507d0d4": {
       "url": "https://www.sohu.com/a/1110447996_120684009",
@@ -29251,7 +29558,9 @@
       "first_seen_at": "2026-12-11T19:10:57+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 智算券 训力券 申报 兑付",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-12-21T19:13:50+08:00",
+      "processing_status": "failed"
     },
     "50ff242c796e511d5ceab8e6": {
       "url": "https://www.36kr.com/p/2877087245489028",
@@ -29262,7 +29571,9 @@
       "first_seen_at": "2026-12-11T19:10:57+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 智算券 训力券 申报 兑付",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-12-21T19:13:52+08:00",
+      "processing_status": "ok"
     },
     "b0da53cd5d4b2d6e7fb9e0eb": {
       "url": "https://www.36kr.com/p/3719347815560582",
@@ -29273,7 +29584,9 @@
       "first_seen_at": "2026-12-11T19:10:57+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 智算券 训力券 申报 兑付",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-12-21T19:13:52+08:00",
+      "processing_status": "ok"
     },
     "aadcc6336f2452bf010d90b8": {
       "url": "https://www.sohu.com/a/1110612083_121372103",
@@ -29284,7 +29597,9 @@
       "first_seen_at": "2026-12-11T19:10:57+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 智算券 训力券 申报 兑付",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-12-21T19:13:52+08:00",
+      "processing_status": "failed"
     },
     "dd9bd08e53d1cb06c5090f50": {
       "url": "https://www.36kr.com/p/2819389369534720",
@@ -29295,7 +29610,9 @@
       "first_seen_at": "2026-12-11T19:10:57+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 智算券 训力券 申报 兑付",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2026-12-21T19:13:53+08:00",
+      "processing_status": "ok"
     },
     "0457ba9316456bf279f67022": {
       "url": "https://feng.ifeng.com/c/8yaJOMNQxVU",
@@ -29311,7 +29628,9 @@
         "record_id": "qingyang-2026-49",
         "reason": "同一发文转载",
         "hash": null
-      }
+      },
+      "last_processed_at": "2026-12-21T19:14:04+08:00",
+      "processing_status": "ok"
     },
     "34d0649927f25c8a7db83d0b": {
       "url": "https://www.aigc.cn/120563.html",
@@ -36044,6 +36363,252 @@
       "first_seen_at": "2026-12-21T13:33:06+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
+      "category_hint": "world-university"
+    },
+    "3c262895b777d68a038af866": {
+      "url": "https://news.qq.com/rain/a/20261219A0CWWX00",
+      "title": "一场围绕“词元”的全方位布局_腾讯新闻",
+      "publisher_domain": "news.qq.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:05+08:00",
+      "discovery_channel": "Tavily",
+      "query": "数据券 语料券 实施细则",
+      "category_hint": "cn-government"
+    },
+    "a81ca9f6b3058080b20b1852": {
+      "url": "https://www.kimocomputer.com/articles/shanghai-ai-consumption-plan-2026-2028",
+      "title": "上海印发AI消费方案 18条举措怎么接 | 奇摩 KIMO",
+      "publisher_domain": "www.kimocomputer.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:05+08:00",
+      "discovery_channel": "Tavily",
+      "query": "数据券 语料券 实施细则",
+      "category_hint": "cn-government"
+    },
+    "e0a13633dfa5253728f6d0ce": {
+      "url": "https://www.haiai123.com/zh-cn/hot/14220",
+      "title": "上海印发「人工智能+消费」行动方案 | AI 热点焦点 - HaiAi123",
+      "publisher_domain": "www.haiai123.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:05+08:00",
+      "discovery_channel": "Tavily",
+      "query": "数据券 语料券 实施细则",
+      "category_hint": "cn-government"
+    },
+    "ccb569fb938edd0daec92d9b": {
+      "url": "https://blog.104.com.tw/?p=277789&post_type=post",
+      "title": "臺師大推動AI數位平權2.0 建立自有地端算力 優先開放全校教職員免費使用 研究成果及敏感資料留在校內｜104職場力",
+      "publisher_domain": "blog.104.com.tw",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:06+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 智算中心 免费 科研算力 服务账户",
+      "category_hint": "cn-university"
+    },
+    "20c3001bf1bc9ed50c1da58f": {
+      "url": "https://developer.aliyun.com/article/1800858",
+      "title": "阿里云学生上云权益全景：300 元无门槛券、19 元起算力包、99 元学生机与科研建站选型决策-阿里云开发者社区",
+      "publisher_domain": "developer.aliyun.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:06+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 智算中心 免费 科研算力 服务账户",
+      "category_hint": "cn-university"
+    },
+    "9d8bcb43397f5bdead92007f": {
+      "url": "https://x.com/xiaoobtc/status/2133595985695891731",
+      "title": "潇潇~ on X: \"大学的资源是真的好啊，多所大学给学生免费AI算力 上海财经大学给每位师生每周最高1亿Token 清华大学的每位师生可领取1000元基础算力额度 同济大学的每位师生每周拿1000积分，折合1亿Token…\"",
+      "publisher_domain": "x.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:06+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 智算中心 免费 科研算力 服务账户",
+      "category_hint": "cn-university"
+    },
+    "1e5a4515f0bf14b8aa13adc5": {
+      "url": "https://www.hunnu.edu.cn/info/1026/34408.htm",
+      "title": "【长沙晚报】长沙高校发“Token红包”，这波福利怎么接？-湖南师范大学",
+      "publisher_domain": "www.hunnu.edu.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:06+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 智算中心 免费 科研算力 服务账户",
+      "category_hint": "cn-university",
+      "last_processed_at": "2026-12-21T19:13:09+08:00",
+      "processing_status": "ok"
+    },
+    "cc4b89f706dd7c3dd334c30c": {
+      "url": "https://t.cj.sina.cn/articles/view/6824573189/196c6b90502002z779",
+      "title": "中国移动安徽公司携手安徽农业大学把算力送到师生手边_新浪财经",
+      "publisher_domain": "t.cj.sina.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:06+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 智算中心 免费 科研算力 服务账户",
+      "category_hint": "cn-university"
+    },
+    "61b6494d75570bf069703194": {
+      "url": "https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/202612/t20261218_270021.html",
+      "title": "国内首个面向第五代科研范式的人机共研平台发布",
+      "publisher_domain": "www.ncsti.gov.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:06+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 智算中心 免费 科研算力 服务账户",
+      "category_hint": "cn-university",
+      "last_processed_at": "2026-12-21T19:13:12+08:00",
+      "processing_status": "ok"
+    },
+    "a6c4f49c067955212ad068f8": {
+      "url": "https://www.fountmedia.io/article/454790",
+      "title": "台師大推動AI數位平權 地端算力供教職員免費用 - 放言Fount Media",
+      "publisher_domain": "www.fountmedia.io",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:06+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 智算中心 免费 科研算力 服务账户",
+      "category_hint": "cn-university"
+    },
+    "a77da0ae917b0407592fc802": {
+      "url": "https://vanitybrasil.com.br/comissao-da-camara-aprova-criacao-do-marco-da-economia-digital",
+      "title": "Comissão da Câmara aprova criação do Marco da Economia Digital - Vanity Brasil",
+      "publisher_domain": "vanitybrasil.com.br",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:06+08:00",
+      "discovery_channel": "Tavily",
+      "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
+      "category_hint": "world-government"
+    },
+    "936a7847669121e73c06a641": {
+      "url": "https://www.abcdoabc.com.br/instituto-nacional-de-inteligencia-artificial",
+      "title": "Governo anuncia instituto de IA com investimento de R$ 120 milhões",
+      "publisher_domain": "www.abcdoabc.com.br",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:06+08:00",
+      "discovery_channel": "Tavily",
+      "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
+      "category_hint": "world-government"
+    },
+    "52c258bb777b3b38d6791087": {
+      "url": "https://tvbrics.com/pt/news/brasil-criara-ia-nacional-com-base-no-acervo-da-biblioteca-nacional",
+      "title": "Brasil criará IA com acervo da Biblioteca Nacional | TV BRICS, 16.12.26 | TV BRICS",
+      "publisher_domain": "tvbrics.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:06+08:00",
+      "discovery_channel": "Tavily",
+      "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
+      "category_hint": "world-government"
+    },
+    "173682731cedc0b3ce9ff79c": {
+      "url": "https://www.itatiaia.com.br/politica/marco-legal-inteligencia-artificial-congresso-orcamento-2027",
+      "title": "Marco Legal da IA: Congresso define regras e aprova Orçamento 2027",
+      "publisher_domain": "www.itatiaia.com.br",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:06+08:00",
+      "discovery_channel": "Tavily",
+      "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
+      "category_hint": "world-government"
+    },
+    "483bf46ac0e7a909ca1ca741": {
+      "url": "https://consecti.org.br/mgi-fortalece-soberania-digital-do-brasil-com-infraestrutura-publica-de-tecnologia-e-investimentos-em-inteligencia-artificial",
+      "title": "MGI fortalece soberania digital do Brasil com infraestrutura pública de tecnologia e investimentos em inteligência artificial - Consecti",
+      "publisher_domain": "consecti.org.br",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:06+08:00",
+      "discovery_channel": "Tavily",
+      "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
+      "category_hint": "world-government"
+    },
+    "282d9e85daed053c0883b88a": {
+      "url": "https://ndmais.com.br/tecnologia/lula-identidade-brasileira-tecnologia-inteligencia-artificial-corintiana",
+      "title": "Lula cobra identidade brasileira na tecnologia e sugere 'inteligência artificial corintiana': 'Não é falando inglês'",
+      "publisher_domain": "ndmais.com.br",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:06+08:00",
+      "discovery_channel": "Tavily",
+      "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
+      "category_hint": "world-government"
+    },
+    "2418989e720951ea5f759355": {
+      "url": "https://engenhariae.com.br/tecnologia/instituto-nacional-de-inteligencia-artificial-inia-recife",
+      "title": "Recife ganha Instituto Nacional de Inteligência Artificial com R$ 120,65 milhões",
+      "publisher_domain": "engenhariae.com.br",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:06+08:00",
+      "discovery_channel": "Tavily",
+      "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
+      "category_hint": "world-government"
+    },
+    "59a14c4f9ff0017ac98d2a57": {
+      "url": "https://www.universidadviu.com/es/formacion-complementaria",
+      "title": "Formación Continua y Cursos Complementarios | VIU",
+      "publisher_domain": "www.universidadviu.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:07+08:00",
+      "discovery_channel": "Tavily",
+      "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
+      "category_hint": "world-university"
+    },
+    "172259f1d09204034d171cbe": {
+      "url": "https://www.facebook.com/groups/1380119672278286/posts/4299020710388153",
+      "title": "Radar IA Aplicada on Facebook: \"EDUCACIÓN Liga SAPIENS: IA AL SERVICIO DEL APRENDIZAJE ¿Puede una universidad incorporar inteligenci…\"",
+      "publisher_domain": "www.facebook.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:07+08:00",
+      "discovery_channel": "Tavily",
+      "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
+      "category_hint": "world-university"
+    },
+    "753d4e27d2c44800370d2e95": {
+      "url": "https://cinda.cl/lucia-plataforma-de-ia-generativa-que-la-u-del-norte-desarrollo-con-su-propio-equipo-de-tecnologia",
+      "title": "LucIA, plataforma de IA generativa que la U. del Norte desarrolló con su propio equipo de tecnología - Centro Interuniversitario de Desarrollo",
+      "publisher_domain": "cinda.cl",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:07+08:00",
+      "discovery_channel": "Tavily",
+      "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
+      "category_hint": "world-university"
+    },
+    "cd3b1a6cf0656634242ad096": {
+      "url": "https://agronomia.uchile.cl/noticias/248532/profesora-fulbright-y-estudiantes-crean-guia-para-el-uso-de-la-ia",
+      "title": "Profesora visitante Fulbright y estudiantes de Ciencias Agronómicas desarrollan guía para el uso responsable de la inteligencia artificial en investigación - Facultad de Ciencias Agronómicas y Ambientales - Universidad de Chile",
+      "publisher_domain": "agronomia.uchile.cl",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:07+08:00",
+      "discovery_channel": "Tavily",
+      "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
+      "category_hint": "world-university"
+    },
+    "ba39e9130b1c06db8a21021a": {
+      "url": "https://puntoedu.pucp.edu.pe/investigaciones/innovacion/estudiantes-peru-chile-salud-mental-bienestar-universitario-inteligencia-artificial",
+      "title": "Estudiantes de Perú y Chile innovan en bienestar universitario",
+      "publisher_domain": "puntoedu.pucp.edu.pe",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-21T19:13:07+08:00",
+      "discovery_channel": "Tavily",
+      "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
       "category_hint": "world-university"
     }
   },
