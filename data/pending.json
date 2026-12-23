@@ -20385,6 +20385,110 @@
           "observed_at": "2026-12-23T05:05:23+08:00"
         }
       ]
+    },
+    "0855b775783fabce15363603": {
+      "source_url": "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html",
+      "source_id": "shanghai-policy",
+      "category": "cn-government",
+      "institution": "上海市人民政府",
+      "country": "中国",
+      "province": "上海市",
+      "first_seen_at": "2026-12-23T13:56:13+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "上海市人民政府办公厅印发《上海市关于加快人工智能驱动创新创业生态建设的实施意见》的通知",
+          "publication_date": "2026-12-23",
+          "format": "HTML",
+          "keywords": [
+            "词元",
+            "大模型",
+            "人工智能",
+            "补贴",
+            "额度"
+          ],
+          "excerpt": "首页 信息公开 近期信息公开 上海市人民政府办公厅印发《上海市关于加快人工智能驱动创新创业生态建设的实施意见》的通知 印发日期：2026-12-21 发布日期：2026-12-23 沪府办〔2026〕26号 字",
+          "attachments": [
+            {
+              "url": "https://www.shanghai.gov.cn/cmsres/4f/4ff4182737eb4e07877cfc28a4abddbe/f500aa5ab5889c506300a2fe75fb96a7.pdf",
+              "title": "hfb2626_B.pdf",
+              "sha256": "6432f136a14280295e0e8d6eb5eb12c78cc6002b277227702dac814837ba3db2",
+              "keywords": []
+            },
+            {
+              "url": "https://www.shanghai.gov.cn/cmsres/4f/4ff4182737eb4e07877cfc28a4abddbe/f500aa5ab5889c506300a2fe75fb96a7.pdf",
+              "title": "hfb2626_B.pdf",
+              "sha256": "6432f136a14280295e0e8d6eb5eb12c78cc6002b277227702dac814837ba3db2",
+              "keywords": []
+            }
+          ],
+          "field_signals": {},
+          "content_sha256": "814525b2c2b51cffe637c91d7dd3ef85a48d1795e42bcabe65a4ccf32893d799",
+          "fingerprint": "518bd199768c32cce6a5e60b7063778503f2936d1caf0e5bd6954c3889879b37",
+          "observed_at": "2026-12-23T13:56:13+08:00"
+        }
+      ]
+    },
+    "50d6a051a1b24eb2dc6fb5f9": {
+      "source_url": "https://www.u-tokai.ac.jp/news-notice/1377852/",
+      "source_id": "global-discovery",
+      "category": "world-university",
+      "institution": "www.u-tokai.ac.jp",
+      "country": "日本",
+      "province": null,
+      "first_seen_at": "2026-12-23T13:57:30+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "生成AI「ChatGPT Edu」を教職員に先行導入 | お知らせ | 東海大学 - Tokai University",
+          "publication_date": "2026-12-18",
+          "format": "HTML",
+          "keywords": [
+            "ChatGPT Edu"
+          ],
+          "excerpt": "東海大学では、OpenAI社が教育機関向けに提供する生成AIサービス「ChatGPT Edu」を、2026年12月から教職員約30人を対象に先行導入しています。今後、運用や管理体制などの検証を進め、2027年2",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "50a59d8bbba1bfe72982c1ae385e0073b9c435fe30cc6e6ef1e55dbd04108488",
+          "fingerprint": "aca4e1a3ec313c8914daa71f7b28b845062b9f4fd502cd40c08e64d82ec745d3",
+          "observed_at": "2026-12-23T13:57:30+08:00"
+        }
+      ]
+    },
+    "3651ff78385a7c582638b2ef": {
+      "source_url": "https://www.africa-newsroom.com/press/uganda-govt-adopts-blockchain-ai-to-combat-land-sale-fraud?lang=en",
+      "source_id": "global-discovery",
+      "category": "world-government",
+      "institution": "www.africa-newsroom.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2026-12-23T14:00:11+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "APO Group - Africa Newsroom / Press release | Uganda: Govt Adopts Blockchain, Artificial Intelligence (AI) to Combat Land Sale Fraud",
+          "publication_date": "2026-12-10",
+          "format": "HTML",
+          "keywords": [
+            "artificial intelligence",
+            "access to",
+            "access"
+          ],
+          "excerpt": "26 Uganda: Govt Adopts Blockchain, Artificial Intelligence (AI) to Combat Land Sale Fraud Blockchain tech",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "3d7734e8071e8c70319e531bb9e62dbe8a06fa9a778528b15ab79cc737914bfa",
+          "fingerprint": "4fe027e80e878c3fe38d74ed6c4b56ef9977c906e38993aef8dbd2d11c851725",
+          "observed_at": "2026-12-23T14:00:11+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-23T14:05:32+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "已提取"
+          }
+        }
+      ]
     }
   },
   "search_hits": {
@@ -31269,7 +31373,9 @@
       "first_seen_at": "2026-12-13T09:35:44+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-23T13:58:28+08:00",
+      "processing_status": "ok"
     },
     "a5921da8dec601ea5e36b22c": {
       "url": "https://www.bizcommunity.com/article/gsma-offers-grants-of-up-to-r565m-for-ai-financial-services-in-africa-304318a",
@@ -31280,7 +31386,9 @@
       "first_seen_at": "2026-12-13T09:35:44+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-23T13:58:35+08:00",
+      "processing_status": "ok"
     },
     "3b3c1f40c13e2e5565da65d3": {
       "url": "https://af.net/realtime/gsma-launches-250000-ai-grants-for-emerging-markets",
@@ -31291,7 +31399,9 @@
       "first_seen_at": "2026-12-13T09:35:44+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-23T13:58:41+08:00",
+      "processing_status": "ok"
     },
     "59d9c74709136e5ea6dd7356": {
       "url": "https://ribbonpost.com/deal/google-cloud-research-credits-faculty-students-deal",
@@ -31302,7 +31412,9 @@
       "first_seen_at": "2026-12-13T09:35:44+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-23T13:59:22+08:00",
+      "processing_status": "failed"
     },
     "b3e82b884cf1bfa064885ab8": {
       "url": "https://www.zawya.com/en/press-release/companies-news/sovereign-ai-at-national-scale-deployed-on-existing-infrastructure-magna-ai-and-private-discuss-join-forces-2902127",
@@ -31313,7 +31425,9 @@
       "first_seen_at": "2026-12-13T09:35:44+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-23T13:59:29+08:00",
+      "processing_status": "ok"
     },
     "61dce0af56b1efd126c994fe": {
       "url": "https://www.oecd.org/en/publications/measuring-the-ai-content-of-government-funded-r-d-projects_7b43b038-en.html",
@@ -31324,7 +31438,9 @@
       "first_seen_at": "2026-12-13T09:35:44+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-23T13:59:32+08:00",
+      "processing_status": "failed"
     },
     "0e5d144b4517af10068704aa": {
       "url": "https://e27.co/50-milliseconds-from-dubai-what-the-uaes-sovereign-ai-push-means-for-singapore-20261209",
@@ -31335,7 +31451,9 @@
       "first_seen_at": "2026-12-13T09:35:44+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-23T13:59:56+08:00",
+      "processing_status": "ok"
     },
     "15c687550139fbced364ca0f": {
       "url": "https://af.net/realtime/us-dfc-backs-400m-valor-fund-for-latin-american-ai-and-tech",
@@ -31346,7 +31464,9 @@
       "first_seen_at": "2026-12-13T09:35:44+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-23T13:59:59+08:00",
+      "processing_status": "ok"
     },
     "3651ff78385a7c582638b2ef": {
       "url": "https://www.africa-newsroom.com/press/uganda-govt-adopts-blockchain-ai-to-combat-land-sale-fraud?lang=en",
@@ -31357,7 +31477,9 @@
       "first_seen_at": "2026-12-13T09:35:44+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-23T14:00:11+08:00",
+      "processing_status": "ok"
     },
     "32a70949230be9549477bf76": {
       "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait",
@@ -31368,7 +31490,9 @@
       "first_seen_at": "2026-12-13T09:35:44+08:00",
       "discovery_channel": "Tavily",
       "query": "government AI compute credits grants startups public research Asia Africa Middle East",
-      "category_hint": "world-government"
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-23T14:00:51+08:00",
+      "processing_status": "ok"
     },
     "05367a0d3a7ec1f52b7cd938": {
       "url": "https://swapbiswas.com/blog/chatgpt-student-discount",
@@ -34154,7 +34278,7 @@
       "discovery_channel": "Tavily",
       "query": "数据券 语料券 实施细则",
       "category_hint": "cn-government",
-      "last_processed_at": "2026-12-22T06:47:56+08:00",
+      "last_processed_at": "2026-12-23T13:59:49+08:00",
       "processing_status": "failed"
     },
     "39c276b9ca73ea0c960e08e4": {
@@ -34167,7 +34291,7 @@
       "discovery_channel": "Tavily",
       "query": "数据券 语料券 实施细则",
       "category_hint": "cn-government",
-      "last_processed_at": "2026-12-22T06:48:01+08:00",
+      "last_processed_at": "2026-12-23T13:59:54+08:00",
       "processing_status": "ok"
     },
     "79d0bfbaf347c417e448998b": {
@@ -34389,7 +34513,7 @@
       "discovery_channel": "Tavily",
       "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-22T06:47:40+08:00",
+      "last_processed_at": "2026-12-23T13:59:31+08:00",
       "processing_status": "ok"
     },
     "481658f19ed0e4cc76990bc8": {
@@ -34789,7 +34913,7 @@
       "discovery_channel": "Tavily",
       "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
       "category_hint": "world-government",
-      "last_processed_at": "2026-12-22T06:47:36+08:00",
+      "last_processed_at": "2026-12-23T13:59:24+08:00",
       "processing_status": "ok"
     },
     "b5771056030d5ca0826cc7af": {
@@ -34813,7 +34937,7 @@
       "discovery_channel": "Tavily",
       "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
       "category_hint": "world-government",
-      "last_processed_at": "2026-12-22T06:47:39+08:00",
+      "last_processed_at": "2026-12-23T13:59:30+08:00",
       "processing_status": "ok"
     },
     "0b435078c3bd48b265fa9306": {
@@ -34881,7 +35005,7 @@
       "discovery_channel": "Tavily",
       "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-22T06:47:35+08:00",
+      "last_processed_at": "2026-12-23T13:59:23+08:00",
       "processing_status": "failed"
     },
     "bc54906e0a0996ce21895cb4": {
@@ -34938,7 +35062,7 @@
       "discovery_channel": "Tavily",
       "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-22T06:47:35+08:00",
+      "last_processed_at": "2026-12-23T13:59:23+08:00",
       "processing_status": "failed"
     },
     "e51837a5350a7a0f5b3e3b28": {
@@ -34951,7 +35075,7 @@
       "discovery_channel": "Tavily",
       "query": "公共算力服务 人工智能应用补贴 创业 中小企业",
       "category_hint": "cn-government",
-      "last_processed_at": "2026-12-22T06:47:26+08:00",
+      "last_processed_at": "2026-12-23T13:59:07+08:00",
       "processing_status": "failed"
     },
     "9a6e714d9e3275ff7efb2c63": {
@@ -35041,7 +35165,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-22T06:47:28+08:00",
+      "last_processed_at": "2026-12-23T13:59:10+08:00",
       "processing_status": "ok"
     },
     "f1c6519cf59f74558a32bedf": {
@@ -35076,7 +35200,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-22T06:47:33+08:00",
+      "last_processed_at": "2026-12-23T13:59:21+08:00",
       "processing_status": "ok"
     },
     "4adbfe4c29040e9ae04053ca": {
@@ -35188,7 +35312,7 @@
       "discovery_channel": "Tavily",
       "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-22T06:47:10+08:00",
+      "last_processed_at": "2026-12-23T13:58:38+08:00",
       "processing_status": "ok"
     },
     "66e9eaac79d6db36e99adb4e": {
@@ -35731,7 +35855,7 @@
       "discovery_channel": "Tavily",
       "query": "政府 生成AI 計算資源 公募 AI 컴퓨팅 자원 지원",
       "category_hint": "world-government",
-      "last_processed_at": "2026-12-22T06:47:09+08:00",
+      "last_processed_at": "2026-12-23T13:58:36+08:00",
       "processing_status": "ok"
     },
     "3cfc5a9a1eee13f7a6bd6325": {
@@ -35854,7 +35978,7 @@
       "discovery_channel": "Tavily",
       "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-22T06:47:06+08:00",
+      "last_processed_at": "2026-12-23T13:58:34+08:00",
       "processing_status": "ok"
     },
     "fd876cb909185176d9106020": {
@@ -36197,7 +36321,7 @@
       "discovery_channel": "Tavily",
       "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
       "category_hint": "world-government",
-      "last_processed_at": "2026-12-22T06:47:00+08:00",
+      "last_processed_at": "2026-12-23T13:58:26+08:00",
       "processing_status": "ok"
     },
     "7e9a703a8093b18808ed99ee": {
@@ -36221,7 +36345,7 @@
       "discovery_channel": "Tavily",
       "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
       "category_hint": "world-government",
-      "last_processed_at": "2026-12-22T06:47:02+08:00",
+      "last_processed_at": "2026-12-23T13:58:30+08:00",
       "processing_status": "failed"
     },
     "5b3afd9a9c259bd25a47d1ba": {
@@ -36267,7 +36391,7 @@
       "discovery_channel": "Tavily",
       "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
       "category_hint": "world-government",
-      "last_processed_at": "2026-12-22T06:47:04+08:00",
+      "last_processed_at": "2026-12-23T13:58:32+08:00",
       "processing_status": "ok"
     },
     "2abd34a895d18146fe2a0589": {
@@ -36852,7 +36976,7 @@
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-22T06:46:58+08:00",
+      "last_processed_at": "2026-12-23T13:58:25+08:00",
       "processing_status": "ok"
     },
     "ba38895fb4d19b0ff03effb4": {
@@ -36986,7 +37110,7 @@
       "discovery_channel": "Tavily",
       "query": "算力券 智算券 训力券 申报 兑付",
       "category_hint": "cn-government",
-      "last_processed_at": "2026-12-22T06:46:11+08:00",
+      "last_processed_at": "2026-12-23T13:57:34+08:00",
       "processing_status": "failed"
     },
     "5b559741b60b3e7503e059ca": {
@@ -37043,7 +37167,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-22T06:46:25+08:00",
+      "last_processed_at": "2026-12-23T13:57:47+08:00",
       "processing_status": "ok"
     },
     "9465a753d5cbe058dac7aa8d": {
@@ -37067,7 +37191,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-22T06:46:28+08:00",
+      "last_processed_at": "2026-12-23T13:57:54+08:00",
       "processing_status": "ok"
     },
     "34c173aa3b4f57ad6af125cf": {
@@ -37168,7 +37292,7 @@
       "discovery_channel": "Tavily",
       "query": "政府 生成AI 計算資源 公募 AI 컴퓨팅 자원 지원",
       "category_hint": "world-government",
-      "last_processed_at": "2026-12-22T06:46:20+08:00",
+      "last_processed_at": "2026-12-23T13:57:42+08:00",
       "processing_status": "failed"
     },
     "05c1bcba7f8896a61cbdd40b": {
@@ -37258,7 +37382,7 @@
       "discovery_channel": "Tavily",
       "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-22T06:46:13+08:00",
+      "last_processed_at": "2026-12-23T13:57:37+08:00",
       "processing_status": "ok"
     },
     "9cbb5a18a456bec1ab1cacbb": {
@@ -37282,7 +37406,7 @@
       "discovery_channel": "Tavily",
       "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-22T06:46:15+08:00",
+      "last_processed_at": "2026-12-23T13:57:38+08:00",
       "processing_status": "ok"
     },
     "3c09231f7f0fc4b38f5b5d20": {
@@ -37306,7 +37430,7 @@
       "discovery_channel": "Tavily",
       "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-22T06:46:19+08:00",
+      "last_processed_at": "2026-12-23T13:57:41+08:00",
       "processing_status": "ok"
     },
     "95bb3d5fd6c9d9022dcb9598": {
@@ -38228,6 +38352,153 @@
       "first_seen_at": "2026-12-23T05:02:34+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
+      "category_hint": "world-university"
+    },
+    "0026118e333e1cad40c69659": {
+      "url": "https://bigolab.com/guides/31334-library-gemini-notebook-6pct-vat-reimburse-r23",
+      "title": "高校图书馆集中采购 Gemini Notebook 教学包怎么开 6% 增值税发票：科研经费核销（2026-12 更新）- 贝果科技",
+      "publisher_domain": "bigolab.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-23T13:57:25+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
+      "category_hint": "cn-university"
+    },
+    "506e6bbdd6681fb689e3b0c9": {
+      "url": "https://bigolab.com/guides/35332-university-notebooklm-contract-semester-freeze-r24",
+      "title": "高校教务处采购 NotebookLM 教学版签中文合同怎么写寒暑假顺延：学期制冻结条款（2026-12 更新）- 贝果科技",
+      "publisher_domain": "bigolab.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-23T13:57:25+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
+      "category_hint": "cn-university"
+    },
+    "5e94204f11461b6ccf1319a1": {
+      "url": "https://ia.net/education/china",
+      "title": "Education Discount China: iA Writer and iA Presenter for Students and Teachers",
+      "publisher_domain": "ia.net",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-23T13:57:25+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
+      "category_hint": "cn-university"
+    },
+    "db322e4800f8d0b5f270fdd3": {
+      "url": "https://news.southcn.com/node_54a44f01a2/9cd24d41e7.shtml",
+      "title": "2027年起，肇庆市中小学将全面开设人工智能通识课_南方网",
+      "publisher_domain": "news.southcn.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-23T13:57:25+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
+      "category_hint": "cn-university"
+    },
+    "242fda41730ce4a8cdbe5d7d": {
+      "url": "https://news.qq.com/rain/a/20261217A04QQI00",
+      "title": "这届大学生吃上了“Token自助餐”_腾讯新闻",
+      "publisher_domain": "news.qq.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-23T13:57:25+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
+      "category_hint": "cn-university"
+    },
+    "a13692c1e85724e4a42ee74a": {
+      "url": "https://www.163.com/dy/article/LEEP3EVR052792R6.html",
+      "title": "咸阳师范学院：把全民阅读服务做到师生心坎上|教学|馆藏|文献|图书馆|世界读书日_网易订阅",
+      "publisher_domain": "www.163.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-23T13:57:25+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
+      "category_hint": "cn-university"
+    },
+    "d95eeaab2e85bcf4001d7987": {
+      "url": "https://af.net/zh/realtime/south-korea-launches-universal-ai-service-with-512-seed-gpus",
+      "title": "韩国启动全民AI服务 首批部署512颗GPU并要求八成本土化 | AIFOD",
+      "publisher_domain": "af.net",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-23T13:57:26+08:00",
+      "discovery_channel": "Tavily",
+      "query": "政府 生成AI 計算資源 公募 AI 컴퓨팅 자원 지원",
+      "category_hint": "world-government"
+    },
+    "a6b5a3a1ccf2f9fe2ae554f6": {
+      "url": "https://www.kiep.go.kr/gallery.es?act=view&b_list=10&bid=0001&keyField=&keyWord=&list_no=12285&mid=a10101060000&nPage=3&orderby=&tag=&vlist_no_npage=0",
+      "title": "지속가능한 소버린 AI 확보전략을 위한 정책연구 | ODA 정책연구 | 보고서 | 발간물 : 대외경제정책연구원",
+      "publisher_domain": "www.kiep.go.kr",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-23T13:57:26+08:00",
+      "discovery_channel": "Tavily",
+      "query": "政府 生成AI 計算資源 公募 AI 컴퓨팅 자원 지원",
+      "category_hint": "world-government",
+      "last_processed_at": "2026-12-23T13:57:35+08:00",
+      "processing_status": "failed"
+    },
+    "5f21a9452c30dac5b1de6f76": {
+      "url": "https://www.u-tokai.ac.jp/news-notice/1377852",
+      "title": "生成AI「ChatGPT Edu」を教職員に先行導入 | お知らせ | 東海大学 - Tokai University",
+      "publisher_domain": "www.u-tokai.ac.jp",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-23T13:57:27+08:00",
+      "discovery_channel": "Tavily",
+      "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
+      "category_hint": "world-university",
+      "last_processed_at": "2026-12-23T13:57:30+08:00",
+      "processing_status": "ok"
+    },
+    "565dea8b571b3338dbec3a39": {
+      "url": "https://openai.com/index/ai-education-opportunity",
+      "title": "Ensuring AI use in education leads to opportunity | OpenAI",
+      "publisher_domain": "openai.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-23T13:57:27+08:00",
+      "discovery_channel": "Tavily",
+      "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
+      "category_hint": "world-university"
+    },
+    "979491b4251879a47ba506cc": {
+      "url": "https://www.hangyo.com/news/article.html?no=110442",
+      "title": "한국교육신문",
+      "publisher_domain": "www.hangyo.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-23T13:57:27+08:00",
+      "discovery_channel": "Tavily",
+      "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
+      "category_hint": "world-university"
+    },
+    "93ce3120bac0750022eeab5a": {
+      "url": "https://www.gyopool.com/blog/catholic-kwandong-univ-rweset-wstar-generative-ai-forum-2026",
+      "title": "가톨릭관동대 R-WeSET W-STAR 포럼 - 생성형 AI 3회차 교육 - 교풀(Gyopool)",
+      "publisher_domain": "www.gyopool.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-23T13:57:27+08:00",
+      "discovery_channel": "Tavily",
+      "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
+      "category_hint": "world-university"
+    },
+    "a64f674505719e3fec1f5b52": {
+      "url": "https://prtimes.jp/main/html/rd/p/000000082.000169819.html",
+      "title": "大学向け｜次年度予算に向けた生成AI活用の企画と学内の通し方レポート【2026年12月版】 | 株式会社AIworkerのプレスリリース",
+      "publisher_domain": "prtimes.jp",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2026-12-23T13:57:27+08:00",
+      "discovery_channel": "Tavily",
+      "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
       "category_hint": "world-university"
     }
   },
