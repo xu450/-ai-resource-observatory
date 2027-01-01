@@ -31286,6 +31286,528 @@
           }
         }
       ]
+    },
+    "2d44c2240ed9f989ef68a874": {
+      "source_url": "https://www.ncsti.gov.cn/zcfg/zcjd/202612/t20261230_270903.html",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "www.ncsti.gov.cn",
+      "country": "中国",
+      "province": null,
+      "first_seen_at": "2027-01-01T14:48:39+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "《中国影都人工智能算力服务平台智能影像算力服务实施办法》的政策解读",
+          "publication_date": "2026-12-30",
+          "format": "HTML",
+          "keywords": [
+            "算力券"
+          ],
+          "excerpt": "持标准 1.常规支持：按AI短剧实际制作时长对应总算力成本的30%补贴算力券，单部支持额度最高2万元； 2.出海支持：作品成功出海发行的，在常规补贴基础上再增30%算力券支持，单部支持额度最高2.6万元； 3.",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "支持：按AI短剧实际制作时长对应总算力成本的30%",
+              "支持：作品成功出海发行的，在常规补贴基础上再增30%"
+            ],
+            "资金额度": [
+              "补贴算力券，单部支持额度最高2万元",
+              "补贴基础上再增30%算力券支持，单部支持额度最高2.6万元"
+            ]
+          },
+          "content_sha256": "b19c2bc216be3df0cd63d14ce3be826ccf40ab7302787ecdfc8f539708e6616d",
+          "fingerprint": "f73b0f5671d3df899d537b57f7d9527f3d832d317de15661b9b08d93ccea649b",
+          "observed_at": "2027-01-01T14:48:39+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2027-01-01T14:51:23+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "《中国影都人工智能算力服务平台智能影像算力服务实施办法》的政策解读",
+                "evidence": "《中国影都人工智能算力服务平台智能影像算力服务实施办法》的政策解读"
+              },
+              "institution": {
+                "value": "北京市怀柔区文化产业发展促进中心",
+                "evidence": "信息来源：北京市怀柔区文化产业发展促进中心"
+              },
+              "publication_date": {
+                "value": "2026-12-30",
+                "evidence": "发布时间：2026-12-30"
+              },
+              "instrument_type": {
+                "value": "政策解读",
+                "evidence": "您现在的位置： 首页 > 政策法规 > 政策解读"
+              },
+              "target_group": {
+                "value": "在怀柔创作出品并在各类平台正式上线播出AI短剧、AI微短剧的企业",
+                "evidence": "符合相关法律规定，在怀柔创作出品并在各类平台正式上线播出AI短剧、AI微短剧的企业。"
+              },
+              "support_method": {
+                "value": "补贴算力券",
+                "evidence": "按AI短剧实际制作时长对应总算力成本的30%补贴算力券"
+              },
+              "subsidy_ratio": {
+                "value": "30%",
+                "evidence": "按AI短剧实际制作时长对应总算力成本的30%补贴算力券"
+              },
+              "subsidy_cap": {
+                "value": "单部支持额度最高2万元",
+                "evidence": "单部支持额度最高2万元"
+              }
+            },
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "0001cad972419479415b32cd": {
+      "source_url": "https://openai.com/es-419/index/learn-teach-chatgpt-work-codex/",
+      "source_id": "global-discovery",
+      "category": "world-university",
+      "institution": "openai.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-01T14:48:53+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Nuevas formas de aprender y enseñar con ChatGPT Work y Codex",
+          "publication_date": "2026-12-22",
+          "format": "HTML",
+          "keywords": [
+            "ChatGPT Edu"
+          ],
+          "excerpt": "s están disponibles tanto mediante ChatGPT Edu como en las implementaciones distritales de ChatGPT para D",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "f39fc28fec48b9aa6ad14f979c1d64fd1ceaff0b2f2b633964ba87bbc38d66d8",
+          "fingerprint": "59778dbfeaed8cfeb93ba93719c04b045b56ebdb65d5690351526ee51f8b5520",
+          "observed_at": "2027-01-01T14:48:53+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2027-01-01T14:52:19+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "ee94940a7282ee9a733c3992": {
+      "source_url": "https://www.zaobao.com.sg/news/china/story20261213-10147996?ref=sidebar-realtime",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "www.zaobao.com.sg",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-01T14:49:13+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "中国多地密集推出“算力券” 算力政策从建设转向消费端",
+          "publication_date": "2026-12-13",
+          "format": "HTML",
+          "keywords": [
+            "算力券",
+            "模型券",
+            "语料券",
+            "算力补贴"
+          ],
+          "excerpt": "2026年12月13日 17:46 小 标准 中 大 延伸阅读 海南推算力券 企业每年最高获补贴200万元人民币 陈婧：中国经济的老问题和新挑战 中国多地密集推出“算力券” 算力政策从建设转向消费端 中国多地陆",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "补贴则是20%"
+            ],
+            "资金额度": [
+              "补贴200万元",
+              "兑现金额不少于1万元",
+              "兑现金额可达200万元"
+            ],
+            "支持对象": [
+              "支持对象除了一般企业，也涵盖科研机构、高校、医疗机构和一人公司"
+            ]
+          },
+          "content_sha256": "ee077e8fe138f46790aaa7a96a60f1bc5191e0608d2693dad739893e6042590f",
+          "fingerprint": "818f8c186f269f41045f95577aeb47306c2d11ee5185fe7fbda1111e53623580",
+          "observed_at": "2027-01-01T14:49:13+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2026-12-27T21:14:59+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "中国多地陆续推出“算力券”政策",
+                "evidence": "中国多地陆续推出“算力券”政策，借此培育数码经济并扶持国产算力。"
+              },
+              "institution": {
+                "value": "海南省发改委",
+                "evidence": "以海南省为例，当地发改委本月初印发的《海南省算力券管理办法》明确"
+              },
+              "publication_date": {
+                "value": "2026年12月13日",
+                "evidence": "发布 / 2026年12月13日 17:46"
+              },
+              "instrument_type": {
+                "value": "算力券",
+                "evidence": "中国多地陆续推出“算力券”政策，通过财政补贴降低企业、高校和科研院所等机构使用人工智能（AI）算力的成本"
+              },
+              "target_group": {
+                "value": "企业、高校和科研院所等机构",
+                "evidence": "通过财政补贴降低企业、高校和科研院所等机构使用人工智能（AI）算力的成本"
+              },
+              "support_method": {
+                "value": "财政补贴",
+                "evidence": "通过财政补贴降低企业、高校和科研院所等机构使用人工智能（AI）算力的成本"
+              },
+              "subsidy_ratio": {
+                "value": "20％",
+                "evidence": "企业购买智能算力服务，可按购买金额获得20％奖励"
+              },
+              "subsidy_cap": {
+                "value": "200万元",
+                "evidence": "同年累计兑现金额可达200万元"
+              },
+              "budget": {
+                "value": "1亿元",
+                "evidence": "把年度补贴额从1000万元提高至1亿元"
+              },
+              "quota_period": {
+                "value": "同年",
+                "evidence": "同年累计兑现金额可达200万元"
+              },
+              "funding_source": {
+                "value": "超长期特别国债资金",
+                "evidence": "中国中央政府动用超长期特别国债资金试点发放AI券"
+              }
+            },
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "7a437c044063f4bca7f27b6e": {
+      "source_url": "http://www.18sz.com/news/show.php?itemid=22856",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "www.18sz.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-01T14:49:16+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "海南推算力券给予20%奖励 企业每年最高获补贴200万元",
+          "publication_date": "2026-12-13",
+          "format": "HTML",
+          "keywords": [
+            "算力券"
+          ],
+          "excerpt": "E 酒店 HOTEL 当前位置： 首页 > 资讯 > 国内 > 海南推算力券给予20%奖励 企业每年最高获补贴200万元 使用手机微信“扫一扫”功能，扫描以下二维码，即可将本文分享到“ 朋友圈 ”中。 海南推算",
+          "attachments": [],
+          "field_signals": {
+            "资金额度": [
+              "补贴200万元",
+              "补贴，每次兑现金额不得低于1万元",
+              "补贴，单家企业每年最高可获200万元"
+            ]
+          },
+          "content_sha256": "9e328c7c9c60b07f2debca0883ffb97fe81d9f9dc53477544725193a787f9058",
+          "fingerprint": "d897aa76d738d046dc034cf0dd4a5345a027520fcf5d523bbe6830381067e043",
+          "observed_at": "2027-01-01T14:49:16+08:00"
+        }
+      ]
+    },
+    "41b238780c14eaa7856c2395": {
+      "source_url": "https://chinaopc.com/article/china-opc-compute-vouchers-token-loans-comparison-2026-12",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "chinaopc.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-01T14:49:18+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "2026年底OPC算力券与Token算力贷政策对比_ChinaOPC",
+          "publication_date": "2026-12-14",
+          "format": "HTML",
+          "keywords": [
+            "算力券",
+            "模型券",
+            "Token券",
+            "算力补贴"
+          ],
+          "excerpt": "所长 在公开落地的标杆政策中，杭州提出OPC每年最高可申领1000万元算力券，并支持叠加模型券与Token券，适合重度训练与高并发SaaS出海项目；北京海淀对符合条件的OPC按50%比例给予模型券（词元调用费）",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "支持对象，自主可控智能算力补贴比例最高可达60%"
+            ],
+            "资金额度": [
+              "补贴，年度上限达200万元"
+            ],
+            "支持对象": [
+              "支持对象，自主可控智能算力补贴比例最高可达60%"
+            ]
+          },
+          "content_sha256": "06c14a77fcad7a4e8be15b88a8968425196cb306996846a900a0c230a92676ce",
+          "fingerprint": "cede74b2b0fee75f46a8f291c1f3f37d2292316f3011c7a01e883c725b0c49c6",
+          "observed_at": "2027-01-01T14:49:18+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2027-01-01T14:51:47+08:00",
+            "relevant": true,
+            "fields": {
+              "institution": {
+                "value": "杭州、海淀、成都",
+                "evidence": "杭州、海淀、成都各有所长"
+              },
+              "publication_date": {
+                "value": "2026年12月",
+                "evidence": "综合2026年12月各省市算力券、模型券及Token算力贷公开政策报道整理。"
+              },
+              "instrument_type": {
+                "value": "算力券",
+                "evidence": "杭州提出OPC每年最高可申领1000万元算力券"
+              },
+              "target_group": {
+                "value": "OPC",
+                "evidence": "北京海淀对符合条件的OPC按50%比例给予模型券（词元调用费）补贴"
+              },
+              "support_method": {
+                "value": "算力券",
+                "evidence": "杭州提出OPC每年最高可申领1000万元算力券，并支持叠加模型券与Token券"
+              },
+              "subsidy_ratio": {
+                "value": "50%",
+                "evidence": "北京海淀对符合条件的OPC按50%比例给予模型券（词元调用费）补贴"
+              },
+              "subsidy_cap": {
+                "value": "1000万元",
+                "evidence": "杭州提出OPC每年最高可申领1000万元算力券"
+              },
+              "quota_period": {
+                "value": "每年",
+                "evidence": "杭州提出OPC每年最高可申领1000万元算力券"
+              }
+            },
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "fcf9f42d429cd3c104ff9323": {
+      "source_url": "https://tw.news.yahoo.com/%E5%8C%97%E4%BA%AC%E8%A7%80%E5%AF%9F-%E4%B8%AD%E5%9C%8B%E7%AE%97%E5%8A%9B%E5%88%B8%E8%A3%9C%E8%B2%BC%E5%8A%A0%E7%A2%BC-%E5%8C%97%E4%BA%AC-%E4%B8%8A%E6%B5%B7-%E5%BB%A3%E5%B7%9E%E7%96%8A%E5%8A%A0%E5%8D%80%E7%B4%9A%E8%A3%9C%E5%8A%A9-125123552.html",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "tw.news.yahoo.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-01T14:49:20+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "北京觀察》中國算力券補貼加碼！北京、上海、廣州疊加區級補助，地方政府為何突然砸錢發券？",
+          "publication_date": "2026-12-15",
+          "format": "HTML",
+          "keywords": [
+            "算力券"
+          ],
+          "excerpt": "者出席（中央社） 中國地方政府掀起新一輪AI算力補貼競賽。從武漢將年度算力券補貼規模提高至1億元人民幣，到海南提供企業最高200萬元補貼，再到杭州對國產算力設備祭出更高補助比例，算力政策正出現明顯轉向：過去比拚",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "ab3dca168602e2bcce31596726c466b7b90833cace7450f8ceda70f6063c16eb",
+          "fingerprint": "1b5db6db63203c9f6994b96db9a74d4bcb7d338816f35f263568f4a6a3d6a3f0",
+          "observed_at": "2027-01-01T14:49:20+08:00"
+        }
+      ]
+    },
+    "38e66b821bfc61d921488b7a": {
+      "source_url": "https://developer.aliyun.com/article/1798419",
+      "source_id": "global-discovery",
+      "category": "cn-university",
+      "institution": "developer.aliyun.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-01T14:49:22+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "阿里云千问大模型入门实操，网页端免费使用、API 免费额度申领全流程",
+          "publication_date": "2026-12-13",
+          "format": "HTML",
+          "keywords": [
+            "免费Token",
+            "Token额度"
+          ],
+          "excerpt": "不敢尝试API开发。千问大模型提供网页端免费对话，同时平台向新用户发放免费Token额度，用户可以零成本测试全部Qwen系列模型。普通用户可以用来日常学习办公，开发者能够调试脚本、验证Agent原型。本文梳理网",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "b97a9bb51f6c80287bbe258a8d931177bae518d902410bbb2a6d9ddf783a7cae",
+          "fingerprint": "8eea777eca9741c0e5486a32717043662a98467f0b2aa2a67f9151abcbf88b5d",
+          "observed_at": "2027-01-01T14:49:22+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2027-01-01T14:52:36+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "be91d5e9d478e14fbd4f9b70": {
+      "source_url": "https://aihot.news/free-tokens",
+      "source_id": "global-discovery",
+      "category": "cn-university",
+      "institution": "aihot.news",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-01T14:49:41+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "大模型免费额度汇总与 Token 领取指南（Token 羊毛） · AIHOT",
+          "publication_date": "2027-01-01",
+          "format": "HTML",
+          "keywords": [
+            "算力",
+            "大模型",
+            "推理",
+            "免费",
+            "额度"
+          ],
+          "excerpt": " P PhanthyWork 能当 API 用 每天都能领 华为云码道免费版每日签到领 50 积分 码道内置模型，如 Kimi K3.1 Pro、GLM-5.3-Flash、DeepSeek V4.1 Flas",
+          "attachments": [],
+          "field_signals": {
+            "词元额度": [
+              "免费领 1 亿 Token",
+              "免费 去用 七牛云 Conatus 每天免费用 1 亿 Token",
+              "免费用 1 亿 Token"
+            ]
+          },
+          "content_sha256": "22b7f651e10648d9497c7a77546cca44c9d24372073e469bcd4fd0323eb5dd62",
+          "fingerprint": "a334e60863b20af25f0c3681baae665e14ca4ab793fae203019e5de207fa4ce0",
+          "observed_at": "2027-01-01T14:49:41+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2027-01-01T14:51:17+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "f696dc252a8863db22110381": {
+      "source_url": "https://grokipedia.com/page/List_of_Chinese_universities_providing_free_AI_tokens",
+      "source_id": "global-discovery",
+      "category": "cn-university",
+      "institution": "grokipedia.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-01T14:49:53+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "List of Chinese universities providing free AI tokens — Grokipedia",
+          "publication_date": "2026-12-14",
+          "format": "HTML",
+          "keywords": [
+            "算力券"
+          ],
+          "excerpt": "e computing voucher 2.0” plan (清华专属算力券2.0). Over three years it would provide 30 million yuan of dedicate",
+          "attachments": [],
+          "field_signals": {
+            "词元额度": [
+              "quota of 100 million tokens"
+            ]
+          },
+          "content_sha256": "7b58dbda500ce8f9e41e7d67d17f61e43d0d154fb530e893c3427ff2c658a984",
+          "fingerprint": "ed7fdab1833fc763d965cfedd639d4702f3668091cc0201e155aa7176036eeb3",
+          "observed_at": "2027-01-01T14:49:53+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2027-01-01T14:51:51+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "“人工智能+教育”行动计划",
+                "evidence": "issued the “Artificial Intelligence + Education” action plan, document 教科信〔2026〕1号"
+              },
+              "institution": {
+                "value": "Ministry of Education",
+                "evidence": "On 2 April 2026 the Ministry of Education , with the National Development and Reform Commission, the Ministry of Industry and Information Technology, the Ministry of Science and Technology, and the National Data Administration, issued the “Artificial Intelligence + Education” action plan"
+              },
+              "publication_date": {
+                "value": "2 April 2026",
+                "evidence": "On 2 April 2026 the Ministry of Education , with the National Development and Reform Commission, the Ministry of Industry and Information Technology, the Ministry of Science and Technology, and the National Data Administration, issued the “Artificial Intelligence + Education” action plan"
+              },
+              "instrument_type": {
+                "value": "action plan",
+                "evidence": "issued the “Artificial Intelligence + Education” action plan"
+              },
+              "target_group": {
+                "value": "students and faculty",
+                "evidence": "2026 campus programs giving students and faculty free large-model tokens, credits, or computing vouchers"
+              },
+              "support_method": {
+                "value": "free large-model tokens, credits, or computing vouchers",
+                "evidence": "2026 campus programs giving students and faculty free large-model tokens, credits, or computing vouchers"
+              },
+              "document_number": {
+                "value": "教科信〔2026〕1号",
+                "evidence": "issued the “Artificial Intelligence + Education” action plan, document 教科信〔2026〕1号"
+              },
+              "parent_document_number": {
+                "value": "国发〔2025〕11号",
+                "evidence": "the State Council opinion of 21 August 2025 on deepening the “AI+” initiative, 国发〔2025〕11号"
+              }
+            },
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "f9c4b68c3a32dca8d0830e7c": {
+      "source_url": "https://developer.aliyun.com/article/1800052",
+      "source_id": "global-discovery",
+      "category": "cn-university",
+      "institution": "developer.aliyun.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-01T14:50:26+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "阿里云百炼平台入口全指引：官网与控制台地址、免费 Token 领取核验与 API 接入成本优化实操",
+          "publication_date": "2026-12-16",
+          "format": "HTML",
+          "keywords": [
+            "算力",
+            "大模型",
+            "推理",
+            "免费",
+            "额度"
+          ],
+          "excerpt": "很多人第一次接触大模型开发，卡住的地方并不是写代码，而是找不到门。阿里云百炼把入口拆成了两套：一套是面向业务决策者的产品官网，负责产品介绍、报价展示与新人权益领取；另一套是面向开发者的管理控制台，负责创建密钥、",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "5ef6acb4d2028959b69832ac302f12759997b6f3f4a909417e32e69b736db450",
+          "fingerprint": "4e9ac638046e45b7ffb9ad8688e8e735bcbdf89a5277bfdc644f516ceb06ef34",
+          "observed_at": "2027-01-01T14:50:26+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2027-01-01T14:52:27+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "已提取"
+          }
+        }
+      ]
     }
   },
   "search_hits": {
@@ -36467,7 +36989,7 @@
       "discovery_channel": "Tavily",
       "query": "模型券 词元券 推理算力 API调用 补贴",
       "category_hint": "cn-government",
-      "last_processed_at": "2026-12-31T05:41:06+08:00",
+      "last_processed_at": "2027-01-01T14:48:33+08:00",
       "processing_status": "failed"
     },
     "d2cb93908ecbb46d8887ec5e": {
@@ -43679,7 +44201,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-31T05:42:14+08:00",
+      "last_processed_at": "2027-01-01T14:50:08+08:00",
       "processing_status": "ok"
     },
     "6651b946df1ecec8ebda3754": {
@@ -43692,7 +44214,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-31T05:42:28+08:00",
+      "last_processed_at": "2027-01-01T14:50:21+08:00",
       "processing_status": "failed"
     },
     "23825a918390bfc550796905": {
@@ -43705,7 +44227,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-31T05:42:32+08:00",
+      "last_processed_at": "2027-01-01T14:50:25+08:00",
       "processing_status": "ok"
     },
     "e0ac7cf910ca851d48b4f6ae": {
@@ -43718,7 +44240,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-31T05:42:36+08:00",
+      "last_processed_at": "2027-01-01T14:50:34+08:00",
       "processing_status": "ok"
     },
     "0c031bc755ebcc38fc808b76": {
@@ -43744,7 +44266,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-31T05:42:41+08:00",
+      "last_processed_at": "2027-01-01T14:50:38+08:00",
       "processing_status": "ok"
     },
     "2acb450ef7f09f72067e478f": {
@@ -43757,7 +44279,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-31T05:42:42+08:00",
+      "last_processed_at": "2027-01-01T14:50:39+08:00",
       "processing_status": "ok"
     },
     "e70925efd09e385e3d58cafe": {
@@ -44808,7 +45330,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-31T05:41:55+08:00",
+      "last_processed_at": "2027-01-01T14:49:44+08:00",
       "processing_status": "ok"
     },
     "c64c928ff041beaa328fc24e": {
@@ -44821,7 +45343,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-31T05:42:01+08:00",
+      "last_processed_at": "2027-01-01T14:49:51+08:00",
       "processing_status": "partial"
     },
     "8f66a3506aa6f2a9f82d70db": {
@@ -44847,7 +45369,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-31T05:42:04+08:00",
+      "last_processed_at": "2027-01-01T14:49:56+08:00",
       "processing_status": "ok"
     },
     "ab2f8272b7b961d3802d140f": {
@@ -44860,7 +45382,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-31T05:42:09+08:00",
+      "last_processed_at": "2027-01-01T14:50:01+08:00",
       "processing_status": "ok"
     },
     "feaff4239895696e53cc3f0a": {
@@ -44873,7 +45395,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-31T05:42:11+08:00",
+      "last_processed_at": "2027-01-01T14:50:05+08:00",
       "processing_status": "failed"
     },
     "4e13680d8f388d4184f659aa": {
@@ -45523,7 +46045,7 @@
       "discovery_channel": "Tavily",
       "query": "数据券 语料券 实施细则",
       "category_hint": "cn-government",
-      "last_processed_at": "2026-12-31T05:41:45+08:00",
+      "last_processed_at": "2027-01-01T14:49:36+08:00",
       "processing_status": "failed"
     },
     "39c276b9ca73ea0c960e08e4": {
@@ -45536,7 +46058,7 @@
       "discovery_channel": "Tavily",
       "query": "数据券 语料券 实施细则",
       "category_hint": "cn-government",
-      "last_processed_at": "2026-12-31T05:41:51+08:00",
+      "last_processed_at": "2027-01-01T14:49:40+08:00",
       "processing_status": "ok"
     },
     "79d0bfbaf347c417e448998b": {
@@ -47213,7 +47735,7 @@
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
       "category_hint": "world-university",
-      "last_processed_at": "2026-12-31T05:41:25+08:00",
+      "last_processed_at": "2027-01-01T14:49:17+08:00",
       "processing_status": "failed"
     },
     "88de9808136a88b6de57e0ef": {
@@ -48018,7 +48540,9 @@
       "first_seen_at": "2026-12-20T03:18:54+08:00",
       "discovery_channel": "Tavily",
       "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2027-01-01T14:48:44+08:00",
+      "processing_status": "ok"
     },
     "9ab2a0f139b962250a850d7f": {
       "url": "https://hogrid.com/blog/inteligencia-artificial/supercomputador-ufpe-pesquisas-ia",
@@ -48029,7 +48553,9 @@
       "first_seen_at": "2026-12-20T03:18:54+08:00",
       "discovery_channel": "Tavily",
       "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2027-01-01T14:48:46+08:00",
+      "processing_status": "ok"
     },
     "ad51449817495f0ed79113f0": {
       "url": "https://www.ssdnodes.com/learn/lang/pt/claude-for-students",
@@ -48040,7 +48566,9 @@
       "first_seen_at": "2026-12-20T03:18:54+08:00",
       "discovery_channel": "Tavily",
       "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2027-01-01T14:48:47+08:00",
+      "processing_status": "ok"
     },
     "96495b30b9a821e61c98cab3": {
       "url": "https://openai.com/es-419/index/learn-teach-chatgpt-work-codex",
@@ -48051,7 +48579,9 @@
       "first_seen_at": "2026-12-20T03:18:54+08:00",
       "discovery_channel": "Tavily",
       "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2027-01-01T14:48:53+08:00",
+      "processing_status": "ok"
     },
     "341ddb51e97a3654add773e9": {
       "url": "https://www.ucr.ac.cr/noticias/2026/12/16/la-universidad-de-costa-rica-revela-radiografia-sobre-el-uso-de-inteligencia-artificial-en-estudiantes-de-ultimo-ano.html",
@@ -48062,7 +48592,9 @@
       "first_seen_at": "2026-12-20T03:18:54+08:00",
       "discovery_channel": "Tavily",
       "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2027-01-01T14:48:59+08:00",
+      "processing_status": "ok"
     },
     "5c47d81b4d778e46382e1759": {
       "url": "https://www.espaciosdeeducacionsuperior.es/12/12/2026/seis-preguntas-para-poner-el-aprendizaje-en-el-centro-del-debate-sobre-ia-y-educacion",
@@ -48073,7 +48605,9 @@
       "first_seen_at": "2026-12-20T03:18:54+08:00",
       "discovery_channel": "Tavily",
       "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2027-01-01T14:49:03+08:00",
+      "processing_status": "ok"
     },
     "ee94940a7282ee9a733c3992": {
       "url": "https://www.zaobao.com.sg/news/china/story20261213-10147996?ref=sidebar-realtime",
@@ -48084,7 +48618,9 @@
       "first_seen_at": "2026-12-20T12:55:59+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 智算券 训力券 申报 兑付",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2027-01-01T14:49:13+08:00",
+      "processing_status": "ok"
     },
     "c1c3044054b64081cbeb93c5": {
       "url": "https://linux.do/t/topic/3352125",
@@ -48095,7 +48631,9 @@
       "first_seen_at": "2026-12-20T12:55:59+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 智算券 训力券 申报 兑付",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2027-01-01T14:49:14+08:00",
+      "processing_status": "failed"
     },
     "7a437c044063f4bca7f27b6e": {
       "url": "http://www.18sz.com/news/show.php?itemid=22856",
@@ -48106,7 +48644,9 @@
       "first_seen_at": "2026-12-20T12:55:59+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 智算券 训力券 申报 兑付",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2027-01-01T14:49:16+08:00",
+      "processing_status": "ok"
     },
     "41b238780c14eaa7856c2395": {
       "url": "https://chinaopc.com/article/china-opc-compute-vouchers-token-loans-comparison-2026-12",
@@ -48117,7 +48657,9 @@
       "first_seen_at": "2026-12-20T12:55:59+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 智算券 训力券 申报 兑付",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2027-01-01T14:49:18+08:00",
+      "processing_status": "ok"
     },
     "fcf9f42d429cd3c104ff9323": {
       "url": "https://tw.news.yahoo.com/%E5%8C%97%E4%BA%AC%E8%A7%80%E5%AF%9F-%E4%B8%AD%E5%9C%8B%E7%AE%97%E5%8A%9B%E5%88%B8%E8%A3%9C%E8%B2%BC%E5%8A%A0%E7%A2%BC-%E5%8C%97%E4%BA%AC-%E4%B8%8A%E6%B5%B7-%E5%BB%A3%E5%B7%9E%E7%96%8A%E5%8A%A0%E5%8D%80%E7%B4%9A%E8%A3%9C%E5%8A%A9-125123552.html",
@@ -48128,7 +48670,9 @@
       "first_seen_at": "2026-12-20T12:55:59+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 智算券 训力券 申报 兑付",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2027-01-01T14:49:20+08:00",
+      "processing_status": "ok"
     },
     "f696dc252a8863db22110381": {
       "url": "https://grokipedia.com/page/List_of_Chinese_universities_providing_free_AI_tokens",
@@ -48139,7 +48683,9 @@
       "first_seen_at": "2026-12-20T12:56:00+08:00",
       "discovery_channel": "Tavily",
       "query": "高校 信息化 免费 大模型 API Token 额度",
-      "category_hint": "cn-university"
+      "category_hint": "cn-university",
+      "last_processed_at": "2027-01-01T14:49:53+08:00",
+      "processing_status": "ok"
     },
     "38e66b821bfc61d921488b7a": {
       "url": "https://developer.aliyun.com/article/1798419",
@@ -48150,7 +48696,9 @@
       "first_seen_at": "2026-12-20T12:56:00+08:00",
       "discovery_channel": "Tavily",
       "query": "高校 信息化 免费 大模型 API Token 额度",
-      "category_hint": "cn-university"
+      "category_hint": "cn-university",
+      "last_processed_at": "2027-01-01T14:49:22+08:00",
+      "processing_status": "ok"
     },
     "32bcf881e4c04d33e4e9e150": {
       "url": "https://x.com/Bengz168/status/2132721063704645877",
@@ -48161,7 +48709,9 @@
       "first_seen_at": "2026-12-20T12:56:00+08:00",
       "discovery_channel": "Tavily",
       "query": "高校 信息化 免费 大模型 API Token 额度",
-      "category_hint": "cn-university"
+      "category_hint": "cn-university",
+      "last_processed_at": "2027-01-01T14:49:22+08:00",
+      "processing_status": "failed"
     },
     "161c96343eb33818d574dbed": {
       "url": "https://x.com/QQTeng/status/2133345265306464478",
@@ -48172,7 +48722,9 @@
       "first_seen_at": "2026-12-20T12:56:00+08:00",
       "discovery_channel": "Tavily",
       "query": "高校 信息化 免费 大模型 API Token 额度",
-      "category_hint": "cn-university"
+      "category_hint": "cn-university",
+      "last_processed_at": "2027-01-01T14:50:05+08:00",
+      "processing_status": "failed"
     },
     "f9c4b68c3a32dca8d0830e7c": {
       "url": "https://developer.aliyun.com/article/1800052",
@@ -48183,7 +48735,9 @@
       "first_seen_at": "2026-12-20T12:56:00+08:00",
       "discovery_channel": "Tavily",
       "query": "高校 信息化 免费 大模型 API Token 额度",
-      "category_hint": "cn-university"
+      "category_hint": "cn-university",
+      "last_processed_at": "2027-01-01T14:50:26+08:00",
+      "processing_status": "ok"
     },
     "be91d5e9d478e14fbd4f9b70": {
       "url": "https://aihot.news/free-tokens",
@@ -48194,7 +48748,9 @@
       "first_seen_at": "2026-12-20T12:56:00+08:00",
       "discovery_channel": "Tavily",
       "query": "高校 信息化 免费 大模型 API Token 额度",
-      "category_hint": "cn-university"
+      "category_hint": "cn-university",
+      "last_processed_at": "2027-01-01T14:49:41+08:00",
+      "processing_status": "ok"
     },
     "6b6a623202c88c13e9e767c8": {
       "url": "https://www.instagram.com/p/Dg7bZKjsLrE",
@@ -49113,7 +49669,7 @@
       "discovery_channel": "Tavily",
       "query": "大学 网络中心 词元 资源积分 追加配额",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-31T05:41:19+08:00",
+      "last_processed_at": "2027-01-01T14:48:57+08:00",
       "processing_status": "ok"
     },
     "0276885ae014f0ebf00f1bb9": {
@@ -49691,7 +50247,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2026-12-31T05:41:15+08:00",
+      "last_processed_at": "2027-01-01T14:48:49+08:00",
       "processing_status": "ok"
     },
     "e90e54700319d9ffe66eaaad": {
@@ -52511,7 +53067,7 @@
       "discovery_channel": "Tavily",
       "query": "政府 生成AI 計算資源 公募 AI 컴퓨팅 자원 지원",
       "category_hint": "world-government",
-      "last_processed_at": "2026-12-31T05:41:10+08:00",
+      "last_processed_at": "2027-01-01T14:48:43+08:00",
       "processing_status": "ok"
     },
     "6442c5acb3f79d87dd054861": {
@@ -55933,6 +56489,217 @@
       "first_seen_at": "2027-01-01T05:32:40+08:00",
       "discovery_channel": "Tavily",
       "query": "大学 学生 教職員 生成AI 無償 API 대학 학생 생성형 AI 무료",
+      "category_hint": "world-university"
+    },
+    "cd14c44b7cee9e2704ab6b55": {
+      "url": "https://cj.sina.com.cn/articles/view/4035885795/f08ebae3072021vgs?from=tech",
+      "title": "在南昌开AI小公司，能领到红谷滩的算力券补贴吗？_新浪财经",
+      "publisher_domain": "cj.sina.com.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:30+08:00",
+      "discovery_channel": "Tavily",
+      "query": "算力券 智算券 训力券 申报 兑付",
+      "category_hint": "cn-government"
+    },
+    "711d9d686d5a43dc760e900f": {
+      "url": "https://cj.sina.com.cn/articles/view/9013270924/2193b998c07201z0dq?from=tech",
+      "title": "南昌公司领了算力券，省下来的钱会给员工涨薪吗？_新浪财经",
+      "publisher_domain": "cj.sina.com.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:30+08:00",
+      "discovery_channel": "Tavily",
+      "query": "算力券 智算券 训力券 申报 兑付",
+      "category_hint": "cn-government"
+    },
+    "5b48b715007a792bdafe2584": {
+      "url": "https://cj.sina.com.cn/articles/view/8391877342/1f431e2de07201eymk?from=tech",
+      "title": "南昌大学生创业做AI项目，能申请红谷滩算力券吗？_新浪财经",
+      "publisher_domain": "cj.sina.com.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:30+08:00",
+      "discovery_channel": "Tavily",
+      "query": "算力券 智算券 训力券 申报 兑付",
+      "category_hint": "cn-government"
+    },
+    "f3e685af7661799dfceb428f": {
+      "url": "https://cj.sina.com.cn/articles/view/8267265960/1ecc477a807201ad13?from=tech",
+      "title": "红谷滩算力券在支付宝申领，整个流程麻烦不麻烦？_新浪财经",
+      "publisher_domain": "cj.sina.com.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:30+08:00",
+      "discovery_channel": "Tavily",
+      "query": "算力券 智算券 训力券 申报 兑付",
+      "category_hint": "cn-government"
+    },
+    "2d44c2240ed9f989ef68a874": {
+      "url": "https://www.ncsti.gov.cn/zcfg/zcjd/202612/t20261230_270903.html",
+      "title": "《中国影都人工智能算力服务平台智能影像算力服务实施办法》的政策解读",
+      "publisher_domain": "www.ncsti.gov.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:30+08:00",
+      "discovery_channel": "Tavily",
+      "query": "算力券 智算券 训力券 申报 兑付",
+      "category_hint": "cn-government",
+      "last_processed_at": "2027-01-01T14:48:39+08:00",
+      "processing_status": "ok"
+    },
+    "cb2f2539d6da160d144eacfb": {
+      "url": "https://www.csdn.net/detail/weixin_33525298/330304",
+      "title": "免费大模型API额度领取后，从配额模型到调用排错的完整链路 - CSDN",
+      "publisher_domain": "www.csdn.net",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:30+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 信息化 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "fcce2e7d3e88bbae4babcf68": {
+      "url": "https://developer.aliyun.com/article/1806337",
+      "title": "通义千问大模型入门实操——网页端免费使用，API 免费额度申领全流程-阿里云开发者社区",
+      "publisher_domain": "developer.aliyun.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:30+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 信息化 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "c4a9cf998e0e9b466c05c543": {
+      "url": "https://www.youtube.com/watch?v=WrsgaFCg-rg",
+      "title": "免费大模型 API 对比：Inferaft 每天 1000 万 token、TokenRouter 与 AMD Token Lab 怎么选",
+      "publisher_domain": "www.youtube.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:30+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 信息化 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "ac4a8e745ad1e70479e2f3d4": {
+      "url": "https://github.com/AIPMAndy/FreeToken",
+      "title": "GitHub - AIPMAndy/FreeToken: 免费 AI API 额度大全（定期复核）：Gemini、OpenRouter、Groq、DeepSeek、硅基流动等免费 Token 申请入口与限额｜Free LLM API keys & credits 2026 ｜ 微信 AIPMAndy · 官网 https://metaver.vip/ · GitHub",
+      "publisher_domain": "github.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:30+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 信息化 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "5232e1e0b4013ea72b7de076": {
+      "url": "https://x.com/GrokHackers/status/2137518934265880644",
+      "title": "加密哥哥 on X: \"钱包别急着给大模型月卡续费：今天 43 条免费 AI 额度全列好了，最大一条每天白送 1 亿 Token，全部按官网原页核过金额和截止日！ Token之家 AI红包今天（12 月 27 日）更新到 4…\"",
+      "publisher_domain": "x.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:30+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 信息化 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "59e1122696dde97c8ada42d3": {
+      "url": "https://developer.aliyun.com/article/1808310",
+      "title": "阿里云新用户租用服务器价目表：38 元轻量起、99 元与 199 元续费同价及 GPU 四折-阿里云开发者社区",
+      "publisher_domain": "developer.aliyun.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:30+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 信息化 免费 大模型 API Token 额度",
+      "category_hint": "cn-university"
+    },
+    "cdd0aa3170303ddcce841a0b": {
+      "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/ai-grants-for-african-ngos-international-donors-emerging-funding-opportunities-and-application-strategies",
+      "title": "AI Grants for African NGOs: International Donors, Emerging Funding Opportunities and Application Strategies - fundsforNGOs",
+      "publisher_domain": "www2.fundsforngos.org",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:31+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits grants startups public research Asia Africa Middle East",
+      "category_hint": "world-government"
+    },
+    "840a08f8a75dc7c5586b0797": {
+      "url": "https://toppingafrica.com/africas-300000-ai-startup-prize-eligibility-deadline-and-founder-checklist",
+      "title": "African AI Startup Grants: $300K Prize Guide 2027 - Topping Africa",
+      "publisher_domain": "toppingafrica.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:31+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits grants startups public research Asia Africa Middle East",
+      "category_hint": "world-government"
+    },
+    "4c2b2f4cc61dcd3719914c4b": {
+      "url": "https://www.asiae.co.kr/en/article/IT/2026123015220312997",
+      "title": "Government to Invest 4.6 Trillion Won to Launch 'Frontier AI Company'... \"Taking on the Challenge of Developing a World-Top-Tier Model\" - The Asia Business Daily",
+      "publisher_domain": "www.asiae.co.kr",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:31+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits grants startups public research Asia Africa Middle East",
+      "category_hint": "world-government"
+    },
+    "d9030b58570d162226355ce1": {
+      "url": "https://www.storyboard18.com/digital/meity-backs-over-610-startups-under-genesis-scheme-ws-l-117774.htm",
+      "title": "MeitY's Rs 490 crore GENESIS scheme supports over 610 startups across India - Storyboard18",
+      "publisher_domain": "www.storyboard18.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:31+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits grants startups public research Asia Africa Middle East",
+      "category_hint": "world-government"
+    },
+    "09cec923b4b225c28a9ad7b0": {
+      "url": "https://www.instagram.com/reel/DhcyswlyTKJ",
+      "title": "khush on Instagram: \"🚨 BUILDING AN AI STARTUP IN INDIA? THIS COULD SAVE YOU LAKHS! One of the biggest expenses for AI sta…\"",
+      "publisher_domain": "www.instagram.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:31+08:00",
+      "discovery_channel": "Tavily",
+      "query": "government AI compute credits grants startups public research Asia Africa Middle East",
+      "category_hint": "world-government"
+    },
+    "d5eef411127b387c75856c1d": {
+      "url": "https://x.com/BigSultan0/status/2137073394495660044/photo/1",
+      "title": "BigSultan on X: \"Claude Ultra, ChatGPT Pro & Gemini for $0. Official free plans and AI credits for students, open-sou…\"",
+      "publisher_domain": "x.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:32+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
+      "category_hint": "world-university"
+    },
+    "fc1ab5b2d7ff2690fee9461c": {
+      "url": "https://x.com/qiuqiuqiu245/status/2136684681772851561",
+      "title": "天気の子 on X: \"🎄【年末年始のAIお得情報まとめ】12/26更新 年末の開発、まだ課金せずに乗り切れるかもしれません👀 Claude、ChatGPT、Geminiのキャンペーンから、個人開発に使える無料APIまで調べ…\"",
+      "publisher_domain": "x.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:32+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
+      "category_hint": "world-university"
+    },
+    "7561c2e343e1beb1bfc81f68": {
+      "url": "https://wisestar.tistory.com/entry/ChatGPT-Claude-Gemini-%EB%B9%84%EA%B5%90-%EB%AC%B4%EB%A3%8C-AI-%EC%B6%94%EC%B2%9C-2026-Perplexity-%ED%99%9C%EC%9A%A9%EB%B2%95",
+      "title": "ChatGPT Claude Gemini 비교｜무료 AI 추천 2026·Perplexity 활용법",
+      "publisher_domain": "wisestar.tistory.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-01T14:48:32+08:00",
+      "discovery_channel": "Tavily",
+      "query": "university campus free ChatGPT Claude Gemini researchers AI API credits",
       "category_hint": "world-university"
     }
   },
