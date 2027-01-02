@@ -32647,6 +32647,560 @@
           }
         }
       ]
+    },
+    "724c459aedf551debaec1eee": {
+      "source_url": "https://perq.sh/packs/student-ai-pack",
+      "source_id": "global-discovery",
+      "category": "world-university",
+      "institution": "perq.sh",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-02T21:38:45+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "Student AI pack",
+          "publication_date": "2027-01-01",
+          "format": "HTML",
+          "keywords": [
+            "compute credits",
+            "AI credits",
+            "API credits"
+          ],
+          "excerpt": "M ET OpenAI Up to $1,000 of OpenAI API credits, valid 12 months LLM APIs student/education Researchers (e",
+          "attachments": [],
+          "field_signals": {
+            "支持对象": [
+              "Eligibility Source Last verified GitHub Student Developer Pack (incl",
+              "eligibility confirmation by Tavily docs",
+              "Eligibility varies by program, many offers can’t be combined with each other, and most "
+            ]
+          },
+          "content_sha256": "90bef117b5141f9edcfb61f471a7fcff294c4423eb249ed75b22bf3693e63c1c",
+          "fingerprint": "62bc76e191d18a1f1065e3d13c99c3fb161d890664843ae0d8335d654f67f700",
+          "observed_at": "2027-01-02T21:38:45+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2027-01-02T21:42:24+08:00",
+            "relevant": false,
+            "fields": {},
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "a877036f991c73d133a15f67": {
+      "source_url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkenfcw6827636.shtml",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "finance.sina.com.cn",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-02T21:39:03+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "《成都市词元券实施方案（试行）》印发 助推AI模型开发与场景落地",
+          "publication_date": "2026-12-17",
+          "format": "HTML",
+          "keywords": [
+            "算力券",
+            "词元券"
+          ],
+          "excerpt": "经济和信息化局（以下简称“成都市经信局”）市新经济委牵头制定的《成都市词元券实施方案（试行）》（以下简称《方案》）正式印发。 根据《方案》，词元券是由成都市经信局市新经济委统筹发放，用于兑换词元服务的补贴工具，",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "支持标准：单个主体词元券支持额度不超过实际购买金额30%"
+            ],
+            "支持对象": [
+              "支持对象包括合法注册、依法经营，并使用词元服务的企事业单位、OPC（一人公司）、OPC社区运营主体、高校、科研机构等主体（以下简称“主体”），且主体未在《全国"
+            ]
+          },
+          "content_sha256": "2968ea12742d4c837dc3f583c9ed82d0adc21f45737676f230e3c85b55f6af85",
+          "fingerprint": "9c3e5f31767fc43ef373b106459950fa9b6e43d71f3dcf755ea11943b387814c",
+          "observed_at": "2027-01-02T21:39:03+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2027-01-02T21:42:50+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "《成都市词元券实施方案（试行）》",
+                "evidence": "《成都市词元券实施方案（试行）》（以下简称《方案》）正式印发"
+              },
+              "institution": {
+                "value": "成都市经济和信息化局",
+                "evidence": "成都市经济和信息化局（以下简称“成都市经信局”）市新经济委牵头制定的《成都市词元券实施方案（试行）》"
+              },
+              "publication_date": {
+                "value": "12月16日",
+                "evidence": "12月16日，为推动人工智能模型开发应用及其场景落地"
+              },
+              "instrument_type": {
+                "value": "词元券",
+                "evidence": "词元券是由成都市经信局市新经济委统筹发放，用于兑换词元服务的补贴工具"
+              },
+              "target_group": {
+                "value": "企事业单位、OPC（一人公司）、OPC社区运营主体、高校、科研机构等主体",
+                "evidence": "支持对象包括合法注册、依法经营，并使用词元服务的企事业单位、OPC（一人公司）、OPC社区运营主体、高校、科研机构等主体"
+              },
+              "support_method": {
+                "value": "用于兑换词元服务的补贴工具",
+                "evidence": "词元券是由成都市经信局市新经济委统筹发放，用于兑换词元服务的补贴工具"
+              },
+              "subsidy_ratio": {
+                "value": "不超过实际购买金额30%（小微企业不超过50%）",
+                "evidence": "单个主体词元券支持额度不超过实际购买金额30%（小微企业不超过50%）"
+              },
+              "subsidy_cap": {
+                "value": "全年最高200万元",
+                "evidence": "全年最高200万元，全市每年发放词元券总额不超过1亿元"
+              },
+              "budget": {
+                "value": "全市每年发放词元券总额不超过1亿元",
+                "evidence": "全年最高200万元，全市每年发放词元券总额不超过1亿元"
+              },
+              "quota_period": {
+                "value": "全年",
+                "evidence": "全年最高200万元"
+              },
+              "policy_status": {
+                "value": "正式印发",
+                "evidence": "《成都市词元券实施方案（试行）》（以下简称《方案》）正式印发"
+              }
+            },
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "1b69cfe421ef26c7401293bd": {
+      "source_url": "https://finance.sina.com.cn/roll/2026-12-17/doc-inkemqfn6449289.shtml",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "finance.sina.com.cn",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-02T21:39:05+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "从“一池算力”到千行百业 浙江打造AI创新发展高地",
+          "publication_date": "2026-12-17",
+          "format": "HTML",
+          "keywords": [
+            "算力补贴"
+          ],
+          "excerpt": "智能OPC创业护航十条，联合阿里云共建“Token专区”，给予60%的算力补贴，并推行“免申即享”——没有复杂的表格，补贴直接以代金券形式发放至企业云账户。 杭州启湾智创科技有限公司致力于开发“全流程工业化视频",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "补贴60%"
+            ],
+            "资金额度": [
+              "补贴2.9亿元"
+            ]
+          },
+          "content_sha256": "119b9952cf30f63965a51835c79d688b8b1295dbf3d67ef48997165a03f75ebd",
+          "fingerprint": "875da3a4c21ecc352dacf9e39e6e53183af28435e1045880be72f34655d66c51",
+          "observed_at": "2027-01-02T21:39:05+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2027-01-02T21:42:53+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "从“一池算力”到千行百业 浙江打造AI创新发展高地",
+                "evidence": "从“一池算力”到千行百业 浙江打造AI创新发展高地"
+              },
+              "institution": {
+                "value": "杭州高新区(滨江)",
+                "evidence": "杭州高新 （维权） 区(滨江)发布人工智能OPC创业护航十条"
+              },
+              "publication_date": {
+                "value": "12月17日",
+                "evidence": "中新网杭州12月17日电(傅飞扬)"
+              },
+              "instrument_type": {
+                "value": "人工智能OPC创业护航十条",
+                "evidence": "发布人工智能OPC创业护航十条"
+              },
+              "target_group": {
+                "value": "企业",
+                "evidence": "补贴直接以代金券形式发放至企业云账户"
+              },
+              "support_method": {
+                "value": "给予60%的算力补贴",
+                "evidence": "给予60%的算力补贴，并推行“免申即享”"
+              },
+              "subsidy_ratio": {
+                "value": "60%",
+                "evidence": "给予60%的算力补贴"
+              },
+              "budget": {
+                "value": "2.9亿元",
+                "evidence": "该省还争取到国家人工智能券补贴2.9亿元"
+              },
+              "funding_source": {
+                "value": "国家人工智能券补贴",
+                "evidence": "该省还争取到国家人工智能券补贴2.9亿元"
+              }
+            },
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "5ae149425abc29d839de66ab": {
+      "source_url": "https://finance.sina.com.cn/roll/2026-12-17/doc-inkemixq6548026.shtml",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "finance.sina.com.cn",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-02T21:39:06+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "从“一池算力”到千行百业 浙江打造AI创新发展高地",
+          "publication_date": "2026-12-17",
+          "format": "HTML",
+          "keywords": [
+            "算力补贴"
+          ],
+          "excerpt": "智能OPC创业护航十条，联合阿里云共建“Token专区”，给予60%的算力补贴，并推行“免申即享”——没有复杂的表格，补贴直接以代金券形式发放至企业云账户。 杭州启湾智创科技有限公司致力于开发“全流程工业化视频",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "补贴60%"
+            ],
+            "资金额度": [
+              "补贴2.9亿元"
+            ]
+          },
+          "content_sha256": "76251bd22b1d93b8c331a050f9860630a36e6ed8f70f57762028784786194930",
+          "fingerprint": "95a5952e7ce3a382bbb1e8545cc66630af4279d95699c75f32c526cb9e77ed99",
+          "observed_at": "2027-01-02T21:39:06+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2027-01-02T21:42:56+08:00",
+            "relevant": true,
+            "fields": {
+              "institution": {
+                "value": "杭州高新区(滨江)",
+                "evidence": "今年3月， 杭州高新 区(滨江)发布人工智能OPC创业护航十条，联合阿里云共建“Token专区”"
+              },
+              "publication_date": {
+                "value": "12月17日",
+                "evidence": "中新网杭州12月17日电(傅飞扬)"
+              },
+              "instrument_type": {
+                "value": "人工智能OPC创业护航十条",
+                "evidence": "杭州高新 区(滨江)发布人工智能OPC创业护航十条"
+              },
+              "target_group": {
+                "value": "企业",
+                "evidence": "补贴直接以代金券形式发放至企业云账户"
+              },
+              "support_method": {
+                "value": "给予60%的算力补贴",
+                "evidence": "联合阿里云共建“Token专区”，给予60%的算力补贴，并推行“免申即享”"
+              },
+              "subsidy_ratio": {
+                "value": "60%",
+                "evidence": "给予60%的算力补贴"
+              },
+              "budget": {
+                "value": "2.9亿元",
+                "evidence": "该省还争取到国家人工智能券补贴2.9亿元，约占全国发放总额一半"
+              },
+              "funding_source": {
+                "value": "国家人工智能券补贴",
+                "evidence": "该省还争取到国家人工智能券补贴2.9亿元"
+              }
+            },
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "78ce8ee7b4e012dab7fa1ade": {
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-17/10750250.shtml",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "www.chinanews.com.cn",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-02T21:39:07+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "从“一池算力”到千行百业 浙江打造AI创新发展高地",
+          "publication_date": "2026-12-17",
+          "format": "HTML",
+          "keywords": [
+            "算力补贴"
+          ],
+          "excerpt": "智能OPC创业护航十条，联合阿里云共建“Token专区”，给予60%的算力补贴，并推行“免申即享”——没有复杂的表格，补贴直接以代金券形式发放至企业云账户。 杭州启湾智创科技有限公司致力于开发“全流程工业化视频",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "补贴60%"
+            ],
+            "资金额度": [
+              "补贴2.9亿元"
+            ]
+          },
+          "content_sha256": "780d70458709e8c6e0f26c5a5f18b34ab2c374db27a38e5983989161131ec539",
+          "fingerprint": "748f345b78f6f86fe6a3114cd769b0bf343520e721ffb7371c76adb1632d0589",
+          "observed_at": "2027-01-02T21:39:07+08:00"
+        }
+      ]
+    },
+    "bcc822e254c8ef53823aa919": {
+      "source_url": "https://finance.eastmoney.com/a/202612173957849852.html",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "finance.eastmoney.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-02T21:39:09+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "从“一池算力”到千行百业 浙江打造AI创新发展高地 _ 东方财富网",
+          "publication_date": "2027-01-02",
+          "format": "HTML",
+          "keywords": [
+            "算力补贴"
+          ],
+          "excerpt": "能OPC创业护航十条，联合阿里云共建“Token专区”，给予 60%的算力补贴 ，并推行“免申即享”——没有复杂的表格，补贴直接以代金券形式发放至企业云账户。 杭州启湾智创科技有限公司致力于开发“全流程工业化视",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "补贴60%"
+            ],
+            "资金额度": [
+              "补贴 2.9亿元"
+            ]
+          },
+          "content_sha256": "88974843c5c606ed13fea55a3e26a55892b27bd2e3b7ced663ee4c3be777641e",
+          "fingerprint": "63b7975a9ff34202bc2d36c4fe4c37fefc97fe8cc171244b06b7b97504751bc0",
+          "observed_at": "2027-01-02T21:39:09+08:00"
+        }
+      ]
+    },
+    "a3f19c31c51b1a83fae89fab": {
+      "source_url": "https://token.alipay.com/",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "token.alipay.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-02T21:39:36+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "红谷滩区 算力券 （词元券）",
+          "publication_date": null,
+          "format": "HTML",
+          "keywords": [
+            "算力券",
+            "模型券",
+            "词元券",
+            "语料券"
+          ],
+          "excerpt": "江西省-南昌市 红谷滩区 算力券 （词元券） 降低企业用算用模成本 助力人工智能应用落地与产业创新 点击申领 ↗ 算力券 COMPUTING 词元券 TOKEN 汇聚全国政策，一站式查询办理 汇集各地算力券、词",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "39ea77b16a1afc481c32ee019ae35b012fb4f19148e70bab4d43dd61cdc8dd79",
+          "fingerprint": "80ab350a4132b1d0f2c73b5eb2b33d4aee8898c0194db2a4213d4d9f732c5c20",
+          "observed_at": "2027-01-02T21:39:36+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2027-01-02T21:43:42+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "红谷滩区 算力券 （词元券） 降低企业用算用模成本 助力人工智能应用落地与产业创新",
+                "evidence": "江西省-南昌市 红谷滩区 算力券 （词元券） 降低企业用算用模成本 助力人工智能应用落地与产业创新"
+              },
+              "instrument_type": {
+                "value": "算力券",
+                "evidence": "算力券 补贴企业购买智能算力用于训练、推理等实际支出，具体比例以各地政策为准。"
+              },
+              "target_group": {
+                "value": "企业",
+                "evidence": "算力券 补贴企业购买智能算力用于训练、推理等实际支出，具体比例以各地政策为准。"
+              },
+              "support_method": {
+                "value": "补贴企业购买智能算力用于训练、推理等实际支出",
+                "evidence": "算力券 补贴企业购买智能算力用于训练、推理等实际支出，具体比例以各地政策为准。"
+              }
+            },
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "73670f49f2a48ce86b7fb2b1": {
+      "source_url": "https://news.qq.com/rain/a/20261127A0A5WZ00",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "news.qq.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-02T21:39:48+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "速览青山｜从算力到生产力！青山AI发布会，送方案送“算力券”",
+          "publication_date": "2026-11-27",
+          "format": "HTML",
+          "keywords": [
+            "算力券",
+            "算力补贴"
+          ],
+          "excerpt": "速览青山｜从算力到生产力！青山AI发布会，送方案送“算力券” 九派武汉 2026-11-27 14:22 发布于 湖北 武汉晨报旗下武汉头条官方账号 11月20日下午，“新智涌动·数创潮头”青山区×腾讯云AI应",
+          "attachments": [],
+          "field_signals": {},
+          "content_sha256": "e8448c0b69d170ff501ff3123b3c929c68c4e14b09cab4d15fc3b1bae4f554f5",
+          "fingerprint": "464f6ba8a0c25f7bfe9e45d53b4bcba6e1f95f551ad3446275aef4f25580632f",
+          "observed_at": "2027-01-02T21:39:48+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2027-01-02T21:44:21+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "速览青山｜从算力到生产力！青山AI发布会，送方案送“算力券”",
+                "evidence": "速览青山｜从算力到生产力！青山AI发布会，送方案送“算力券”"
+              },
+              "institution": {
+                "value": "青山区经科局",
+                "evidence": "活动由青山区经科局主办，腾讯云承办"
+              },
+              "publication_date": {
+                "value": "2026-11-27",
+                "evidence": "九派武汉 2026-11-27 14:22 发布于 湖北"
+              },
+              "instrument_type": {
+                "value": "算力券",
+                "evidence": "武汉市已启动算力券申领工作"
+              },
+              "target_group": {
+                "value": "辖区企业",
+                "evidence": "辖区企业可通过以下渠道办理"
+              },
+              "support_method": {
+                "value": "算力券",
+                "evidence": "算力券采用分批集中兑付方式，后续将再行通知"
+              },
+              "quota_period": {
+                "value": "即日起至2027年10月29日，或政策周期内算力券资金兑付完毕为止",
+                "evidence": "申领时间：即日起至2027年10月29日，或政策周期内算力券资金兑付完毕为止"
+              },
+              "policy_status": {
+                "value": "武汉市已启动算力券申领工作",
+                "evidence": "武汉市已启动算力券申领工作"
+              },
+              "parent_document_number": {
+                "value": "武数据规〔2026〕2号",
+                "evidence": "根据《武汉市算力券管理办法》（武数据规〔2026〕2号）有关要求"
+              }
+            },
+            "status": "已提取"
+          }
+        }
+      ]
+    },
+    "668bc2a67ca1e209902c5917": {
+      "source_url": "https://www.21jingji.com/article/20261209/herald/61fbe487121898cb9a0fdc8bb6636889.html",
+      "source_id": "global-discovery",
+      "category": "cn-government",
+      "institution": "www.21jingji.com",
+      "country": "待确定",
+      "province": null,
+      "first_seen_at": "2027-01-02T21:40:01+08:00",
+      "related_record_ids": [],
+      "versions": [
+        {
+          "title": "算力券迈入“亿元时代”，补贴逻辑变了",
+          "publication_date": "2026-12-09",
+          "format": "HTML",
+          "keywords": [
+            "算力券",
+            "模型券",
+            "语料券",
+            "算力补贴"
+          ],
+          "excerpt": "一路 文旅 理财 投资通 21视频 直播 品牌活动 首页 宏观 正文 算力券迈入“亿元时代”，补贴逻辑变了 2026年12月09日 20:32 21世纪经济报道 21财经APP 吴文汐 武汉、成都、上海、深圳…",
+          "attachments": [],
+          "field_signals": {
+            "补贴比例": [
+              "补贴比例和金额上限分别为20%",
+              "补贴20%"
+            ],
+            "资金额度": [
+              "补贴总额由1000万元",
+              "补贴上限由20万元",
+              "补贴限额由100万元"
+            ]
+          },
+          "content_sha256": "c9237183516fb52d70bad5b7b3a8944d513661b95513a73811ba160896121789",
+          "fingerprint": "21e796d07af74f48c21bdf7375125890c3dc49e0024e891d80a2160b9b70bed4",
+          "observed_at": "2027-01-02T21:40:01+08:00",
+          "ai_analysis": {
+            "model": "deepseek-v4.1-flash",
+            "analyzed_at": "2027-01-02T21:43:21+08:00",
+            "relevant": true,
+            "fields": {
+              "title": {
+                "value": "算力券迈入“亿元时代”，补贴逻辑变了",
+                "evidence": "算力券迈入“亿元时代”，补贴逻辑变了"
+              },
+              "institution": {
+                "value": "武汉市数据局",
+                "evidence": "近日，武汉市数据局在新闻发布会上解读新版算力券政策"
+              },
+              "publication_date": {
+                "value": "2026年12月09日",
+                "evidence": "2026年12月09日 20:32 21世纪经济报道"
+              },
+              "target_group": {
+                "value": "OPC（人工智能一人公司）",
+                "evidence": "OPC（人工智能一人公司）也首次被列为补贴对象"
+              },
+              "support_method": {
+                "value": "年度补贴总额由1000万元提高至1亿元",
+                "evidence": "年度补贴总额由1000万元提高至1亿元，单个主体年度补贴上限由20万元提高至300万元"
+              },
+              "subsidy_ratio": {
+                "value": "50%",
+                "evidence": "对科技研发企业按实际支付智能算力租用费用的50%、最高400万元给予补贴"
+              },
+              "subsidy_cap": {
+                "value": "单个主体年度补贴上限由20万元提高至300万元",
+                "evidence": "单个主体年度补贴上限由20万元提高至300万元"
+              },
+              "budget": {
+                "value": "发放总额从1000万元提升至1亿元",
+                "evidence": "发放总额从1000万元提升至1亿元，单个企业年度补贴限额由100万元增至500万元"
+              },
+              "quota_period": {
+                "value": "年度",
+                "evidence": "单个主体年度补贴上限由20万元提高至300万元"
+              },
+              "funding_source": {
+                "value": "超长期特别国债资金",
+                "evidence": "国家使用超长期特别国债资金试点发放人工智能券（算力券）"
+              }
+            },
+            "status": "已提取"
+          }
+        }
+      ]
     }
   },
   "search_hits": {
@@ -37828,7 +38382,7 @@
       "discovery_channel": "Tavily",
       "query": "模型券 词元券 推理算力 API调用 补贴",
       "category_hint": "cn-government",
-      "last_processed_at": "2027-01-01T14:48:33+08:00",
+      "last_processed_at": "2027-01-02T21:38:32+08:00",
       "processing_status": "failed"
     },
     "d2cb93908ecbb46d8887ec5e": {
@@ -45040,7 +45594,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2027-01-01T14:50:08+08:00",
+      "last_processed_at": "2027-01-02T21:39:58+08:00",
       "processing_status": "ok"
     },
     "6651b946df1ecec8ebda3754": {
@@ -45053,7 +45607,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2027-01-01T14:50:21+08:00",
+      "last_processed_at": "2027-01-02T21:40:14+08:00",
       "processing_status": "failed"
     },
     "23825a918390bfc550796905": {
@@ -45066,8 +45620,8 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2027-01-01T14:50:25+08:00",
-      "processing_status": "ok"
+      "last_processed_at": "2027-01-02T21:40:53+08:00",
+      "processing_status": "failed"
     },
     "e0ac7cf910ca851d48b4f6ae": {
       "url": "https://lib.ustc.edu.cn/%E6%9C%8D%E5%8A%A1%E5%85%AC%E5%91%8A/%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%AD%A6%E7%A7%91%E6%9C%8D%E5%8A%A1%E8%A1%8C%EF%BC%9A%E8%B5%B0%E8%BF%9B%E7%A7%91%E6%8A%80%E5%95%86%E5%AD%A6%E9%99%A2%E3%80%81%E7%AE%A1%E7%90%86%E5%AD%A6%E9%99%A2",
@@ -45079,7 +45633,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2027-01-01T14:50:34+08:00",
+      "last_processed_at": "2027-01-02T21:40:59+08:00",
       "processing_status": "ok"
     },
     "0c031bc755ebcc38fc808b76": {
@@ -45105,7 +45659,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2027-01-01T14:50:38+08:00",
+      "last_processed_at": "2027-01-02T21:41:03+08:00",
       "processing_status": "ok"
     },
     "2acb450ef7f09f72067e478f": {
@@ -46169,7 +46723,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2027-01-01T14:49:44+08:00",
+      "last_processed_at": "2027-01-02T21:39:38+08:00",
       "processing_status": "ok"
     },
     "c64c928ff041beaa328fc24e": {
@@ -46182,7 +46736,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2027-01-01T14:49:51+08:00",
+      "last_processed_at": "2027-01-02T21:39:44+08:00",
       "processing_status": "partial"
     },
     "8f66a3506aa6f2a9f82d70db": {
@@ -46208,7 +46762,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2027-01-01T14:49:56+08:00",
+      "last_processed_at": "2027-01-02T21:39:47+08:00",
       "processing_status": "ok"
     },
     "ab2f8272b7b961d3802d140f": {
@@ -46221,7 +46775,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2027-01-01T14:50:01+08:00",
+      "last_processed_at": "2027-01-02T21:39:52+08:00",
       "processing_status": "ok"
     },
     "feaff4239895696e53cc3f0a": {
@@ -46234,7 +46788,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2027-01-01T14:50:05+08:00",
+      "last_processed_at": "2027-01-02T21:39:56+08:00",
       "processing_status": "failed"
     },
     "4e13680d8f388d4184f659aa": {
@@ -46884,7 +47438,7 @@
       "discovery_channel": "Tavily",
       "query": "数据券 语料券 实施细则",
       "category_hint": "cn-government",
-      "last_processed_at": "2027-01-01T14:49:36+08:00",
+      "last_processed_at": "2027-01-02T21:39:23+08:00",
       "processing_status": "failed"
     },
     "39c276b9ca73ea0c960e08e4": {
@@ -46897,7 +47451,7 @@
       "discovery_channel": "Tavily",
       "query": "数据券 语料券 实施细则",
       "category_hint": "cn-government",
-      "last_processed_at": "2027-01-01T14:49:40+08:00",
+      "last_processed_at": "2027-01-02T21:39:33+08:00",
       "processing_status": "ok"
     },
     "79d0bfbaf347c417e448998b": {
@@ -48574,7 +49128,7 @@
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
       "category_hint": "world-university",
-      "last_processed_at": "2027-01-01T14:49:17+08:00",
+      "last_processed_at": "2027-01-02T21:39:04+08:00",
       "processing_status": "failed"
     },
     "88de9808136a88b6de57e0ef": {
@@ -49951,7 +50505,9 @@
       "first_seen_at": "2026-12-20T20:08:07+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2027-01-02T21:38:45+08:00",
+      "processing_status": "ok"
     },
     "29c61a1b19fb74e465a9ddf7": {
       "url": "https://www.superprof.es/blog/ia-para-estudiar",
@@ -49962,7 +50518,9 @@
       "first_seen_at": "2026-12-20T20:08:07+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2027-01-02T21:38:45+08:00",
+      "processing_status": "failed"
     },
     "6f8b08dc305bf6467ff3d6c5": {
       "url": "https://www.spiegel.de/start/usa-programmierer-schafft-studium-die-arbeit-machte-ein-ki-agent-a-8c142975-f676-48e0-b79e-37b57a8b8ff1",
@@ -49973,7 +50531,9 @@
       "first_seen_at": "2026-12-20T20:08:07+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2027-01-02T21:38:46+08:00",
+      "processing_status": "ok"
     },
     "fb1751c0170f3242f60599df": {
       "url": "https://intelligenz-welt.de/artikel/mathe-kai-hochschule-heilbronn-prototyp-mathe-lehre",
@@ -49984,7 +50544,9 @@
       "first_seen_at": "2026-12-20T20:08:07+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2027-01-02T21:38:48+08:00",
+      "processing_status": "ok"
     },
     "a7e8a8ce1a5364408a014af8": {
       "url": "https://www.academics.de/news/viola-deutscher-erhaelt-ars-legendi-preis-2026",
@@ -49995,7 +50557,9 @@
       "first_seen_at": "2026-12-20T20:08:07+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2027-01-02T21:38:52+08:00",
+      "processing_status": "ok"
     },
     "87e463df98ccab323955fe8f": {
       "url": "https://www.uni-bremen.de/zmml",
@@ -50006,7 +50570,9 @@
       "first_seen_at": "2026-12-20T20:08:07+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2027-01-02T21:38:59+08:00",
+      "processing_status": "ok"
     },
     "ad51e368e5f78a778cd5f52a": {
       "url": "https://engineering.stanford.edu/news/learn-think-ai-stanford-opens-lectures-its-new-ai-course-everyone-free",
@@ -50030,7 +50596,9 @@
       "first_seen_at": "2026-12-20T20:08:07+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
-      "category_hint": "world-university"
+      "category_hint": "world-university",
+      "last_processed_at": "2027-01-02T21:39:00+08:00",
+      "processing_status": "ok"
     },
     "1b69cfe421ef26c7401293bd": {
       "url": "https://finance.sina.com.cn/roll/2026-12-17/doc-inkemqfn6449289.shtml",
@@ -50041,7 +50609,9 @@
       "first_seen_at": "2026-12-21T03:35:54+08:00",
       "discovery_channel": "Tavily",
       "query": "公共算力服务 人工智能应用补贴 创业 中小企业",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2027-01-02T21:39:05+08:00",
+      "processing_status": "ok"
     },
     "ded4f26191be31df7eca8c28": {
       "url": "https://cj.sina.cn/articles/view/4047372550/f13e010607201cizl?from=tech&vt=4",
@@ -50052,7 +50622,9 @@
       "first_seen_at": "2026-12-21T03:35:54+08:00",
       "discovery_channel": "Tavily",
       "query": "公共算力服务 人工智能应用补贴 创业 中小企业",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2027-01-02T21:39:01+08:00",
+      "processing_status": "failed"
     },
     "5ae149425abc29d839de66ab": {
       "url": "https://finance.sina.com.cn/roll/2026-12-17/doc-inkemixq6548026.shtml",
@@ -50063,7 +50635,9 @@
       "first_seen_at": "2026-12-21T03:35:54+08:00",
       "discovery_channel": "Tavily",
       "query": "公共算力服务 人工智能应用补贴 创业 中小企业",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2027-01-02T21:39:06+08:00",
+      "processing_status": "ok"
     },
     "78ce8ee7b4e012dab7fa1ade": {
       "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750250.shtml",
@@ -50074,7 +50648,9 @@
       "first_seen_at": "2026-12-21T03:35:54+08:00",
       "discovery_channel": "Tavily",
       "query": "公共算力服务 人工智能应用补贴 创业 中小企业",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2027-01-02T21:39:07+08:00",
+      "processing_status": "ok"
     },
     "bcc822e254c8ef53823aa919": {
       "url": "https://finance.eastmoney.com/a/202612173957849852.html",
@@ -50085,7 +50661,9 @@
       "first_seen_at": "2026-12-21T03:35:54+08:00",
       "discovery_channel": "Tavily",
       "query": "公共算力服务 人工智能应用补贴 创业 中小企业",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2027-01-02T21:39:09+08:00",
+      "processing_status": "ok"
     },
     "a877036f991c73d133a15f67": {
       "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkenfcw6827636.shtml",
@@ -50096,7 +50674,9 @@
       "first_seen_at": "2026-12-21T03:35:54+08:00",
       "discovery_channel": "Tavily",
       "query": "公共算力服务 人工智能应用补贴 创业 中小企业",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2027-01-02T21:39:03+08:00",
+      "processing_status": "ok"
     },
     "0f341ca647e7027802d17fc3": {
       "url": "https://portal.sina.com.hk/news-china/sina/2026/12/17/2018595/%e5%be%9e%e3%80%8c%e4%b8%80%e6%b1%a0%e7%ae%97%e5%8a%9b%e3%80%8d%e5%88%b0%e5%8d%83%e8%a1%8c%e7%99%be%e6%a5%ad-%e6%b5%99%e6%b1%9f%e6%89%93%e9%80%a0ai%e5%89%b5%e6%96%b0%e7%99%bc%e5%b1%95%e9%ab%98",
@@ -50107,7 +50687,9 @@
       "first_seen_at": "2026-12-21T03:35:54+08:00",
       "discovery_channel": "Tavily",
       "query": "公共算力服务 人工智能应用补贴 创业 中小企业",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2027-01-02T21:39:26+08:00",
+      "processing_status": "ok"
     },
     "a3f19c31c51b1a83fae89fab": {
       "url": "https://token.alipay.com/",
@@ -50118,7 +50700,9 @@
       "first_seen_at": "2026-12-21T03:35:55+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 智算券 训力券 申报 兑付",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2027-01-02T21:39:36+08:00",
+      "processing_status": "ok"
     },
     "73670f49f2a48ce86b7fb2b1": {
       "url": "https://news.qq.com/rain/a/20261127A0A5WZ00",
@@ -50129,7 +50713,9 @@
       "first_seen_at": "2026-12-21T03:35:55+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 智算券 训力券 申报 兑付",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2027-01-02T21:39:48+08:00",
+      "processing_status": "ok"
     },
     "668bc2a67ca1e209902c5917": {
       "url": "https://www.21jingji.com/article/20261209/herald/61fbe487121898cb9a0fdc8bb6636889.html",
@@ -50140,7 +50726,9 @@
       "first_seen_at": "2026-12-21T03:35:55+08:00",
       "discovery_channel": "Tavily",
       "query": "算力券 智算券 训力券 申报 兑付",
-      "category_hint": "cn-government"
+      "category_hint": "cn-government",
+      "last_processed_at": "2027-01-02T21:40:01+08:00",
+      "processing_status": "ok"
     },
     "6a0060fc521b510e6d14f857": {
       "url": "https://www.hubei.gov.cn/hbfb/szsm/202612/t20261205_6141287.shtml",
@@ -50562,7 +51150,7 @@
       "discovery_channel": "Tavily",
       "query": "大学 网络中心 词元 资源积分 追加配额",
       "category_hint": "cn-university",
-      "last_processed_at": "2027-01-01T14:48:57+08:00",
+      "last_processed_at": "2027-01-02T21:38:57+08:00",
       "processing_status": "ok"
     },
     "0276885ae014f0ebf00f1bb9": {
@@ -51140,7 +51728,7 @@
       "discovery_channel": "Tavily",
       "query": "高校 图书馆 校级AI订阅 统一采购 师生 报销",
       "category_hint": "cn-university",
-      "last_processed_at": "2027-01-01T14:48:49+08:00",
+      "last_processed_at": "2027-01-02T21:38:51+08:00",
       "processing_status": "ok"
     },
     "e90e54700319d9ffe66eaaad": {
@@ -53960,7 +54548,7 @@
       "discovery_channel": "Tavily",
       "query": "政府 生成AI 計算資源 公募 AI 컴퓨팅 자원 지원",
       "category_hint": "world-government",
-      "last_processed_at": "2027-01-01T14:48:43+08:00",
+      "last_processed_at": "2027-01-02T21:38:44+08:00",
       "processing_status": "ok"
     },
     "6442c5acb3f79d87dd054861": {
@@ -58088,6 +58676,285 @@
       "first_seen_at": "2027-01-02T14:03:38+08:00",
       "discovery_channel": "Tavily",
       "query": "Universität KI kostenlos Studierende crédits calcul IA université",
+      "category_hint": "world-university"
+    },
+    "bc3629a58f0b47666478c435": {
+      "url": "https://www.toolai.io/zh/info/shanghai-rolls-out-mosu-shencheng-2-0-what-builders-and-small-ai-teams-can-actually-use",
+      "title": "上海“模塑申城2.0”开发者与小团队实用拆解",
+      "publisher_domain": "www.toolai.io",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:27+08:00",
+      "discovery_channel": "Tavily",
+      "query": "数据券 语料券 实施细则",
+      "category_hint": "cn-government"
+    },
+    "5262829bb56ea32a2cbe8263": {
+      "url": "https://toporange.cloud/blog/jiangsu-embodied-ai-corpus-voucher-2026",
+      "title": "2026年江苏省具身智能机器人数据采集项目语料券申领（第一批）遴选结果公示：5家单位10个项目与1月5日异议截止实操 - 淘橙三链 | 政策服务+技术转移+人才服务",
+      "publisher_domain": "toporange.cloud",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:27+08:00",
+      "discovery_channel": "Tavily",
+      "query": "数据券 语料券 实施细则",
+      "category_hint": "cn-government"
+    },
+    "a3310ab033d6ac2c284ee43c": {
+      "url": "https://m.sohu.com/a/1122161172_122066679?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "title": "具身智能机器人爆发前夜！江苏首批语料券花落5家，AI训练‘粮食’正式开闸_搜狐网",
+      "publisher_domain": "m.sohu.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:27+08:00",
+      "discovery_channel": "Tavily",
+      "query": "数据券 语料券 实施细则",
+      "category_hint": "cn-government"
+    },
+    "15060ee7b1f3e085ab10d13e": {
+      "url": "https://m.sohu.com/a/1120673201_120702?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "title": "让词元券红利落到真实场景中_搜狐网",
+      "publisher_domain": "m.sohu.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:27+08:00",
+      "discovery_channel": "Tavily",
+      "query": "数据券 语料券 实施细则",
+      "category_hint": "cn-government"
+    },
+    "a58f9900a009c9bb53d511dd": {
+      "url": "https://m.sohu.com/a/1121873544_120952561?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "title": "1亿元词元券怎么发？成都市经信局解读实施方案，助力供需对接_搜狐网",
+      "publisher_domain": "m.sohu.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:27+08:00",
+      "discovery_channel": "Tavily",
+      "query": "数据券 语料券 实施细则",
+      "category_hint": "cn-government"
+    },
+    "6f2b7d0ef2572f5fd2da5c6d": {
+      "url": "https://cj.sina.com.cn/articles/view/9144012266/221068dea07202mnpp?from=tech",
+      "title": "南昌做数字文创的公司，能申领词元券的补贴吗？_新浪财经",
+      "publisher_domain": "cj.sina.com.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:27+08:00",
+      "discovery_channel": "Tavily",
+      "query": "数据券 语料券 实施细则",
+      "category_hint": "cn-government"
+    },
+    "152ccc104539eedb4f7f7eb9": {
+      "url": "https://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/snl9a7/stories/WS6b361368e4b0e14252fd46b9.html",
+      "title": "算力筑基 智育同行｜智云数科携手华为等伙伴发布北京教育智算服务平台",
+      "publisher_domain": "ex.chinadaily.com.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:28+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 智算中心 免费 科研算力 服务账户",
+      "category_hint": "cn-university"
+    },
+    "06352d0b8fb1b11f81fd78fd": {
+      "url": "https://x.com/JMkernt/status/2137769226706555107",
+      "title": "jimerrors on X: \"深夜赶实验论文，模型跑起来慢得像蜗牛，盯着那种高额的算力账单心都在滴血。或者偶尔想测个大模型跑分，手里那张显卡根本带不动，这时候如果有个地方能白嫖算力就好了。 专门给学生和独立研究者搞的算力资源站Cu…\"",
+      "publisher_domain": "x.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:28+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 智算中心 免费 科研算力 服务账户",
+      "category_hint": "cn-university"
+    },
+    "a6f40d231064e85aa37a9590": {
+      "url": "https://www.163.com/dy/article/LFE2485J0538TCCM.html",
+      "title": "算力筑基 智育同行｜智云数科携手华为等伙伴发布北京教育智算服务平台|教学|科学|北京市|知名企业_网易订阅",
+      "publisher_domain": "www.163.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:28+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 智算中心 免费 科研算力 服务账户",
+      "category_hint": "cn-university"
+    },
+    "927795e364b0bbb130cbd492": {
+      "url": "https://jx.people.com.cn/n2/2026/1231/c186330-41794928.html",
+      "title": "让算力随需可达",
+      "publisher_domain": "jx.people.com.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:28+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 智算中心 免费 科研算力 服务账户",
+      "category_hint": "cn-university"
+    },
+    "3cec9f808a5e34ee8b4587b4": {
+      "url": "https://news.bjd.com.cn/2026/12/30/12087088.shtml",
+      "title": "怀柔科学城将建“科学词元工厂”，5000P算力专供科研_京报网",
+      "publisher_domain": "news.bjd.com.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:28+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 智算中心 免费 科研算力 服务账户",
+      "category_hint": "cn-university"
+    },
+    "d1270b1f9c14c4f21e931945": {
+      "url": "https://www.ncsti.gov.cn/kjdt/scyq/hrkxc/cqdt/202612/t20261231_271022.html",
+      "title": "怀柔科学城将建“科学词元工厂”",
+      "publisher_domain": "www.ncsti.gov.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:28+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 智算中心 免费 科研算力 服务账户",
+      "category_hint": "cn-university",
+      "last_processed_at": "2027-01-02T21:38:38+08:00",
+      "processing_status": "ok"
+    },
+    "49a9e88fcaaa8f6b882ed031": {
+      "url": "https://www.ncsti.gov.cn/kjdt/scyq/hrkxc/cqdt/202612/t20261229_270809.html",
+      "title": "媒体关注丨《中国改革报》：从“数据富矿”到“产业高地”，怀柔科学城的AI下一站",
+      "publisher_domain": "www.ncsti.gov.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:28+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 智算中心 免费 科研算力 服务账户",
+      "category_hint": "cn-university",
+      "last_processed_at": "2027-01-02T21:38:40+08:00",
+      "processing_status": "ok"
+    },
+    "002f26aa1dde0c40e57d2411": {
+      "url": "https://mobile.bjd.com.cn/pages/article/detail?columnId=5b16573ae4b02a9fe2d558f9&id=s6b34ca3ce4b0e42f8f04cdbb",
+      "title": "怀柔科学城将建“科学词元工厂”，5000P算力专供科研｜北京日报客户端",
+      "publisher_domain": "mobile.bjd.com.cn",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:28+08:00",
+      "discovery_channel": "Tavily",
+      "query": "高校 智算中心 免费 科研算力 服务账户",
+      "category_hint": "cn-university"
+    },
+    "db6369ad0d2c5e352cae7fc0": {
+      "url": "https://geekiki.com/blog/pbia-brasil-23-bilhoes-ia-supercomputador-2028?lang=en",
+      "title": "Brazil Plans R$23B AI Push and R$1B Supercomputer by 2028",
+      "publisher_domain": "geekiki.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:28+08:00",
+      "discovery_channel": "Tavily",
+      "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
+      "category_hint": "world-government"
+    },
+    "bc2f7ff9c2d2b06f954f0421": {
+      "url": "https://www.metropoles.com/brasil/senado-libera-uso-do-cotao-para-gastos-com-inteligencia-artificial",
+      "title": "Senado libera uso do \"cotão\" para gastos com inteligência artificial",
+      "publisher_domain": "www.metropoles.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:28+08:00",
+      "discovery_channel": "Tavily",
+      "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
+      "category_hint": "world-government"
+    },
+    "71c150e831b60a9a137d8e9f": {
+      "url": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/senado-libera-ate-r-9-8-mil-mensais-para-senadores-contratarem-servicos-de-ia",
+      "title": "Senado libera R$ 9,8 mil/mês para contratação de serviços de IA",
+      "publisher_domain": "olhardigital.com.br",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:28+08:00",
+      "discovery_channel": "Tavily",
+      "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
+      "category_hint": "world-government"
+    },
+    "bb746dc46f47755b2a7ac790": {
+      "url": "https://tn.com.ar/opinion/2026/12/26/la-politica-de-la-ia-una-agenda-para-la-campana-de-2027",
+      "title": "La política de la IA: una agenda para la campaña de 2027 | TN",
+      "publisher_domain": "tn.com.ar",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:28+08:00",
+      "discovery_channel": "Tavily",
+      "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
+      "category_hint": "world-government"
+    },
+    "38ae8e6317e7136e5f77c1b9": {
+      "url": "https://www.latercera.com/opinion/noticia/la-vision-que-le-falta-a-la-ley-de-ia",
+      "title": "La visión que le falta a la ley de IA - La Tercera",
+      "publisher_domain": "www.latercera.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:28+08:00",
+      "discovery_channel": "Tavily",
+      "query": "gobierno subvención cómputo inteligencia artificial apoio computação IA Brasil",
+      "category_hint": "world-government"
+    },
+    "33f810eeee86b15ccb17ad8a": {
+      "url": "https://visionuniversitaria.uc.cl/academia/admision-2027-esta-inteligencia-artificial-resuelve-las-dudas-y-acompana-la-postulacion-a-la-universidad-catolica",
+      "title": "Admisión 2027: esta inteligencia artificial resuelve las dudas y acompaña la postulación a la Universidad Católica - Visión Universitaria UC",
+      "publisher_domain": "visionuniversitaria.uc.cl",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:29+08:00",
+      "discovery_channel": "Tavily",
+      "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
+      "category_hint": "world-university"
+    },
+    "2f9dc78182ccf518a9fa4984": {
+      "url": "https://www.dream-alcala.com/modo14-la-plataforma-con-ia-para-preparar-la-prueba-de-acceso-a-la-universidad-pau",
+      "title": "Modo14: la plataforma con IA para preparar la Prueba de Acceso a la Universidad (PAU) - Dream Alcalá",
+      "publisher_domain": "www.dream-alcala.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:29+08:00",
+      "discovery_channel": "Tavily",
+      "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
+      "category_hint": "world-university"
+    },
+    "7e306770f2c3717de5918a55": {
+      "url": "https://www.orcarouter.ai/es/blog/2026-12-18-carnegie-mellon-ai-assisted-attack",
+      "title": "Carnegie Mellon, ataque \"asistido por IA\": confirmado vs. inferido",
+      "publisher_domain": "www.orcarouter.ai",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:29+08:00",
+      "discovery_channel": "Tavily",
+      "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
+      "category_hint": "world-university"
+    },
+    "60ddf269e2a295e017a74233": {
+      "url": "https://revistia.com/index.php/ejser/article/view/3810/5217",
+      "title": "Navigating the Digital Frontier: A Qualitative Study of Student Challenges and Strategic Responses to AI in University Learning | European Journal of Social Science Education and Research",
+      "publisher_domain": "revistia.com",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:29+08:00",
+      "discovery_channel": "Tavily",
+      "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
+      "category_hint": "world-university"
+    },
+    "4e6d2c0b446121b04871fbcb": {
+      "url": "https://www.aboutamazon.es/noticias/aws/mas-300-estudiantes-formacion-inteligencia-artificial-hackathons-aws",
+      "title": "Más de 300 estudiantes ponen a prueba su formación en Inteligencia Artificial en tres hackathons impulsados por AWS en España",
+      "publisher_domain": "www.aboutamazon.es",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:29+08:00",
+      "discovery_channel": "Tavily",
+      "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
+      "category_hint": "world-university"
+    },
+    "8d2060b2f63f6a43960fb478": {
+      "url": "https://www.anuies.mx/academicos-analizan-futuro-de-la-educacion-superior-inteligencia-artificial-y-cooperacion-internacional-sin-fronteras",
+      "title": "Académicos analizan futuro de la educación superior, inteligencia artificial y cooperación internacional sin fronteras - ANUIES",
+      "publisher_domain": "www.anuies.mx",
+      "publisher_country": null,
+      "language": null,
+      "first_seen_at": "2027-01-02T21:38:29+08:00",
+      "discovery_channel": "Tavily",
+      "query": "universidad acceso IA estudiantes servicio institucional universidade computação pesquisa",
       "category_hint": "world-university"
     }
   },
